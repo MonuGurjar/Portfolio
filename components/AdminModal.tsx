@@ -139,7 +139,8 @@ const AdminModal: React.FC<AdminModalProps> = ({ isOpen, onClose, data, onUpdate
     </div>
   );
 
-  const InputStyle = "w-full p-3 rounded-lg border border-white/10 bg-black/20 text-slate-200 focus:ring-2 focus:ring-cyan-500/50 outline-none transition-all placeholder:text-slate-600";
+  // Added text-base to prevent zoom on iOS
+  const InputStyle = "w-full p-3 rounded-lg border border-white/10 bg-black/20 text-base text-slate-200 focus:ring-2 focus:ring-cyan-500/50 outline-none transition-all placeholder:text-slate-600";
   const ButtonStyle = (isEdit: boolean) => `w-full py-3 text-white rounded-lg flex items-center justify-center gap-2 font-semibold transition-all shadow-lg ${isEdit ? 'bg-indigo-600 hover:bg-indigo-500 shadow-indigo-500/20' : 'bg-cyan-600 hover:bg-cyan-500 shadow-cyan-500/20'}`;
 
   return (
@@ -194,7 +195,7 @@ const AdminModal: React.FC<AdminModalProps> = ({ isOpen, onClose, data, onUpdate
                     </div>
                 ) : (
                     <>
-                        <div className="flex border-b border-white/10 overflow-x-auto bg-black/20">
+                        <div className="flex border-b border-white/10 overflow-x-auto bg-black/20 scrollbar-hide">
                         {(['skills', 'projects', 'certificates', 'education'] as const).map((tab) => (
                             <button
                             key={tab}
@@ -251,7 +252,7 @@ const AdminModal: React.FC<AdminModalProps> = ({ isOpen, onClose, data, onUpdate
                                     </div>
                                     <input type="text" placeholder="Project Title" className={InputStyle} value={newProject.title || ''} onChange={(e) => setNewProject({ ...newProject, title: e.target.value })} />
                                     <textarea placeholder="Description" rows={3} className={InputStyle} value={newProject.description || ''} onChange={(e) => setNewProject({ ...newProject, description: e.target.value })} />
-                                    <div className="grid grid-cols-2 gap-4">
+                                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                                         <input type="text" placeholder="Live Link" className={InputStyle} value={newProject.link || ''} onChange={(e) => setNewProject({ ...newProject, link: e.target.value })} />
                                         <input type="text" placeholder="GitHub Link" className={InputStyle} value={newProject.github || ''} onChange={(e) => setNewProject({ ...newProject, github: e.target.value })} />
                                     </div>

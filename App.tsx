@@ -187,7 +187,7 @@ function App() {
                   key={link.name} 
                   href={link.href} 
                   onClick={(e) => handleNavClick(e, link.href)}
-                  className="text-lg font-medium text-slate-300 hover:text-cyan-400 py-2 border-b border-white/5 cursor-pointer"
+                  className="text-lg font-medium text-slate-300 hover:text-cyan-400 py-4 border-b border-white/5 cursor-pointer active:text-cyan-400 active:bg-white/5 transition-colors"
                 >
                   {link.name}
                 </a>
@@ -218,7 +218,7 @@ function App() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.1, duration: 0.8 }}
-              className="text-5xl md:text-7xl font-bold tracking-tight mb-6 text-slate-100"
+              className="text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight mb-6 text-slate-100"
             >
               Building digital <br className="hidden md:block" />
               <span className="bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-600 animate-gradient">
@@ -230,7 +230,7 @@ function App() {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.2, duration: 0.8 }}
-              className="text-lg text-slate-400 mb-10 leading-relaxed max-w-2xl mx-auto"
+              className="text-base md:text-lg text-slate-400 mb-10 leading-relaxed max-w-2xl mx-auto"
             >
               I'm {data.profile.name}, a {data.profile.role}. I blend modern web technologies with AI to create intelligent, user-centric applications.
             </motion.p>
@@ -267,7 +267,7 @@ function App() {
       </section>
 
       {/* --- About Section --- */}
-      <section id="about" className="py-16 md:py-24 relative">
+      <section id="about" className="py-12 md:py-24 relative">
          <div className="container mx-auto px-4 md:px-6">
              <motion.div 
                initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-100px" }} variants={fadeInUp}
@@ -306,7 +306,7 @@ function App() {
       </section>
 
       {/* --- Grouped Skills Section --- */}
-      <section id="skills" className="py-16 md:py-24 bg-slate-900/20">
+      <section id="skills" className="py-12 md:py-24 bg-slate-900/20">
         <div className="container mx-auto px-4 md:px-6">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
              <div>
@@ -332,7 +332,7 @@ function App() {
       </section>
 
       {/* --- Projects Section --- */}
-      <section id="projects" className="py-16 md:py-24">
+      <section id="projects" className="py-12 md:py-24">
         <div className="container mx-auto px-4 md:px-6">
           <div className="mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-slate-100 mb-4">Featured Projects</h2>
@@ -395,7 +395,7 @@ function App() {
       </section>
 
       {/* --- Education & Certificates Grid --- */}
-      <section id="education" className="py-16 md:py-24 bg-slate-900/30">
+      <section id="education" className="py-12 md:py-24 bg-slate-900/30">
          <div className="container mx-auto px-4 md:px-6">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 md:gap-20">
                 
@@ -456,7 +456,7 @@ function App() {
       </section>
 
       {/* --- Contact Section --- */}
-      <section id="contact" className="py-16 md:py-24 relative">
+      <section id="contact" className="py-12 md:py-24 relative">
         <div className="container mx-auto px-4 md:px-6">
             <motion.div 
                 initial="hidden" whileInView="visible" viewport={{once: true}} variants={fadeInUp}
@@ -475,10 +475,10 @@ function App() {
                 <div className="mt-16 glass-card p-8 md:p-10 rounded-2xl border border-white/10 text-left max-w-2xl mx-auto">
                     <form className="space-y-5">
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-                            <input type="text" className="w-full bg-slate-950/50 border border-white/10 rounded-lg p-3 text-slate-200 focus:outline-none focus:border-cyan-500/50 transition-all placeholder:text-slate-600" placeholder="Name" />
-                            <input type="email" className="w-full bg-slate-950/50 border border-white/10 rounded-lg p-3 text-slate-200 focus:outline-none focus:border-cyan-500/50 transition-all placeholder:text-slate-600" placeholder="Email" />
+                            <input type="text" className="w-full bg-slate-950/50 border border-white/10 rounded-lg p-3 text-base text-slate-200 focus:outline-none focus:border-cyan-500/50 transition-all placeholder:text-slate-600" placeholder="Name" />
+                            <input type="email" className="w-full bg-slate-950/50 border border-white/10 rounded-lg p-3 text-base text-slate-200 focus:outline-none focus:border-cyan-500/50 transition-all placeholder:text-slate-600" placeholder="Email" />
                         </div>
-                        <textarea rows={4} className="w-full bg-slate-950/50 border border-white/10 rounded-lg p-3 text-slate-200 focus:outline-none focus:border-cyan-500/50 transition-all resize-none placeholder:text-slate-600" placeholder="Tell me about your project..."></textarea>
+                        <textarea rows={4} className="w-full bg-slate-950/50 border border-white/10 rounded-lg p-3 text-base text-slate-200 focus:outline-none focus:border-cyan-500/50 transition-all resize-none placeholder:text-slate-600" placeholder="Tell me about your project..."></textarea>
                         <button type="button" className="w-full py-3.5 bg-cyan-600 hover:bg-cyan-500 text-white rounded-lg font-bold shadow-lg shadow-cyan-500/20 transition-all flex items-center justify-center gap-2">
                             Send Message <Send className="w-4 h-4" />
                         </button>
