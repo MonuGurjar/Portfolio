@@ -31,10 +31,10 @@
             },
             keyframes: {
               blob: {
-                "0%": { transform: "translate(0px, 0px) scale(1)" },
-                "33%": { transform: "translate(30px, -50px) scale(1.1)" },
-                "66%": { transform: "translate(-20px, 20px) scale(0.9)" },
-                "100%": { transform: "translate(0px, 0px) scale(1)" },
+                "0%": { transform: "translate3d(0px, 0px, 0) scale(1)" },
+                "33%": { transform: "translate3d(30px, -50px, 0) scale(1.1)" },
+                "66%": { transform: "translate3d(-20px, 20px, 0) scale(0.9)" },
+                "100%": { transform: "translate3d(0px, 0px, 0) scale(1)" },
               },
             },
           },
@@ -50,13 +50,14 @@
       }
       /* ensure sections clear the fixed header when scrolled to */
       section {
-        scroll-margin-top: 100px;
+        scroll-margin-top: 80px;
       }
       body {
         font-family: 'Inter', sans-serif;
         background-color: #020617; /* Slate 950 */
         color: #f8fafc;
         overflow-x: hidden;
+        -webkit-tap-highlight-color: transparent;
       }
       /* Custom scrollbar */
       ::-webkit-scrollbar {
@@ -86,16 +87,24 @@
       
       .glass-card {
         background: rgba(255, 255, 255, 0.03);
-        backdrop-filter: blur(16px);
-        -webkit-backdrop-filter: blur(16px);
+        backdrop-filter: blur(10px); /* Reduced for mobile performance default */
+        -webkit-backdrop-filter: blur(10px);
         border: 1px solid rgba(255, 255, 255, 0.05);
         box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        will-change: transform;
+      }
+      
+      @media (min-width: 768px) {
+        .glass-card {
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
       }
       
       .glass-nav {
-        background: rgba(2, 6, 23, 0.7);
-        backdrop-filter: blur(20px);
-        -webkit-backdrop-filter: blur(20px);
+        background: rgba(2, 6, 23, 0.8);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
         border-bottom: 1px solid rgba(255, 255, 255, 0.05);
       }
 
