@@ -156,17 +156,21 @@ function App() {
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-cyan-400 transition-all group-hover:w-full"></span>
               </a>
             ))}
-            <button 
-              onClick={() => setIsAdminOpen(true)}
-              className="p-2 rounded-full bg-white/5 hover:bg-white/10 text-slate-400 hover:text-white transition-all border border-white/5 hover:border-white/20"
-              title="Admin Panel"
-            >
-              <UserCog className="w-4 h-4" />
-            </button>
+            <div className="flex items-center gap-2 border-l border-white/10 pl-6">
+                <DownloadCVButton data={data} variant="icon" />
+                <button 
+                onClick={() => setIsAdminOpen(true)}
+                className="p-2 rounded-full bg-white/5 hover:bg-white/10 text-slate-400 hover:text-white transition-all border border-white/5 hover:border-white/20 active:scale-95"
+                title="Admin Panel"
+                >
+                <UserCog className="w-4 h-4" />
+                </button>
+            </div>
           </div>
 
           {/* Mobile Menu Button */}
-          <div className="md:hidden flex items-center gap-4 z-50">
+          <div className="md:hidden flex items-center gap-3 z-50">
+             <DownloadCVButton data={data} variant="icon" />
              <button 
               onClick={() => setIsAdminOpen(true)}
               className="p-2 text-slate-400 hover:text-white active:scale-90 transition-transform"
@@ -261,7 +265,15 @@ function App() {
                 View Work <ArrowRight className="w-4 h-4" />
               </a>
               
-              <DownloadCVButton data={data} variant="primary" />
+              <a 
+                href={data.profile.social.github}
+                target="_blank"
+                rel="noreferrer"
+                className="px-8 py-3.5 bg-slate-800/50 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-700 hover:border-cyan-500/30 rounded-xl font-semibold transition-all hover:scale-[1.02] active:scale-95 flex items-center justify-center gap-2 cursor-pointer w-full sm:w-auto"
+              >
+                  <Github className="w-4 h-4" />
+                  <span>GitHub</span>
+              </a>
             </motion.div>
 
             <motion.a 
@@ -289,7 +301,7 @@ function App() {
                     <div className="shrink-0 relative">
                         <div className="absolute inset-0 bg-cyan-500/20 rounded-full blur-xl animate-pulse"></div>
                         <img 
-                            src="https://ui-avatars.com/api/?name=Monu&background=0f172a&color=38bdf8&size=200" 
+                            src={data.profile.avatar || "https://ui-avatars.com/api/?name=Monu&background=0f172a&color=38bdf8&size=200"} 
                             alt="Profile" 
                             className="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover border-2 border-white/10 relative z-10 shadow-2xl shadow-cyan-500/10" 
                         />
@@ -504,10 +516,6 @@ function App() {
                 <div className="text-slate-500 text-sm">
                 © {new Date().getFullYear()} Monu. All rights reserved.
                 </div>
-                {/* Secondary Download Button in Footer */}
-                <div className="hidden md:block">
-                    <DownloadCVButton data={data} variant="secondary" className="scale-75 origin-left" />
-                </div>
             </div>
             
             <div className="flex gap-6 text-sm font-medium text-slate-400">
@@ -528,10 +536,6 @@ function App() {
                     </a>
                    )
                ))}
-            </div>
-            {/* Mobile Footer Button */}
-            <div className="md:hidden mt-4">
-                <DownloadCVButton data={data} variant="secondary" />
             </div>
           </div>
         </div>

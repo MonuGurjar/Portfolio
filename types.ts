@@ -35,6 +35,7 @@ export interface UserProfile {
   name: string;
   role: string;
   bio: string;
+  avatar?: string;
   social: {
     github?: string;
     linkedin?: string;

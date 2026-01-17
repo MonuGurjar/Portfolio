@@ -6,17 +6,18 @@ import { AppData } from '../types';
 interface DownloadCVButtonProps {
   data: AppData;
   className?: string;
-  variant?: 'primary' | 'secondary';
+  variant?: 'primary' | 'secondary' | 'icon';
 }
 
 const DownloadCVButton: React.FC<DownloadCVButtonProps> = ({ data, className = '', variant = 'primary' }) => {
   const [isGenerating, setIsGenerating] = useState(false);
   
-  const baseStyles = "inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-semibold transition-all duration-300 backdrop-blur-md cursor-pointer";
+  const baseStyles = "transition-all duration-300 cursor-pointer flex items-center justify-center";
   
   const variants = {
-    primary: "bg-white/5 hover:bg-white/10 text-white border border-white/10 hover:border-white/30 shadow-lg shadow-black/5 hover:scale-[1.02] hover:shadow-cyan-500/10",
-    secondary: "bg-slate-800/50 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-700 hover:border-cyan-500/30",
+    primary: "inline-flex gap-2 px-6 py-3 rounded-xl font-semibold backdrop-blur-md bg-white/5 hover:bg-white/10 text-white border border-white/10 hover:border-white/30 shadow-lg shadow-black/5 hover:scale-[1.02] hover:shadow-cyan-500/10",
+    secondary: "inline-flex gap-2 px-6 py-3 rounded-xl font-semibold backdrop-blur-md bg-slate-800/50 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-700 hover:border-cyan-500/30",
+    icon: "p-2 rounded-full bg-white/5 hover:bg-white/10 text-slate-400 hover:text-white border border-white/5 hover:border-white/20 active:scale-95"
   };
 
   const generatePDF = async () => {
@@ -198,18 +199,23 @@ const DownloadCVButton: React.FC<DownloadCVButtonProps> = ({ data, className = '
         onClick={generatePDF}
         className={`${className} ${baseStyles} ${variants[variant]}`}
         disabled={isGenerating}
+        title="Download Resume"
         aria-label="Download CV"
     >
         {isGenerating ? (
+            variant === 'icon' ? <Loader2 className="w-4 h-4 animate-spin" /> : (
             <>
                 <Loader2 className="w-4 h-4 animate-spin" />
                 <span>Building PDF...</span>
             </>
+            )
         ) : (
+            variant === 'icon' ? <Download className="w-4 h-4" /> : (
             <>
                 <Download className="w-4 h-4" />
                 <span>Download CV</span>
             </>
+            )
         )}
     </button>
   );

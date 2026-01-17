@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { X, Plus, Save, Trash2, Pencil, Lock, AlertCircle, Check } from 'lucide-react';
+import { X, Plus, Save, Trash2, Pencil, Lock, AlertCircle, Check, User } from 'lucide-react';
 import { AppData, Skill, Project, Certificate, Education } from '../types';
 import { motion, AnimatePresence } from 'framer-motion';
 
@@ -11,7 +11,7 @@ interface AdminModalProps {
 }
 
 const AdminModal: React.FC<AdminModalProps> = ({ isOpen, onClose, data, onUpdate }) => {
-  const [activeTab, setActiveTab] = useState<'skills' | 'projects' | 'certificates' | 'education'>('skills');
+  const [activeTab, setActiveTab] = useState<'profile' | 'skills' | 'projects' | 'certificates' | 'education'>('profile');
   const [isAuthenticated, setIsAuthenticated] = useState(false);
   const [passKey, setPassKey] = useState('');
   const [authError, setAuthError] = useState('');
@@ -20,6 +20,7 @@ const AdminModal: React.FC<AdminModalProps> = ({ isOpen, onClose, data, onUpdate
   const [editingId, setEditingId] = useState<string | null>(null);
 
   // Form states
+  const [profileForm, setProfileForm] = useState(data.profile);
   const [newSkill, setNewSkill] = useState<Partial<Skill>>({ category: 'Language', level: 50 });
   const [newProject, setNewProject] = useState<Partial<Project>>({ tags: [] });
   const [newCert, setNewCert] = useState<Partial<Certificate>>({});
@@ -27,13 +28,14 @@ const AdminModal: React.FC<AdminModalProps> = ({ isOpen, onClose, data, onUpdate
 
   useEffect(() => {
     setEditingId(null);
+    setProfileForm(data.profile);
     setNewSkill({ category: 'Language', level: 50, name: '' });
     setNewProject({ tags: [], title: '', description: '', image: '' });
     setNewCert({ title: '', issuer: '', date: '' });
     setNewEdu({ institution: '', degree: '', year: '', description: '' });
     setAuthError('');
     setPassKey('');
-  }, [isOpen, activeTab]);
+  }, [isOpen, activeTab, data.profile]);
 
   const handleLogin = (e: React.FormEvent) => {
     e.preventDefault();
@@ -45,7 +47,12 @@ const AdminModal: React.FC<AdminModalProps> = ({ isOpen, onClose, data, onUpdate
     }
   };
 
-  // --- CRUD Handlers (Same logic, styling changes only in render) ---
+  // --- CRUD Handlers ---
+  const handleSaveProfile = () => {
+    onUpdate({ ...data, profile: profileForm });
+    alert("Profile updated successfully!");
+  };
+
   const handleSaveSkill = () => {
     if (!newSkill.name) return;
     if (editingId) {
@@ -139,7 +146,6 @@ const AdminModal: React.FC<AdminModalProps> = ({ isOpen, onClose, data, onUpdate
     </div>
   );
 
-  // Added text-base to prevent zoom on iOS
   const InputStyle = "w-full p-3 rounded-lg border border-white/10 bg-black/20 text-base text-slate-200 focus:ring-2 focus:ring-cyan-500/50 outline-none transition-all placeholder:text-slate-600";
   const ButtonStyle = (isEdit: boolean) => `w-full py-3 text-white rounded-lg flex items-center justify-center gap-2 font-semibold transition-all shadow-lg ${isEdit ? 'bg-indigo-600 hover:bg-indigo-500 shadow-indigo-500/20' : 'bg-cyan-600 hover:bg-cyan-500 shadow-cyan-500/20'}`;
 
@@ -195,15 +201,15 @@ const AdminModal: React.FC<AdminModalProps> = ({ isOpen, onClose, data, onUpdate
                     </div>
                 ) : (
                     <>
-                        <div className="flex border-b border-white/10 overflow-x-auto bg-black/20 scrollbar-hide">
-                        {(['skills', 'projects', 'certificates', 'education'] as const).map((tab) => (
+                        <div className="flex border-b border-white/10 overflow-x-auto bg-slate-800/50 scrollbar-hide p-1 gap-1">
+                        {(['profile', 'skills', 'projects', 'certificates', 'education'] as const).map((tab) => (
                             <button
                             key={tab}
                             onClick={() => setActiveTab(tab)}
-                            className={`px-6 py-3 font-medium capitalize whitespace-nowrap transition-all ${
+                            className={`flex-1 px-4 py-3 font-medium capitalize whitespace-nowrap transition-all rounded-lg text-sm ${
                                 activeTab === tab
-                                ? 'text-cyan-400 border-b-2 border-cyan-400 bg-white/5'
-                                : 'text-slate-500 hover:text-slate-300'
+                                ? 'text-white bg-cyan-600/20 border border-cyan-500/30 shadow-lg shadow-cyan-900/20'
+                                : 'text-slate-400 hover:text-slate-200 hover:bg-white/5 border border-transparent'
                             }`}
                             >
                             {tab}
@@ -212,6 +218,52 @@ const AdminModal: React.FC<AdminModalProps> = ({ isOpen, onClose, data, onUpdate
                         </div>
 
                         <div className="p-6 overflow-y-auto flex-1 bg-slate-900/50">
+                            {activeTab === 'profile' && (
+                                <div className="space-y-6">
+                                    <div className="space-y-4 bg-white/5 p-4 rounded-xl border border-white/10">
+                                        <div className="flex items-center gap-3 mb-4">
+                                            <div className="p-2 bg-cyan-500/10 rounded-lg text-cyan-400">
+                                                <User className="w-5 h-5" />
+                                            </div>
+                                            <h3 className="font-semibold text-slate-200">Main Profile Details</h3>
+                                        </div>
+                                        
+                                        <div className="space-y-4">
+                                            <div>
+                                                <label className="block text-xs font-medium text-slate-400 mb-1">Display Name</label>
+                                                <input type="text" className={InputStyle} value={profileForm.name} onChange={(e) => setProfileForm({...profileForm, name: e.target.value})} />
+                                            </div>
+                                            
+                                            <div>
+                                                <label className="block text-xs font-medium text-slate-400 mb-1">Job Role / Title</label>
+                                                <input type="text" className={InputStyle} value={profileForm.role} onChange={(e) => setProfileForm({...profileForm, role: e.target.value})} />
+                                            </div>
+
+                                            <div>
+                                                <label className="block text-xs font-medium text-slate-400 mb-1">Profile Image URL</label>
+                                                <input 
+                                                    type="text" 
+                                                    placeholder="https://example.com/my-image.jpg"
+                                                    className={InputStyle} 
+                                                    value={profileForm.avatar || ''} 
+                                                    onChange={(e) => setProfileForm({...profileForm, avatar: e.target.value})} 
+                                                />
+                                                <p className="text-[10px] text-slate-500 mt-1">Paste a direct link to your image (e.g. from Imgur, GitHub)</p>
+                                            </div>
+
+                                            <div>
+                                                <label className="block text-xs font-medium text-slate-400 mb-1">Bio / About Me</label>
+                                                <textarea rows={5} className={InputStyle} value={profileForm.bio} onChange={(e) => setProfileForm({...profileForm, bio: e.target.value})} />
+                                            </div>
+                                        </div>
+
+                                        <button onClick={handleSaveProfile} className={ButtonStyle(false)}>
+                                            <Save className="w-5 h-5" /> Save Profile
+                                        </button>
+                                    </div>
+                                </div>
+                            )}
+
                             {activeTab === 'skills' && (
                                 <div className="space-y-6">
                                 <div className="space-y-4 bg-white/5 p-4 rounded-xl border border-white/10">
