@@ -100,7 +100,7 @@ const CertificateCard: React.FC<{ certificate: Certificate }> = ({ certificate }
     whileHover={{ y: -4, scale: 1.01 }}
     className="glass-panel p-6 rounded-3xl flex items-center gap-6 group glass-panel-hover"
   >
-    <div className="w-16 h-16 rounded-2xl glass-panel p-1 shrink-0 overflow-hidden flex items-center justify-center bg-white/5">
+    <div className="w-16 h-16 rounded-2xl glass-panel p-1 shrink-0 overflow-hidden flex items-center justify-center bg-white/5 border border-white/10 group-hover:border-cyan-500/30 transition-colors">
       {certificate.logo ? (
         <img src={certificate.logo} alt={certificate.issuer} className="w-full h-full object-contain" />
       ) : (
@@ -109,7 +109,7 @@ const CertificateCard: React.FC<{ certificate: Certificate }> = ({ certificate }
     </div>
     <div className="flex-1 min-w-0">
       <h3 className="text-lg font-bold text-white mb-1 truncate group-hover:text-cyan-400 transition-colors">{certificate.title}</h3>
-      <div className="flex items-center gap-2 text-xs text-slate-400 uppercase tracking-widest font-black">
+      <div className="flex items-center gap-2 text-[10px] text-slate-400 uppercase tracking-widest font-black">
         <span>{certificate.issuer}</span>
         <span className="w-1 h-1 bg-white/20 rounded-full" />
         <span>{certificate.date}</span>
@@ -358,7 +358,7 @@ function App() {
 
         {/* Certificates Section */}
         <SectionWrapper id="certificates">
-          <div className="text-center mb-16">
+          <div className="text-center mb-12">
             <h2 className="text-4xl font-black mb-4 text-white tracking-tighter">Certifications</h2>
             <p className="text-slate-500 text-[9px] font-black uppercase tracking-[0.4em]">Validated Expertise</p>
           </div>
@@ -369,23 +369,23 @@ function App() {
           </div>
         </SectionWrapper>
 
-        {/* Contact Module */}
+        {/* Contact Module - Compacted */}
         <SectionWrapper id="contact">
-          <div className="glass-panel rounded-[3rem] p-10 md:p-14 relative overflow-hidden text-center group">
-            <div className="absolute top-0 right-0 w-[30%] h-[30%] bg-cyan-500/5 blur-[80px] -z-10 group-hover:bg-cyan-500/10 transition-colors duration-1000" />
-            <h2 className="text-4xl md:text-5xl font-black mb-10 text-white tracking-tighter text-reflect uppercase">Transmit Signal</h2>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12">
-               <SocialCell href={`mailto:${data.profile.social.email}`} icon={Mail} label="Packet" />
-               <SocialCell href={data.profile.social.linkedin} icon={Linkedin} label="Net" />
-               <SocialCell href={data.profile.social.instagram} icon={Instagram} label="Visual" />
-               <SocialCell href={data.profile.social.github} icon={Github} label="Source" />
+          <div className="glass-panel rounded-[3rem] p-8 md:p-12 relative overflow-hidden text-center group max-w-4xl mx-auto border border-white/5">
+            <div className="absolute top-0 right-0 w-[40%] h-[40%] bg-cyan-500/5 blur-[100px] -z-10 group-hover:bg-cyan-500/10 transition-colors duration-1000" />
+            <h2 className="text-3xl md:text-5xl font-black mb-8 text-white tracking-tighter text-reflect uppercase">Transmit Signal</h2>
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-10">
+               <SocialCell href={`mailto:${data.profile.social.email}`} icon={Mail} label="Email" />
+               <SocialCell href={data.profile.social.linkedin} icon={Linkedin} label="Network" />
+               <SocialCell href={data.profile.social.instagram} icon={Instagram} label="Social" />
+               <SocialCell href={data.profile.social.github} icon={Github} label="Code" />
             </div>
             <form className="max-w-xl mx-auto space-y-4">
                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                 <input type="text" placeholder="Designation Name" className="w-full glass-panel !bg-white/5 p-4 rounded-xl outline-none focus:border-cyan-500 focus:bg-white/10 transition-all font-light text-sm" />
-                 <input type="email" placeholder="Return Address" className="w-full glass-panel !bg-white/5 p-4 rounded-xl outline-none focus:border-cyan-500 focus:bg-white/10 transition-all font-light text-sm" />
+                 <input type="text" placeholder="Designation Name" className="w-full glass-panel !bg-white/5 p-4 rounded-xl outline-none focus:border-cyan-500 focus:bg-white/10 transition-all font-light text-sm border-white/5" />
+                 <input type="email" placeholder="Return Address" className="w-full glass-panel !bg-white/5 p-4 rounded-xl outline-none focus:border-cyan-500 focus:bg-white/10 transition-all font-light text-sm border-white/5" />
                </div>
-               <textarea rows={3} placeholder="Transmission Content" className="w-full glass-panel !bg-white/5 p-4 rounded-xl outline-none focus:border-cyan-500 focus:bg-white/10 transition-all font-light text-sm resize-none" />
+               <textarea rows={3} placeholder="Transmission Content" className="w-full glass-panel !bg-white/5 p-4 rounded-xl outline-none focus:border-cyan-500 focus:bg-white/10 transition-all font-light text-sm resize-none border-white/5" />
                <button className="w-full py-4 bg-white text-[#010409] rounded-xl font-black text-sm hover:bg-cyan-400 hover:text-white transition-all duration-500 shadow-xl uppercase tracking-[0.15em]">Send Transmission</button>
             </form>
           </div>

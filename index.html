@@ -60,7 +60,6 @@
         overflow-x: hidden;
       }
       
-      /* Realistic Frost Grain */
       .glass-noise::before {
         content: "";
         position: fixed;
@@ -74,7 +73,6 @@
         background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
       }
 
-      /* Ultimate Realistic Glassmorphism */
       .glass-panel {
         background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%);
         backdrop-filter: blur(40px) saturate(160%);
@@ -96,7 +94,6 @@
           inset 0 0 1px 1px rgba(255, 255, 255, 0.1);
       }
 
-      /* Starfield with depth */
       .space-bg {
         position: fixed;
         inset: 0;
@@ -137,18 +134,22 @@
       .text-glow {
         text-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
       }
+
+      .text-reflect {
+        -webkit-box-reflect: below -20px linear-gradient(transparent, rgba(255, 255, 255, 0.1));
+      }
     </style>
   <script type="importmap">
 {
   "imports": {
-    "react": "https://esm.sh/react@19.0.0",
-    "react/jsx-runtime": "https://esm.sh/react@19.0.0/jsx-runtime",
-    "react-dom/client": "https://esm.sh/react-dom@19.0.0/client",
+    "react": "https://esm.sh/react@18.3.1",
+    "react/jsx-runtime": "https://esm.sh/react@18.3.1/jsx-runtime",
+    "react-dom/client": "https://esm.sh/react-dom@18.3.1/client",
     "lucide-react": "https://esm.sh/lucide-react@0.475.0?external=react",
     "framer-motion": "https://esm.sh/framer-motion@11.18.2?external=react,react-dom",
     "jspdf": "https://esm.sh/jspdf@2.5.2",
     "three": "https://esm.sh/three@0.173.0",
-    "@react-three/fiber": "https://esm.sh/@react-three/fiber@9.0.0-rc.3?external=react,react-dom,three",
+    "@react-three/fiber": "https://esm.sh/@react-three/fiber@8.17.14?external=react,react-dom,three",
     "@react-three/drei": "https://esm.sh/@react-three/drei@9.121.4?external=react,react-dom,three,@react-three/fiber",
     "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
     "react/": "https://esm.sh/react@^19.2.3/"
