@@ -54,7 +54,7 @@ export const INITIAL_DATA: AppData = {
       title: 'Frontend Developer Professional',
       issuer: 'Meta / Coursera',
       date: '2023-11-15',
-      logo: 'https://logo.clearbit.com/meta.com',
+      logo: 'https://www.vectorlogo.zone/logos/meta/meta-icon.svg',
       link: '#'
     },
     {
@@ -62,7 +62,7 @@ export const INITIAL_DATA: AppData = {
       title: 'GitHub Copilot Certified',
       issuer: 'GitHub',
       date: '01-01-2026',
-      logo: 'https://logo.clearbit.com/github.com',
+      logo: 'https://www.vectorlogo.zone/logos/github/github-icon.svg',
       link: '#'
     }
   ],
