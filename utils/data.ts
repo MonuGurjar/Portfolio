@@ -5,7 +5,7 @@ export const INITIAL_DATA: AppData = {
     name: "Monu",
     role: "B.Tech CSE Student",
     bio: "Passionate B.Tech Computer Science student with a strong foundation in Python and Web Development. Skilled in leveraging AI tools like Copilot and building data-driven applications with NumPy and Pandas. Constantly solving problems and learning new technologies.",
-    avatar: "https://ui-avatars.com/api/?name=Monu&background=0f172a&color=38bdf8&size=200",
+    avatar: "assets/profile.jpg",
     social: {
       github: "https://github.com/MonuGurjar",
       linkedin: "https://linkedin.com",
@@ -54,12 +54,16 @@ export const INITIAL_DATA: AppData = {
       title: 'Frontend Developer Professional',
       issuer: 'Meta / Coursera',
       date: '2023-11-15',
+      logo: 'https://logo.clearbit.com/meta.com',
+      link: '#'
     },
     {
       id: '2',
       title: 'GitHub Copilot Certified',
       issuer: 'GitHub',
       date: '01-01-2026',
+      logo: 'https://logo.clearbit.com/github.com',
+      link: '#'
     }
   ],
   education: [
@@ -89,16 +93,10 @@ export const INITIAL_DATA: AppData = {
 
 const DB_NAME = 'portfolio_db_v1';
 
-// NOTE: To allow multiple users to see the same data, you would replace these functions
-// with fetch() calls to a backend API (e.g., Vercel KV, Supabase, Firebase).
-// Since we want to keep keys private and not expose them in the browser, 
-// using LocalStorage here is the most secure method for a single-user Admin view.
-
 export const loadData = async (): Promise<AppData> => {
   try {
     const stored = localStorage.getItem(DB_NAME);
     if (stored) {
-        console.log("Database connected. Loaded persisted data.");
         return JSON.parse(stored);
     }
   } catch (e) {
@@ -110,7 +108,6 @@ export const loadData = async (): Promise<AppData> => {
 export const saveData = async (data: AppData): Promise<boolean> => {
   try {
     localStorage.setItem(DB_NAME, JSON.stringify(data));
-    console.log("Data saved to database successfully.");
     return true;
   } catch (e) {
     console.error("Database Write Error", e);

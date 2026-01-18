@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Monu | Futuristic Portfolio</title>
+    <title>Monu | Realistic Glass Portfolio</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
       tailwind.config = {
@@ -12,30 +12,34 @@
           extend: {
             colors: {
               glass: {
-                100: 'rgba(255, 255, 255, 0.1)',
-                200: 'rgba(255, 255, 255, 0.2)',
-                300: 'rgba(255, 255, 255, 0.3)',
-              },
-              primary: {
-                500: '#6366f1', // Indigo
-                600: '#4f46e5',
-                cyan: '#06b6d4',
-                purple: '#a855f7',
+                50: 'rgba(255, 255, 255, 0.02)',
+                100: 'rgba(255, 255, 255, 0.05)',
+                200: 'rgba(255, 255, 255, 0.1)',
+                border: 'rgba(255, 255, 255, 0.08)',
               }
             },
             fontFamily: {
               sans: ['Inter', 'sans-serif'],
             },
             animation: {
-              blob: "blob 7s infinite",
+              'float-slow': 'float 12s ease-in-out infinite',
+              'pulse-soft': 'pulseSoft 4s ease-in-out infinite',
+              'nebula-drift': 'nebulaDrift 30s ease-in-out infinite',
             },
             keyframes: {
-              blob: {
-                "0%": { transform: "translate3d(0px, 0px, 0) scale(1)" },
-                "33%": { transform: "translate3d(30px, -50px, 0) scale(1.1)" },
-                "66%": { transform: "translate3d(-20px, 20px, 0) scale(0.9)" },
-                "100%": { transform: "translate3d(0px, 0px, 0) scale(1)" },
+              float: {
+                '0%, 100%': { transform: 'translateY(0px) rotate(0deg)' },
+                '50%': { transform: 'translateY(-25px) rotate(1deg)' },
               },
+              pulseSoft: {
+                '0%, 100%': { opacity: 0.4, transform: 'scale(1)' },
+                '50%': { opacity: 0.6, transform: 'scale(1.05)' },
+              },
+              nebulaDrift: {
+                '0%, 100%': { transform: 'translate(0, 0) scale(1)' },
+                '33%': { transform: 'translate(50px, -30px) scale(1.1)' },
+                '66%': { transform: 'translate(-30px, 40px) scale(0.95)' },
+              }
             },
           },
         },
@@ -43,89 +47,119 @@
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <style>
-      html {
+      :root {
         scroll-behavior: smooth;
-      }
-      /* ensure sections clear the fixed header when scrolled to */
-      section {
-        scroll-margin-top: 80px;
+        overscroll-behavior-y: none;
       }
       body {
         font-family: 'Inter', sans-serif;
-        background-color: #020617; /* Slate 950 */
-        color: #f8fafc;
+        background-color: #010409;
+        color: #f0f6fc;
         overflow-x: hidden;
-        -webkit-tap-highlight-color: transparent;
       }
-      /* Custom scrollbar */
+      
+      /* Realistic Frost Grain */
+      .glass-noise::before {
+        content: "";
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0.03;
+        z-index: 9999;
+        pointer-events: none;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+      }
+
+      /* Ultimate Realistic Glassmorphism */
+      .glass-panel {
+        background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%);
+        backdrop-filter: blur(40px) saturate(160%);
+        -webkit-backdrop-filter: blur(40px) saturate(160%);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+        border-left: 1px solid rgba(255, 255, 255, 0.15);
+        box-shadow: 
+          0 20px 50px rgba(0, 0, 0, 0.4),
+          inset 0 0 1px 1px rgba(255, 255, 255, 0.05);
+      }
+      
+      .glass-panel-hover:hover {
+        background: linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.02) 100%);
+        border-color: rgba(6, 182, 212, 0.4);
+        box-shadow: 
+          0 25px 60px rgba(0, 0, 0, 0.5),
+          0 0 30px rgba(6, 182, 212, 0.1),
+          inset 0 0 1px 1px rgba(255, 255, 255, 0.1);
+      }
+
+      /* Starfield with depth */
+      .space-bg {
+        position: fixed;
+        inset: 0;
+        z-index: -10;
+        background: radial-gradient(circle at center, #0d1117 0%, #010409 100%);
+      }
+      
+      .stars-container {
+        position: absolute;
+        inset: 0;
+        background-image: 
+          radial-gradient(1px 1px at 20px 30px, #eee, rgba(0,0,0,0)),
+          radial-gradient(1px 1px at 40px 70px, #fff, rgba(0,0,0,0)),
+          radial-gradient(2px 2px at 50px 160px, #ddd, rgba(0,0,0,0)),
+          radial-gradient(2px 2px at 90px 40px, #fff, rgba(0,0,0,0)),
+          radial-gradient(1px 1px at 130px 80px, #fff, rgba(0,0,0,0)),
+          radial-gradient(1px 1px at 160px 120px, #eee, rgba(0,0,0,0));
+        background-repeat: repeat;
+        background-size: 200px 200px;
+        opacity: 0.15;
+      }
+
       ::-webkit-scrollbar {
-        width: 6px;
+        width: 10px;
       }
       ::-webkit-scrollbar-track {
-        background: #0f172a;
+        background: #010409;
       }
       ::-webkit-scrollbar-thumb {
-        background: #475569;
-        border-radius: 10px;
+        background: rgba(255, 255, 255, 0.08);
+        border-radius: 100px;
+        border: 3px solid #010409;
       }
       ::-webkit-scrollbar-thumb:hover {
-        background: #64748b;
+        background: rgba(255, 255, 255, 0.15);
       }
       
-      /* Hide scrollbar for Chrome, Safari and Opera */
-      .scrollbar-hide::-webkit-scrollbar {
-          display: none;
-      }
-
-      /* Hide scrollbar for IE, Edge and Firefox */
-      .scrollbar-hide {
-          -ms-overflow-style: none;  /* IE and Edge */
-          scrollbar-width: none;  /* Firefox */
-      }
-      
-      .glass-card {
-        background: rgba(255, 255, 255, 0.03);
-        backdrop-filter: blur(10px); /* Reduced for mobile performance default */
-        -webkit-backdrop-filter: blur(10px);
-        border: 1px solid rgba(255, 255, 255, 0.05);
-        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
-        will-change: transform;
-      }
-      
-      @media (min-width: 768px) {
-        .glass-card {
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-        }
-      }
-      
-      .glass-nav {
-        background: rgba(2, 6, 23, 0.8);
-        backdrop-filter: blur(12px);
-        -webkit-backdrop-filter: blur(12px);
-        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
-      }
-
       .text-glow {
-        text-shadow: 0 0 20px rgba(99, 102, 241, 0.5);
+        text-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
       }
     </style>
   <script type="importmap">
 {
   "imports": {
-    "react": "https://esm.sh/react@^19.2.3",
-    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@18.2.0",
+    "react/jsx-runtime": "https://esm.sh/react@18.2.0/jsx-runtime",
+    "react-dom/client": "https://esm.sh/react-dom@18.2.0/client",
+    "lucide-react": "https://esm.sh/lucide-react@0.263.1?external=react",
+    "framer-motion": "https://esm.sh/framer-motion@10.12.16?external=react,react-dom",
+    "jspdf": "https://esm.sh/jspdf@2.5.1",
+    "three": "https://esm.sh/three@0.160.0",
+    "@react-three/fiber": "https://esm.sh/@react-three/fiber@8.15.16?external=react,react-dom,three",
+    "@react-three/drei": "https://esm.sh/@react-three/drei@9.99.0?external=react,react-dom,three,@react-three/fiber",
     "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
-    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
-    "framer-motion": "https://esm.sh/framer-motion@^12.26.2",
-    "jspdf": "https://esm.sh/jspdf@2.5.1"
+    "react/": "https://esm.sh/react@^19.2.3/"
   }
 }
 </script>
 </head>
-  <body>
+  <body class="glass-noise">
+    <div class="space-bg">
+      <div class="stars-container"></div>
+    </div>
     <div id="root"></div>
     <script type="module" src="/index.tsx"></script>
   </body>

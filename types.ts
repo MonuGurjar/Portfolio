@@ -21,6 +21,7 @@ export interface Certificate {
   issuer: string;
   date: string;
   link?: string;
+  logo?: string;
 }
 
 export interface Education {
