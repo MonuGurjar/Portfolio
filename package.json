@@ -1,27 +1,26 @@
 {
   "name": "devportfolio-pro",
+  "version": "1.0.0",
   "private": true,
-  "version": "0.0.0",
-  "type": "module",
-  "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
-  },
+  "description": "A modern, dynamic portfolio for a B.Tech CSE student featuring glassmorphism, 3D elements, and admin controls.",
+  "main": "index.tsx",
   "dependencies": {
-    "react": "^19.2.3",
-    "lucide-react": "0.475.0",
-    "framer-motion": "11.18.2",
-    "jspdf": "2.5.2",
-    "three": "0.173.0",
+    "@react-three/drei": "^9.121.4",
     "@react-three/fiber": "9.0.0-rc.3",
-    "@react-three/drei": "9.121.4",
-    "react-dom": "^19.2.3"
+    "framer-motion": "^11.18.2",
+    "jspdf": "^2.5.2",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.173.0"
   },
   "devDependencies": {
-    "@types/node": "^22.14.0",
-    "@vitejs/plugin-react": "^5.0.0",
-    "typescript": "~5.8.2",
-    "vite": "^6.2.0"
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.173.0",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.14",
+    "typescript": "^5.6.3"
   }
 }
