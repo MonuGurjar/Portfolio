@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>MONU GURJAR | AI ENGINEER</title>
+    <!-- Material Symbols -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <!-- Tailwind CSS & Config -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-container-low": "#1c1b1b",
+                        "surface-container-highest": "#353534",
+                        "tertiary-fixed-dim": "#ffb2b8",
+                        "surface-variant": "#353534",
+                        "tertiary": "#fff8f7",
+                        "error-container": "#93000a",
+                        "error": "#ffb4ab",
+                        "surface-bright": "#3a3939",
+                        "on-surface-variant": "#b9ccb2",
+                        "on-error-container": "#ffdad6",
+                        "surface-tint": "#00e639",
+                        "surface-dim": "#131313",
+                        "surface-container-high": "#2a2a2a",
+                        "on-primary-fixed-variant": "#00530e",
+                        "on-secondary-fixed": "#002022",
+                        "on-primary-fixed": "#002203",
+                        "background": "#131313",
+                        "on-secondary": "#00363a",
+                        "on-tertiary-fixed-variant": "#91002d",
+                        "inverse-surface": "#e5e2e1",
+                        "surface": "#131313",
+                        "outline": "#84967e",
+                        "surface-container-lowest": "#0e0e0e",
+                        "secondary": "#d3fbff",
+                        "tertiary-container": "#ffd2d4",
+                        "on-tertiary-container": "#c2003f",
+                        "on-secondary-fixed-variant": "#004f54",
+                        "secondary-fixed": "#7df4ff",
+                        "on-secondary-container": "#00686f",
+                        "on-tertiary-fixed": "#40000f",
+                        "tertiary-fixed": "#ffdadb",
+                        "surface-container": "#201f1f",
+                        "on-error": "#690005",
+                        "secondary-fixed-dim": "#00dbe9",
+                        "on-tertiary": "#67001d",
+                        "inverse-primary": "#006e16",
+                        "primary-container": "#00ff41",
+                        "on-surface": "#e5e2e1",
+                        "on-background": "#e5e2e1",
+                        "on-primary-container": "#007117",
+                        "primary": "#ebffe2",
+                        "primary-fixed-dim": "#00e639",
+                        "primary-fixed": "#72ff70",
+                        "secondary-container": "#00eefc",
+                        "on-primary": "#003907",
+                        "outline-variant": "#3b4b37",
+                        "inverse-on-surface": "#313030"
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.25rem",
+                        lg: "0.5rem",
+                        xl: "0.75rem",
+                        full: "9999px"
+                    },
+                    spacing: {
+                        "gutter": "24px",
+                        "stack-lg": "48px",
+                        "unit": "4px",
+                        "margin": "32px",
+                        "container-max": "1440px",
+                        "stack-sm": "8px",
+                        "stack-md": "24px"
+                    },
+                    fontFamily: {
+                        "headline-lg-mobile": ["JetBrains Mono"],
+                        "code-sm": ["JetBrains Mono"],
+                        "headline-lg": ["JetBrains Mono"],
+                        "body-lg": ["Geist"],
+                        "label-caps": ["JetBrains Mono"],
+                        "body-md": ["Geist"],
+                        "headline-md": ["JetBrains Mono"]
+                    },
+                    fontSize: {
+                        "headline-lg-mobile": ["32px", { lineHeight: "1.2", fontWeight: "700" }],
+                        "code-sm": ["14px", { lineHeight: "1.4", fontWeight: "400" }],
+                        "headline-lg": ["48px", { lineHeight: "1.1", letterSpacing: "-0.02em", fontWeight: "700" }],
+                        "body-lg": ["18px", { lineHeight: "1.6", fontWeight: "400" }],
+                        "label-caps": ["12px", { lineHeight: "1.0", letterSpacing: "0.1em", fontWeight: "700" }],
+                        "body-md": ["16px", { lineHeight: "1.5", fontWeight: "400" }],
+                        "headline-md": ["24px", { lineHeight: "1.3", fontWeight: "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Geist:wght@400;600&display=swap');
+        
+        body {
+            background-color: #0D0D0D;
+            background-image: linear-gradient(rgba(0, 230, 57, 0.05) 1px, transparent 1px);
+            background-size: 100% 4px;
+        }
+
+        .scanlines {
+            position: fixed;
+            top: 0; left: 0; width: 100vw; height: 100vh;
+            background: linear-gradient(to bottom, rgba(255,255,255,0), rgba(255,255,255,0) 50%, rgba(0,0,0,0.1) 50%, rgba(0,0,0,0.1));
+            background-size: 100% 4px;
+            pointer-events: none;
+            z-index: 9999;
+            opacity: 0.6;
+        }
+
+        .glitch:hover {
+            animation: glitch-skew 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94) both infinite;
+        }
+
+        @keyframes glitch-skew {
+            0% { transform: skew(0deg); }
+            20% { transform: skew(-5deg); }
+            40% { transform: skew(5deg); }
+            60% { transform: skew(-2deg); }
+            80% { transform: skew(2deg); }
+            100% { transform: skew(0deg); }
+        }
+
+        .blinking-cursor::after {
+            content: '_';
+            animation: blink 1s step-end infinite;
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+
+        .window-container {
+            background-color: #1A1A1A;
+            border: 1px solid theme('colors.outline-variant');
+            box-shadow: 0 0 10px rgba(0, 230, 57, 0.05);
+            transition: box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+        
+        .window-container:hover {
+            border-color: theme('colors.primary-fixed-dim');
+            box-shadow: 0 0 15px rgba(0, 230, 57, 0.2);
+        }
+
+        .terminal-scroll::-webkit-scrollbar {
+            width: 8px;
+        }
+        .terminal-scroll::-webkit-scrollbar-track {
+            background: theme('colors.surface-container-lowest');
+        }
+        .terminal-scroll::-webkit-scrollbar-thumb {
+            background: theme('colors.outline-variant');
+            border-radius: 0;
+        }
+        .terminal-scroll::-webkit-scrollbar-thumb:hover {
+            background: theme('colors.primary-fixed-dim');
+        }
+
+        /* Flow Diagram CSS */
+        .flow-node {
+            transition: all 0.2s ease;
+        }
+        .flow-node:hover {
+            border-color: theme('colors.primary-fixed-dim');
+            box-shadow: 0 0 15px rgba(0, 230, 57, 0.4);
+            transform: scale(1.05);
+            z-index: 10;
+        }
+        .flow-arrow {
+            position: relative;
+        }
+        
+        /* Animated Packet */
+        .packet {
+            position: absolute;
+            width: 6px;
+            height: 6px;
+            background-color: theme('colors.primary-fixed-dim');
+            border-radius: 50%;
+            box-shadow: 0 0 8px theme('colors.primary-fixed-dim');
+            top: 50%;
+            transform: translateY(-50%);
+            animation: travel 1.5s infinite linear;
+        }
+        .flow-arrow.vertical .packet {
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: travel-y 1.5s infinite linear;
+        }
+
+        @keyframes travel {
+            0% { left: -10px; opacity: 0; }
+            20% { opacity: 1; }
+            80% { opacity: 1; }
+            100% { left: calc(100% + 10px); opacity: 0; }
+        }
+        @keyframes travel-y {
+            0% { top: -10px; opacity: 0; }
+            20% { opacity: 1; }
+            80% { opacity: 1; }
+            100% { top: calc(100% + 10px); opacity: 0; }
+        }
+
+        /* Modals */
+        .overlay-blur {
+            backdrop-filter: blur(10px);
+        }
+
+        #boot-screen {
+            z-index: 10000; /* Above scanlines */
+        }
+        
+    </style>
+    <script src="app.js" defer></script>
+</head>
+<body class="text-on-background font-body-md antialiased selection:bg-primary selection:text-on-primary min-h-screen flex flex-col relative terminal-scroll">
+    <div class="scanlines"></div>
+
+    <!-- Boot Sequence Overlay -->
+    <div id="boot-screen" class="fixed inset-0 bg-background flex flex-col p-8 font-code-sm text-primary-fixed-dim pointer-events-none transition-opacity duration-500">
+        <div id="boot-text" class="flex flex-col gap-2 whitespace-pre-wrap"></div>
+    </div>
+
+    <!-- TopAppBar JSON Render -->
+    <nav class="bg-surface-dim dark:bg-surface-dim fixed top-0 left-0 w-full z-50 border-b border-outline-variant bg-surface-dim/80 backdrop-blur-xl shadow-[0_0_15px_rgba(0,230,57,0.2)]">
+        <div class="flex justify-between items-center px-gutter py-unit h-16 w-full max-w-container-max mx-auto">
+            <div class="font-headline-md text-headline-md font-bold text-primary-fixed-dim tracking-tighter cursor-pointer" onclick="window.scrollTo(0,0)">
+                MONU_GURJAR_ROOT
+            </div>
+            <div class="flex items-center gap-stack-sm">
+                <a href="recruiter.html" title="Switch to Recruiter Mode" class="hidden md:flex items-center gap-2 border border-outline-variant px-3 py-1 hover:bg-on-surface hover:text-background transition-colors text-xs font-code-sm mr-4">
+                    <span class="material-symbols-outlined text-[16px]">article</span>
+                    RECRUITER_MODE
+                </a>
+                <button title="Terminal (Ctrl+`)" onclick="document.getElementById('interactive-terminal').scrollIntoView({behavior: 'smooth'})" class="text-on-surface-variant hover:bg-surface-variant hover:text-primary transition-all duration-300 group-hover:glitch active:scale-95 p-2 rounded">
+                    <span class="material-symbols-outlined">terminal</span>
+                </button>
+                <button title="Command Palette (Ctrl+K)" onclick="toggleCommandPalette()" class="text-on-surface-variant hover:bg-surface-variant hover:text-primary transition-all duration-300 group-hover:glitch active:scale-95 p-2 rounded">
+                    <span class="material-symbols-outlined">search</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Canvas -->
+    <main class="flex-grow pt-24 px-gutter pb-stack-lg w-full max-w-container-max mx-auto space-y-gutter">
+
+        <!-- Hero Section -->
+        <section class="window-container p-unit flex flex-col md:flex-row items-center gap-stack-lg mt-stack-md relative overflow-hidden group">
+            <div class="w-full flex justify-between items-center border-b border-outline-variant px-2 py-1 bg-surface-container-low/50 absolute top-0 left-0">
+                <span class="font-code-sm text-code-sm text-on-surface-variant uppercase tracking-widest">DIR /USR/LOCAL/BIN</span>
+                <div class="flex gap-1">
+                    <span class="w-2 h-2 bg-outline-variant"></span>
+                    <span class="w-2 h-2 bg-outline-variant"></span>
+                    <span class="w-2 h-2 bg-outline-variant"></span>
+                </div>
+            </div>
+            <div class="flex flex-col md:flex-row items-center p-stack-md pt-12 gap-stack-lg w-full">
+                <!-- Avatar with Normal & Hover DP -->
+                <div class="relative w-48 h-48 md:w-64 md:h-64 flex-shrink-0 border-2 border-primary-fixed-dim p-1 shadow-[0_0_20px_rgba(0,230,57,0.3)] bg-surface-container-highest group/avatar">
+                    <img src="normal-dp.png" alt="Monu Gurjar" class="absolute inset-1 w-[calc(100%-8px)] h-[calc(100%-8px)] object-cover filter grayscale transition-all duration-700 ease-in-out opacity-100 group-hover/avatar:opacity-0" onerror="this.src='https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80'">
+                    <img src="hover-dp.png" alt="Monu Gurjar Hologram" class="absolute inset-1 w-[calc(100%-8px)] h-[calc(100%-8px)] object-cover transition-all duration-700 ease-in-out opacity-0 group-hover/avatar:opacity-100" onerror="this.src='https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80'">
+                    <div class="absolute inset-0 bg-primary-fixed-dim/20 pointer-events-none mix-blend-overlay"></div>
+                    <div class="absolute top-0 left-0 w-full h-full pointer-events-none border border-primary-fixed-dim/30 animate-pulse"></div>
+                </div>
+                
+                <div class="flex flex-col justify-center gap-stack-sm flex-grow z-10">
+                    <h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary-fixed-dim blinking-cursor glitch">
+                        SYSTEM@MONU_GURJAR:~$ AI_ENGINEER
+                    </h1>
+                    <div class="font-code-sm text-code-sm text-on-surface-variant flex flex-col gap-1 mt-2">
+                        <span>&gt; AI Engineer</span>
+                        <span>&gt; System Architect</span>
+                        <span>&gt; Python Expert</span>
+                        <span>&gt; Linux Power User</span>
+                    </div>
+                    
+                    <div class="mt-stack-sm grid grid-cols-2 sm:flex sm:flex-wrap gap-2 sm:gap-unit w-full">
+                        <a href="#contact-panel" class="bg-primary-fixed-dim text-background font-code-sm text-code-sm px-2 sm:px-4 py-2 hover:bg-primary transition-colors glitch font-bold uppercase cursor-pointer text-center">
+                            [ Contact ]
+                        </a>
+                        <a href="https://github.com/MonuGurjar" target="_blank" class="border border-primary-fixed-dim text-primary-fixed-dim font-code-sm text-code-sm px-2 sm:px-4 py-2 hover:bg-primary-fixed-dim/10 transition-colors uppercase cursor-pointer text-center">
+                            GitHub
+                        </a>
+                        <button class="border border-primary-fixed-dim text-primary-fixed-dim font-code-sm text-code-sm px-2 sm:px-4 py-2 hover:bg-primary-fixed-dim/10 transition-colors uppercase cursor-pointer text-center">
+                            Resume
+                        </button>
+                        <a href="#" class="border border-primary-fixed-dim text-primary-fixed-dim font-code-sm text-code-sm px-2 sm:px-4 py-2 hover:bg-primary-fixed-dim/10 transition-colors uppercase cursor-pointer text-center">
+                            LinkedIn
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Terminal Panel -->
+        <section id="interactive-terminal" class="window-container flex flex-col h-64 md:h-80">
+            <div class="flex justify-between items-center border-b border-outline-variant px-2 py-1 bg-surface-container-low/50">
+                <span class="font-code-sm text-code-sm text-on-surface-variant">TTY1 - INTERACTIVE_SHELL</span>
+                <div class="flex gap-1"><span class="w-2 h-2 bg-outline-variant"></span><span class="w-2 h-2 bg-outline-variant"></span><span class="w-2 h-2 bg-outline-variant"></span></div>
+            </div>
+            <div class="p-4 font-code-sm text-code-sm text-secondary-fixed flex-grow overflow-y-auto terminal-scroll" id="terminal-output">
+                <div>Type 'help' to see available commands. Try 'sudo rm -rf /' or 'coffee'.</div>
+            </div>
+            <div class="flex items-center px-4 pb-4 font-code-sm text-code-sm">
+                <span class="text-primary-fixed-dim mr-2">guest@monu_gurjar:~$</span>
+                <input type="text" id="terminal-input" class="bg-transparent border-none outline-none text-on-surface flex-grow focus:ring-0 p-0" autocomplete="off" spellcheck="false" autofocus>
+            </div>
+        </section>
+
+        <!-- System Status & AI Models Grid -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+            <!-- System Status (Real APIs) -->
+            <div id="system-status" class="window-container flex flex-col">
+                <div class="flex justify-between items-center border-b border-outline-variant px-2 py-1 bg-surface-container-low/50">
+                    <span class="font-code-sm text-code-sm text-on-surface-variant">HTOP_METRICS.SH (BROWSER API)</span>
+                    <div class="flex gap-1"><span class="w-2 h-2 bg-outline-variant"></span><span class="w-2 h-2 bg-outline-variant"></span><span class="w-2 h-2 bg-outline-variant"></span></div>
+                </div>
+                <div class="p-stack-md font-code-sm text-code-sm flex flex-col gap-4">
+                    <div class="flex justify-between items-center">
+                        <span class="text-on-surface">FPS</span>
+                        <span id="sys-fps" class="text-primary-fixed-dim">0</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-on-surface">Device Memory</span>
+                        <span id="sys-mem" class="text-secondary-fixed">-- GB</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-on-surface">Battery</span>
+                        <span id="sys-battery" class="text-error">-- %</span>
+                    </div>
+                    <div class="flex justify-between items-center mt-2 border-t border-outline-variant pt-2">
+                        <span class="text-on-surface-variant">Local Time:</span>
+                        <span id="sys-time" class="text-primary-fixed-dim">--:--:--</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-on-surface-variant">Timezone:</span>
+                        <span id="sys-tz" class="text-secondary-fixed">--</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-on-surface-variant">OS:</span>
+                        <span id="sys-os" class="text-on-surface truncate ml-4 text-right">--</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-on-surface-variant">Browser GPU:</span>
+                        <span id="sys-gpu" class="text-on-surface truncate ml-4 text-right">--</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI Models Panel (Updated) -->
+            <div class="window-container flex flex-col">
+                <div class="flex justify-between items-center border-b border-outline-variant px-2 py-1 bg-surface-container-low/50">
+                    <span class="font-code-sm text-code-sm text-on-surface-variant">AI_MODELS_STATE.LOG</span>
+                    <div class="flex gap-1"><span class="w-2 h-2 bg-outline-variant"></span><span class="w-2 h-2 bg-outline-variant"></span><span class="w-2 h-2 bg-outline-variant"></span></div>
+                </div>
+                <div class="p-stack-md font-code-sm text-code-sm flex flex-col gap-3">
+                    <div class="flex justify-between items-center border-b border-outline-variant/30 pb-2">
+                        <div class="flex flex-col">
+                            <span class="text-on-surface font-bold text-lg">Gemma</span>
+                            <span class="text-xs text-on-surface-variant">6GB VRAM | Context: 8192</span>
+                        </div>
+                        <span class="text-primary-fixed-dim border border-primary-fixed-dim px-2 py-0.5 rounded-sm shadow-[0_0_5px_rgba(0,230,57,0.3)]">RUNNING</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b border-outline-variant/30 pb-2">
+                        <div class="flex flex-col">
+                            <span class="text-on-surface font-bold text-lg">Whisper</span>
+                            <span class="text-xs text-on-surface-variant">Audio Transcribe</span>
+                        </div>
+                        <span class="text-on-surface-variant border border-on-surface-variant px-2 py-0.5 rounded-sm">IDLE</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b border-outline-variant/30 pb-2">
+                        <div class="flex flex-col">
+                            <span class="text-on-surface font-bold text-lg">Qwen</span>
+                            <span class="text-xs text-on-surface-variant">4GB VRAM | Coding Mode</span>
+                        </div>
+                        <span class="text-secondary-fixed border border-secondary-fixed px-2 py-0.5 rounded-sm">LOADED</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b border-outline-variant/30 pb-2">
+                        <div class="flex flex-col">
+                            <span class="text-on-surface font-bold text-lg">YOLO / SAM</span>
+                            <span class="text-xs text-on-surface-variant">Vision Pipeline</span>
+                        </div>
+                        <span class="text-error border border-error px-2 py-0.5 rounded-sm">OFFLINE</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GitHub Integration Panel (Updated Details) -->
+        <section class="window-container flex flex-col min-h-[300px]">
+            <div class="flex justify-between items-center border-b border-outline-variant px-2 py-1 bg-surface-container-low/50">
+                <span class="font-code-sm text-code-sm text-on-surface-variant">GITHUB_DAEMON --USER=MonuGurjar</span>
+                <div class="flex gap-1"><span class="w-2 h-2 bg-outline-variant"></span><span class="w-2 h-2 bg-outline-variant"></span><span class="w-2 h-2 bg-outline-variant"></span></div>
+            </div>
+            <div class="p-stack-md flex flex-col h-full">
+                <div id="github-loading" class="text-primary-fixed-dim font-code-sm animate-pulse">Loading GitHub repositories...</div>
+                <div id="github-content" class="hidden flex-col gap-4">
+                    <div id="gh-repos-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Architecture Flow Panel (Animated Dots) -->
+        <section class="window-container flex flex-col overflow-x-auto">
+            <div class="flex justify-between items-center border-b border-outline-variant px-2 py-1 bg-surface-container-low/50">
+                <span class="font-code-sm text-code-sm text-on-surface-variant">SYSTEM_ARCHITECTURE_MAP</span>
+                <div class="flex gap-1"><span class="w-2 h-2 bg-outline-variant"></span><span class="w-2 h-2 bg-outline-variant"></span><span class="w-2 h-2 bg-outline-variant"></span></div>
+            </div>
+            <div class="p-stack-md min-w-[800px] flex items-center justify-between font-code-sm text-code-sm relative">
+                <!-- User Node -->
+                <div class="flow-node border-2 border-outline-variant bg-surface-container p-4 text-center">
+                    <span class="material-symbols-outlined text-secondary-fixed text-3xl mb-1 block">person</span>
+                    USER
+                </div>
+                
+                <div class="flow-arrow w-16 h-px bg-outline-variant/30 flex items-center">
+                    <div class="packet" style="animation-delay: 0s;"></div>
+                </div>
+                
+                <!-- Next.js Node -->
+                <div class="flow-node border-2 border-outline-variant bg-surface-container p-4 text-center">
+                    <span class="material-symbols-outlined text-primary-fixed text-3xl mb-1 block">web</span>
+                    Next.js<br><span class="text-xs text-on-surface-variant">Frontend</span>
+                </div>
+                
+                <div class="flow-arrow w-16 h-px bg-outline-variant/30 flex items-center">
+                    <div class="packet" style="animation-delay: 0.3s;"></div>
+                </div>
+
+                <!-- FastAPI Node -->
+                <div class="flow-node border-2 border-outline-variant bg-surface-container p-4 text-center">
+                    <span class="material-symbols-outlined text-secondary-fixed text-3xl mb-1 block">api</span>
+                    FastAPI<br><span class="text-xs text-on-surface-variant">Backend</span>
+                </div>
+                
+                <div class="flow-arrow w-16 h-px bg-outline-variant/30 flex items-center">
+                    <div class="packet" style="animation-delay: 0.6s;"></div>
+                </div>
+
+                <!-- AI Node -->
+                <div class="flow-node border-2 border-primary-fixed-dim bg-surface-container p-4 text-center shadow-[0_0_10px_rgba(0,230,57,0.2)]">
+                    <span class="material-symbols-outlined text-primary-fixed-dim text-3xl mb-1 block">memory</span>
+                    PyTorch / RAG<br><span class="text-xs text-on-surface-variant">AI Orchestrator</span>
+                </div>
+                
+                <div class="flow-arrow w-16 h-px bg-outline-variant/30 flex items-center">
+                    <div class="packet" style="animation-delay: 0.9s;"></div>
+                </div>
+
+                <!-- DB Node -->
+                <div class="flow-node border-2 border-outline-variant bg-surface-container p-4 text-center flex gap-2 relative">
+                    <div>
+                        <span class="material-symbols-outlined text-secondary-fixed text-3xl mb-1 block">database</span>
+                        PostgreSQL
+                    </div>
+                    <div class="border-l border-outline-variant pl-2">
+                        <span class="material-symbols-outlined text-error text-3xl mb-1 block">storage</span>
+                        Redis
+                    </div>
+                    
+                    <div class="flow-arrow vertical absolute -bottom-10 left-1/2 w-px h-10 bg-outline-variant/30">
+                        <div class="packet" style="animation-delay: 1.2s;"></div>
+                    </div>
+                </div>
+
+                <!-- Linux Node (Positioned below DB for layout) -->
+                <!-- Just keeping it linear for simplicity of the diagram, adding arrow -->
+                <div class="flow-arrow w-16 h-px bg-outline-variant/30 flex items-center">
+                    <div class="packet" style="animation-delay: 1.2s;"></div>
+                </div>
+                
+                <div class="flow-node border-2 border-outline-variant bg-surface-container p-4 text-center">
+                    <span class="material-symbols-outlined text-on-surface text-3xl mb-1 block">terminal</span>
+                    Linux OS<br><span class="text-xs text-on-surface-variant">Bare Metal</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Expertise & Workflow Grid (Fixed Fake Skills) -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+            <div class="window-container flex flex-col bg-surface-container-lowest">
+                <div class="flex justify-between items-center border-b border-outline-variant px-2 py-1 bg-surface-container-low/50">
+                    <span class="font-code-sm text-code-sm text-on-surface-variant">EXPERTISE_STATS.SH</span>
+                    <div class="flex gap-1"><span class="w-2 h-2 bg-outline-variant"></span><span class="w-2 h-2 bg-outline-variant"></span><span class="w-2 h-2 bg-outline-variant"></span></div>
+                </div>
+                <div class="p-stack-md font-code-sm text-code-sm grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div class="flex flex-col border-l border-primary-fixed-dim pl-3">
+                        <span class="text-on-surface-variant text-xs mb-1">PYTHON</span>
+                        <span class="text-3xl font-headline-md text-primary-fixed-dim"><span class="counter" data-target="75">0</span>%</span>
+                    </div>
+                    <div class="flex flex-col border-l border-secondary-fixed pl-3">
+                        <span class="text-on-surface-variant text-xs mb-1">PROJECTS BUILT</span>
+                        <span class="text-3xl font-headline-md text-secondary-fixed counter" data-target="8">0</span>
+                    </div>
+                    <div class="flex flex-col border-l border-outline-variant pl-3">
+                        <span class="text-on-surface-variant text-xs mb-1">YEARS EXPERIENCE</span>
+                        <span class="text-lg font-headline-md text-on-surface mt-1">3rd yr B.Tech CSE</span>
+                    </div>
+                    <div class="flex flex-col border-l border-primary-fixed-dim pl-3">
+                        <span class="text-on-surface-variant text-xs mb-1">AI MODELS TRAINED</span>
+                        <span class="text-3xl font-headline-md text-primary-fixed-dim counter" data-target="3">0</span>
+                    </div>
+                    <div class="flex flex-col border-l border-secondary-fixed pl-3">
+                        <span class="text-on-surface-variant text-xs mb-1">FRAMEWORKS USED</span>
+                        <span class="text-3xl font-headline-md text-secondary-fixed counter" data-target="18">0</span>
+                    </div>
+                    <div class="flex flex-col border-l border-outline-variant pl-3">
+                        <span class="text-on-surface-variant text-xs mb-1">LINUX EXPERIENCE</span>
+                        <span class="text-3xl font-headline-md text-on-surface"><span class="counter" data-target="90">0</span>%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Workflow Logic -->
+            <div class="window-container flex flex-col border-secondary-fixed/50">
+                <div class="flex justify-between items-center border-b border-outline-variant px-2 py-1 bg-surface-container-low/50">
+                    <span class="font-code-sm text-code-sm text-on-surface-variant">WORKFLOW_DAEMON</span>
+                    <div class="flex gap-1"><span class="w-2 h-2 bg-outline-variant"></span><span class="w-2 h-2 bg-outline-variant"></span><span class="w-2 h-2 bg-outline-variant"></span></div>
+                </div>
+                <div class="p-stack-md flex flex-col gap-unit">
+                    <div class="border-l-2 border-secondary-fixed pl-4 py-2 hover:bg-surface-variant/30 transition-colors">
+                        <span class="font-label-caps text-label-caps text-secondary-fixed">PHASE 01</span>
+                        <h4 class="font-headline-md text-headline-md text-on-surface text-lg">Architectural Design</h4>
+                    </div>
+                    <div class="border-l-2 border-outline-variant pl-4 py-2 hover:bg-surface-variant/30 transition-colors hover:border-secondary-fixed group">
+                        <span class="font-label-caps text-label-caps text-on-surface-variant group-hover:text-secondary-fixed transition-colors">PHASE 02</span>
+                        <h4 class="font-headline-md text-headline-md text-on-surface-variant group-hover:text-on-surface text-lg transition-colors">AI-Assisted Debugging</h4>
+                    </div>
+                    <div class="border-l-2 border-outline-variant pl-4 py-2 hover:bg-surface-variant/30 transition-colors hover:border-secondary-fixed group">
+                        <span class="font-label-caps text-label-caps text-on-surface-variant group-hover:text-secondary-fixed transition-colors">PHASE 03</span>
+                        <h4 class="font-headline-md text-headline-md text-on-surface-variant group-hover:text-on-surface text-lg transition-colors">Rapid Prototyping</h4>
+                    </div>
+                    <div class="border-l-2 border-outline-variant pl-4 py-2 hover:bg-surface-variant/30 transition-colors hover:border-secondary-fixed group">
+                        <span class="font-label-caps text-label-caps text-on-surface-variant group-hover:text-secondary-fixed transition-colors">PHASE 04</span>
+                        <h4 class="font-headline-md text-headline-md text-on-surface-variant group-hover:text-on-surface text-lg transition-colors">Product Logic Finalization</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Live Logs Daemon -->
+        <section class="window-container flex flex-col h-64">
+            <div class="flex justify-between items-center border-b border-outline-variant px-2 py-1 bg-surface-container-low/50">
+                <span class="font-code-sm text-code-sm text-on-surface-variant">SYSLOG_DAEMON --TAIL</span>
+                <div class="flex gap-1"><span class="w-2 h-2 bg-outline-variant"></span><span class="w-2 h-2 bg-outline-variant"></span><span class="w-2 h-2 bg-outline-variant"></span></div>
+            </div>
+            <div id="live-logs-container" class="p-4 font-code-sm text-code-sm text-on-surface-variant flex-grow overflow-y-auto terminal-scroll flex flex-col gap-1">
+                <!-- Logs inserted here by JS -->
+            </div>
+        </section>
+
+        <!-- Featured Projects (Click triggers Modal) -->
+        <section class="window-container flex flex-col">
+            <div class="flex justify-between items-center border-b border-outline-variant px-2 py-1 bg-surface-container-low/50">
+                <span class="font-code-sm text-code-sm text-on-surface-variant">PROJECT_REPOSITORY.LOG</span>
+                <div class="flex gap-1"><span class="w-2 h-2 bg-outline-variant"></span><span class="w-2 h-2 bg-outline-variant"></span><span class="w-2 h-2 bg-outline-variant"></span></div>
+            </div>
+            <div class="p-stack-md">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter auto-rows-fr">
+                    <!-- Project 1 -->
+                    <div class="border border-outline-variant p-4 flex flex-col gap-2 bg-surface-container-low/30 transition-all project-card cursor-pointer hover:border-primary-fixed-dim hover:shadow-[0_0_10px_rgba(0,230,57,0.1)] group relative overflow-hidden" onclick="openCaseStudy('medrussia')">
+                        <div class="flex justify-between items-center z-10 relative">
+                            <h4 class="font-headline-md text-headline-md text-secondary-fixed text-lg group-hover:glitch">&gt; MedRussia, MBBS Russia</h4>
+                            <span class="material-symbols-outlined text-outline-variant transition-transform transform group-hover:text-primary-fixed-dim">open_in_new</span>
+                        </div>
+                        <div class="flex justify-between items-center mt-2 z-10 relative">
+                            <span class="font-code-sm text-code-sm text-primary-fixed-dim">[Web Architecture]</span>
+                            <span class="font-code-sm text-code-sm text-on-surface-variant border border-outline-variant px-2 py-0.5 text-xs group-hover:bg-primary-fixed-dim group-hover:text-background transition-colors">VIEW CASE STUDY</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="border border-outline-variant p-4 flex flex-col gap-2 bg-surface-container-low/30 transition-all project-card cursor-pointer hover:border-primary-fixed-dim hover:shadow-[0_0_10px_rgba(0,230,57,0.1)] group relative overflow-hidden" onclick="openCaseStudy('skindisease')">
+                        <div class="flex justify-between items-center z-10 relative">
+                            <h4 class="font-headline-md text-headline-md text-secondary-fixed text-lg group-hover:glitch">&gt; Skin-Disease-detector</h4>
+                            <span class="material-symbols-outlined text-outline-variant transition-transform transform group-hover:text-primary-fixed-dim">open_in_new</span>
+                        </div>
+                        <div class="flex justify-between items-center mt-2 z-10 relative">
+                            <span class="font-code-sm text-code-sm text-primary-fixed-dim">[Python / PyTorch]</span>
+                            <span class="font-code-sm text-code-sm text-on-surface-variant border border-outline-variant px-2 py-0.5 text-xs group-hover:bg-primary-fixed-dim group-hover:text-background transition-colors">VIEW CASE STUDY</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="border border-outline-variant p-4 flex flex-col gap-2 bg-surface-container-low/30 transition-all project-card cursor-pointer hover:border-primary-fixed-dim hover:shadow-[0_0_10px_rgba(0,230,57,0.1)] group relative overflow-hidden" onclick="openCaseStudy('camera')">
+                        <div class="flex justify-between items-center z-10 relative">
+                            <h4 class="font-headline-md text-headline-md text-secondary-fixed text-lg group-hover:glitch">&gt; Camera-For-Linux-In-Rust</h4>
+                            <span class="material-symbols-outlined text-outline-variant transition-transform transform group-hover:text-primary-fixed-dim">open_in_new</span>
+                        </div>
+                        <div class="flex justify-between items-center mt-2 z-10 relative">
+                            <span class="font-code-sm text-code-sm text-primary-fixed-dim">[Rust / V4L2]</span>
+                            <span class="font-code-sm text-code-sm text-on-surface-variant border border-outline-variant px-2 py-0.5 text-xs group-hover:bg-primary-fixed-dim group-hover:text-background transition-colors">VIEW CASE STUDY</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="border border-outline-variant p-4 flex flex-col gap-2 bg-surface-container-low/30 transition-all project-card cursor-pointer hover:border-primary-fixed-dim hover:shadow-[0_0_10px_rgba(0,230,57,0.1)] group relative overflow-hidden" onclick="openCaseStudy('enma')">
+                        <div class="flex justify-between items-center z-10 relative">
+                            <h4 class="font-headline-md text-headline-md text-secondary-fixed text-lg group-hover:glitch">&gt; ENMA-Linux-ai-assistant</h4>
+                            <span class="material-symbols-outlined text-outline-variant transition-transform transform group-hover:text-primary-fixed-dim">open_in_new</span>
+                        </div>
+                        <div class="flex justify-between items-center mt-2 z-10 relative">
+                            <span class="font-code-sm text-code-sm text-primary-fixed-dim">[Python / AI Agents]</span>
+                            <span class="font-code-sm text-code-sm text-on-surface-variant border border-outline-variant px-2 py-0.5 text-xs group-hover:bg-primary-fixed-dim group-hover:text-background transition-colors">VIEW CASE STUDY</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer JSON Render -->
+    <footer class="w-full bottom-0 border-t border-outline-variant bg-surface-container-lowest relative z-10">
+        <div class="flex flex-col md:flex-row justify-between items-center px-margin py-stack-md w-full max-w-container-max mx-auto gap-stack-sm">
+            <div class="font-label-caps text-label-caps text-on-surface-variant">
+                SYSTEM@MONUGURJAR:~$ ALL RIGHTS RESERVED 2026 | KERNEL V6.8
+            </div>
+            <div class="flex flex-wrap justify-center items-center gap-stack-md font-code-sm text-code-sm">
+                <div class="hidden md:flex items-center border-r border-outline-variant pr-4">
+                    <span class="text-secondary-fixed cursor-pointer hover:underline" onclick="toggleCommandPalette()">CMD_PALETTE (CTRL+K)</span>
+                </div>
+                <a class="text-on-surface-variant hover:text-primary-fixed-dim hover:translate-x-1 transition-transform cursor-pointer" href="https://github.com/MonuGurjar" target="_blank">
+                    [GH: MonuGurjar]
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- VOID AI Assistant Floating Widget -->
+    <div id="void-assistant" class="fixed bottom-4 right-4 z-50 flex flex-col items-end">
+        <!-- Chat Box -->
+        <div id="void-chat" class="hidden window-container w-[calc(100vw-2rem)] sm:w-80 h-[60vh] sm:h-96 mb-2 flex-col bg-surface-container-lowest/90 backdrop-blur-md">
+            <div class="flex justify-between items-center border-b border-outline-variant px-2 py-1 bg-surface-container-low/80">
+                <span class="font-code-sm text-code-sm text-primary-fixed-dim font-bold">VOID_ASSISTANT_V1</span>
+                <button onclick="toggleVoidChat()" class="text-outline-variant hover:text-error"><span class="material-symbols-outlined text-sm">close</span></button>
+            </div>
+            <div id="void-chat-history" class="p-4 flex-grow overflow-y-auto terminal-scroll font-code-sm text-xs flex flex-col gap-2">
+                <div class="text-secondary-fixed">>> SYSTEM_ONLINE. Hello, I am VOID. Ask me anything.</div>
+                <!-- Suggestion Chips -->
+                <div class="flex flex-wrap gap-1 mt-2">
+                    <button class="border border-outline-variant text-[10px] px-2 py-1 hover:bg-surface-variant text-on-surface" onclick="voidSuggest('Tell me about MedRussia')">Tell me about MedRussia</button>
+                    <button class="border border-outline-variant text-[10px] px-2 py-1 hover:bg-surface-variant text-on-surface" onclick="voidSuggest('Explain your AI experience')">Explain your AI experience</button>
+                    <button class="border border-outline-variant text-[10px] px-2 py-1 hover:bg-surface-variant text-on-surface" onclick="voidSuggest('What is your architecture philosophy')">What is your architecture philosophy</button>
+                </div>
+            </div>
+            <div class="border-t border-outline-variant p-2 flex items-center bg-surface-container-low/50">
+                <span class="text-primary-fixed-dim text-xs mr-2">></span>
+                <input type="text" id="void-input" class="bg-transparent border-none outline-none text-on-surface w-full font-code-sm text-xs p-0 focus:ring-0" placeholder="Type query..." autocomplete="off">
+            </div>
+        </div>
+        <!-- Toggle Button -->
+        <button onclick="toggleVoidChat()" class="w-12 h-12 rounded-full bg-surface-container-high border-2 border-primary-fixed-dim flex items-center justify-center text-primary-fixed-dim hover:bg-primary-fixed-dim hover:text-background transition-all shadow-[0_0_15px_rgba(0,230,57,0.4)] group">
+            <span class="material-symbols-outlined group-hover:glitch">robot_2</span>
+        </button>
+    </div>
+
+    <!-- Case Study Modal -->
+    <div id="case-study-modal" class="fixed inset-0 bg-background/90 z-[200] hidden flex justify-center items-center p-4 overlay-blur opacity-0 transition-opacity duration-300">
+        <div class="window-container w-full max-w-4xl max-h-[90vh] flex flex-col shadow-[0_0_50px_rgba(0,230,57,0.2)]">
+            <div class="flex justify-between items-center border-b border-outline-variant px-4 py-2 bg-surface-container-low sticky top-0">
+                <span id="cs-title" class="font-headline-md text-primary-fixed-dim">CASE_STUDY</span>
+                <button onclick="closeCaseStudy()" class="text-outline-variant hover:text-error"><span class="material-symbols-outlined">close</span></button>
+            </div>
+            <div class="p-6 overflow-y-auto terminal-scroll flex flex-col gap-6 font-code-sm text-sm" id="cs-content">
+                <!-- Injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Command Palette Modal -->
+    <div id="command-palette-overlay" class="fixed inset-0 bg-background/80 z-[100] hidden flex justify-center items-start pt-24 overlay-blur opacity-0 transition-opacity duration-200">
+        <div class="window-container w-full max-w-2xl flex flex-col shadow-[0_0_50px_rgba(0,230,57,0.1)] transform scale-95 transition-transform duration-200" id="command-palette-modal">
+            <div class="flex items-center p-4 border-b border-outline-variant bg-surface-container-low">
+                <span class="material-symbols-outlined text-primary-fixed-dim mr-3">search</span>
+                <input type="text" id="cmd-input" class="bg-transparent border-none outline-none text-on-surface font-headline-md text-xl flex-grow focus:ring-0 p-0 placeholder-outline-variant" placeholder="Search commands, projects, files..." autocomplete="off">
+                <span class="font-code-sm text-outline-variant border border-outline-variant px-1 rounded text-xs ml-2">ESC</span>
+            </div>
+            <div class="max-h-96 overflow-y-auto terminal-scroll font-code-sm p-2 flex flex-col gap-1" id="cmd-results">
+                <!-- Results injected by JS -->
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
