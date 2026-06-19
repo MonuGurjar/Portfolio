@@ -1,14 +1,16 @@
 const { createClient } = require('@supabase/supabase-js');
 const Groq = require('groq-sdk');
 
-const supabaseUrl = process.env.SUPABASE_URL;
-const supabaseKey = process.env.SUPABASE_ANON_KEY;
+const supabaseUrl = process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL;
+const supabaseKey = process.env.SUPABASE_ANON_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
 // Initialize Supabase only if keys are present (prevents crash during local dev without .env)
 const supabase = (supabaseUrl && supabaseKey) ? createClient(supabaseUrl, supabaseKey) : null;
 
-const groq = new Groq({
-    apiKey: process.env.GROQ_API_KEY
-});
+// Safely initialize Groq so it doesn't crash the server if the key is missing
+let groq = null;
+if (process.env.GROQ_API_KEY) {
+    groq = new Groq({ apiKey: process.env.GROQ_API_KEY });
+}
 
 // We keep the system prompt here securely in the backend
 const SYSTEM_PROMPT = `You are VOID, an autonomous AI assistant integrated into the portfolio operating system of Monu Gurjar.
@@ -61,13 +63,17 @@ module.exports = async (req, res) => {
             return res.status(400).json({ error: 'Missing message or conversation_id' });
         }
 
+        if (!groq) {
+            return res.status(500).json({ error: 'GROQ_API_KEY environment variable is missing on the server.' });
+        }
+
         // 1. Call Groq AI
         const chatCompletion = await groq.chat.completions.create({
             messages: [
                 { role: "system", content: SYSTEM_PROMPT },
                 { role: "user", content: message }
             ],
-            model: "llama3-8b-8192", // Standard fast groq model
+            model: "llama-3.1-8b-instant", // Updated to the currently supported Groq model
             temperature: 0.7,
             max_tokens: 1024,
         });

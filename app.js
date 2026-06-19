@@ -467,12 +467,15 @@ async function queryAIAssistant(userMessage) {
             })
         });
         
-        if(!response.ok) throw new Error("API Error");
+        if(!response.ok) {
+            const errData = await response.json();
+            throw new Error(errData.error || "API Error");
+        }
         const data = await response.json();
         return data.reply || "[SYSTEM ERROR]: No response received.";
     } catch(e) {
         console.error(e);
-        return "[SYSTEM ERROR]: Cannot connect to AI backend. Ensure environment variables are set.";
+        return `[SYSTEM ERROR]: ${e.message}`;
     }
 }
 
