@@ -26,7 +26,7 @@ A terminal-inspired developer portfolio showcasing projects, case studies, syste
 
 # 🖼 Portfolio Preview
 
-> Replace these placeholders with your actual screenshots.
+
 
 <p align="center">
 
