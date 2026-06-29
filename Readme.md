@@ -126,11 +126,11 @@ Inspired by
 
 ---
 
-## 💻 Interactive Terminal
+## 🖥️ System Archtecture
 
 <p align="center">
 
-<img src="./docs/screenshots/terminal.png" width="100%" alt="Terminal">
+<img src="./docs/screenshots/arch.png" width="100%" alt="About">
 
 </p>
 
@@ -151,38 +151,6 @@ Inspired by
 <p align="center">
 
 <img src="./docs/screenshots/case-study.png" width="100%" alt="Case Study">
-
-</p>
-
----
-
-## 👤 About
-
-<p align="center">
-
-<img src="./docs/screenshots/about.png" width="100%" alt="About">
-
-</p>
-
----
-
-## 📱 Mobile Experience
-
-<p align="center">
-
-<img src="./docs/screenshots/mobile.png" width="40%" alt="Mobile">
-
-</p>
-
----
-
-# 🎬 Demo
-
-> Replace with a GIF demonstrating the portfolio.
-
-<p align="center">
-
-<img src="./docs/demo.gif" width="100%" alt="Demo GIF">
 
 </p>
 
