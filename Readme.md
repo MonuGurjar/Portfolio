@@ -1,10 +1,10 @@
-<div align="center">
-
 # 🚀 Monu Gurjar Portfolio
+
+<div align="center">
 
 ### Software Engineer • AI Systems • Linux • Backend Engineering
 
-A terminal-inspired portfolio showcasing my projects, engineering journey, and software architecture.
+A terminal-inspired developer portfolio showcasing projects, case studies, system architecture, and engineering journey.
 
 <p>
 
@@ -16,34 +16,48 @@ A terminal-inspired portfolio showcasing my projects, engineering journey, and s
 
 </p>
 
-🌐 **Live:** https://yourportfolio.com
+[🌐 Live Demo](https://yourportfolio.com) •
+[📄 Resume](./public/resume.pdf) •
+[💼 LinkedIn](https://linkedin.com/in/yourprofile)
 
 </div>
 
 ---
 
-# Overview
+# 🖼 Portfolio Preview
 
-This isn't a template portfolio.
+> Replace these placeholders with your actual screenshots.
 
-It's designed as an interactive developer workspace inspired by Linux terminals, developer tooling, and system dashboards.
+<p align="center">
 
-Instead of simply listing projects, the portfolio focuses on telling the engineering story behind each product through interactive case studies, architecture diagrams, and live project exploration.
+<img src="./docs/banner.png" width="100%" alt="Portfolio Banner">
+
+</p>
 
 ---
 
-# Features
+# 📖 Overview
 
-## Interactive Terminal
+This portfolio was designed to be more than a personal website.
 
-Execute commands such as:
+Inspired by Linux terminals and developer tooling, it presents projects through interactive case studies instead of traditional portfolio cards.
+
+Every featured project explains the engineering decisions, architecture, technologies, and challenges behind the implementation.
+
+---
+
+# ✨ Features
+
+## 💻 Interactive Terminal
+
+Simulated shell experience supporting commands like
 
 ```bash
 help
 
-projects
-
 whoami
+
+projects
 
 skills
 
@@ -56,78 +70,161 @@ clear
 
 ---
 
-## Case Studies
+## 📚 Project Case Studies
 
-Every featured project contains:
+Each project contains
 
+* Overview
 * Problem Statement
-* Architecture
 * Features
+* Architecture
 * Tech Stack
 * Challenges
 * Lessons Learned
 
 ---
 
-## GitHub Integration
+## 📂 Featured Projects
 
-Displays featured repositories and project information.
-
----
-
-## Responsive Design
-
-Optimized for:
-
-* Desktop
-* Tablet
-* Mobile
+* MedRussia
+* ENMA Linux AI Assistant
+* Camera For Linux In Rust
+* Skin Disease Detector
 
 ---
 
-## Developer Experience
+## 🌙 Modern UI
 
-Inspired by:
+* Terminal-inspired interface
+* Responsive design
+* Smooth animations
+* Dark / Light mode
 
-* Linux terminals
-* VS Code
+---
+
+## ⚡ Developer Experience
+
+Inspired by
+
+* Linux
 * htop
-* Developer dashboards
+* VS Code
+* Terminal UI
+* System dashboards
 
 ---
 
-# Featured Projects
+# 📸 Screenshots
 
-## MedRussia
+## 🏠 Home
 
-AI-assisted student platform for MBBS admissions.
+<p align="center">
 
-* Next.js
-* Supabase
-* MongoDB
-* AI Integration
+<img src="./docs/screenshots/home.png" width="100%" alt="Home">
 
----
-
-## ENMA
-
-Linux AI assistant featuring local LLMs and tool calling.
+</p>
 
 ---
 
-## Camera For Linux In Rust
+## 💻 Interactive Terminal
 
-Memory-safe Linux camera interface using Rust and V4L2.
+<p align="center">
 
----
+<img src="./docs/screenshots/terminal.png" width="100%" alt="Terminal">
 
-## Skin Disease Detector
-
-Deep learning application built with PyTorch.
+</p>
 
 ---
 
-# Technology Stack
+## 📂 Featured Projects
+
+<p align="center">
+
+<img src="./docs/screenshots/projects.png" width="100%" alt="Projects">
+
+</p>
+
+---
+
+## 📖 Project Case Study
+
+<p align="center">
+
+<img src="./docs/screenshots/case-study.png" width="100%" alt="Case Study">
+
+</p>
+
+---
+
+## 👤 About
+
+<p align="center">
+
+<img src="./docs/screenshots/about.png" width="100%" alt="About">
+
+</p>
+
+---
+
+## 📱 Mobile Experience
+
+<p align="center">
+
+<img src="./docs/screenshots/mobile.png" width="40%" alt="Mobile">
+
+</p>
+
+---
+
+# 🎬 Demo
+
+> Replace with a GIF demonstrating the portfolio.
+
+<p align="center">
+
+<img src="./docs/demo.gif" width="100%" alt="Demo GIF">
+
+</p>
+
+---
+
+# 🏗 Architecture
+
+```text
+Visitor
+
+     │
+
+     ▼
+
+Next.js Application
+
+     │
+
+     ▼
+
+Interactive Terminal
+
+     │
+
+     ├──────────────┐
+
+     ▼              ▼
+
+Projects       Case Studies
+
+     │              │
+
+     └──────┬───────┘
+
+            ▼
+
+ GitHub + Resume + Contact
+```
+
+---
+
+# 🛠 Technology Stack
 
 | Category   | Technologies  |
 | ---------- | ------------- |
@@ -135,103 +232,119 @@ Deep learning application built with PyTorch.
 | Language   | TypeScript    |
 | Styling    | Tailwind CSS  |
 | Animation  | Framer Motion |
-| Icons      | Lucide        |
+| Icons      | Lucide React  |
 | Deployment | Vercel        |
 
 ---
 
-# Screenshots
+# 📂 Project Structure
 
 ```text
-Home
+portfolio/
 
-About
+├── app/
 
-Projects
+├── components/
 
-Case Study
+├── hooks/
 
-Interactive Terminal
+├── lib/
 
-Contact
+├── public/
+
+├── docs/
+
+│   ├── banner.png
+
+│   ├── demo.gif
+
+│   └── screenshots/
+
+│       ├── home.png
+
+│       ├── terminal.png
+
+│       ├── projects.png
+
+│       ├── case-study.png
+
+│       ├── about.png
+
+│       └── mobile.png
+
+├── styles/
+
+└── README.md
 ```
 
-Replace with actual screenshots.
-
 ---
 
-# Project Structure
+# 🚀 Local Development
 
-```text
-app/
+Clone the repository
 
-components/
+```bash
+git clone https://github.com/MonuGurjar/portfolio.git
+```
 
-hooks/
+Install dependencies
 
-lib/
+```bash
+npm install
+```
 
-public/
+Run development server
 
-styles/
-
-data/
-
-README.md
+```bash
+npm run dev
 ```
 
 ---
 
-# Design Philosophy
+# 🌟 Roadmap
 
-The portfolio focuses on:
-
-* Simplicity
-* Performance
-* Accessibility
-* Developer Experience
-* Storytelling
-
----
-
-# Performance
-
-* Lighthouse optimized
-* Responsive
-* SEO friendly
-* Lazy loading
-* Optimized images
-* Fast navigation
+* [x] Terminal Interface
+* [x] Project Case Studies
+* [x] Interactive Commands
+* [x] Responsive Design
+* [x] Dark / Light Theme
+* [ ] Blog
+* [ ] Search
+* [ ] Command History
+* [ ] GitHub Live Stats
+* [ ] Terminal Auto-complete
+* [ ] Analytics Dashboard
 
 ---
 
-# Future Improvements
+# 🤝 Connect
 
-* Live GitHub statistics
-* Blog
-* Search
-* Terminal autocomplete
-* Command history
-* Theme customization
+<div align="center">
+
+Portfolio • GitHub • LinkedIn • Email
+
+</div>
 
 ---
 
-# Connect
+# 📄 License
 
-Portfolio
+This portfolio is provided for **showcase purposes only**.
 
-LinkedIn 
+You are welcome to explore the code for learning and inspiration.
 
-GitHub
+Please do not copy, redistribute, or use substantial portions of the design, assets, or implementation without prior permission.
 
-Email
+© 2026 Monu Gurjar. All Rights Reserved.
 
 ---
 
 <div align="center">
 
-### Built with ❤️ using Next.js & TypeScript
+### Designed & Developed by Monu Gurjar
 
-Designed and developed by Monu Gurjar.
+**Building AI-powered systems, Linux tools, and scalable software.**
+
+⭐ If you enjoyed the project, consider giving it a star.
 
 </div>
