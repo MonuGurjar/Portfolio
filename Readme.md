@@ -120,7 +120,7 @@ Inspired by
 
 <p align="center">
 
-<img src="./docs/screenshots/home.png" width="100%" alt="Home">
+<img src="./docs/home.png" width="100%" alt="Home">
 
 </p>
 
@@ -130,7 +130,7 @@ Inspired by
 
 <p align="center">
 
-<img src="./docs/screenshots/arch.png" width="100%" alt="About">
+<img src="./docs/arch.png" width="100%" alt="About">
 
 </p>
 
@@ -140,7 +140,7 @@ Inspired by
 
 <p align="center">
 
-<img src="./docs/screenshots/projects.png" width="100%" alt="Projects">
+<img src="./docs/projects.png" width="100%" alt="Projects">
 
 </p>
 
@@ -150,7 +150,7 @@ Inspired by
 
 <p align="center">
 
-<img src="./docs/screenshots/case-study.png" width="100%" alt="Case Study">
+<img src="./docs/case-study.png" width="100%" alt="Case Study">
 
 </p>
 
