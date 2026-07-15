@@ -16,9 +16,8 @@ A terminal-inspired developer portfolio showcasing projects, case studies, syste
 
 </p>
 
-[🌐 Live Demo](https://yourportfolio.com) •
-[📄 Resume](./public/resume.pdf) •
-[💼 LinkedIn](https://linkedin.com/in/yourprofile)
+[ Live Demo](https://monugurjar.vercel.app) •
+[ LinkedIn](https://linkedin.com/in/m0nugurjar)
 
 </div>
 
@@ -36,7 +35,7 @@ A terminal-inspired developer portfolio showcasing projects, case studies, syste
 
 ---
 
-# 📖 Overview
+#  Overview
 
 This portfolio was designed to be more than a personal website.
 
@@ -46,9 +45,9 @@ Every featured project explains the engineering decisions, architecture, technol
 
 ---
 
-# ✨ Features
+#  Features
 
-## 💻 Interactive Terminal
+##  Interactive Terminal
 
 Simulated shell experience supporting commands like
 
@@ -70,7 +69,7 @@ clear
 
 ---
 
-## 📚 Project Case Studies
+##  Project Case Studies
 
 Each project contains
 
@@ -84,7 +83,7 @@ Each project contains
 
 ---
 
-## 📂 Featured Projects
+##  Featured Projects
 
 * MedRussia
 * ENMA Linux AI Assistant
@@ -93,7 +92,7 @@ Each project contains
 
 ---
 
-## 🌙 Modern UI
+##  Modern UI
 
 * Terminal-inspired interface
 * Responsive design
@@ -102,7 +101,7 @@ Each project contains
 
 ---
 
-## ⚡ Developer Experience
+##  Developer Experience
 
 Inspired by
 
@@ -114,9 +113,9 @@ Inspired by
 
 ---
 
-# 📸 Screenshots
+#  Screenshots
 
-## 🏠 Home
+##  Home
 
 <p align="center">
 
@@ -126,7 +125,7 @@ Inspired by
 
 ---
 
-## 🖥️ System Archtecture
+##  System Archtecture
 
 <p align="center">
 
@@ -136,7 +135,7 @@ Inspired by
 
 ---
 
-## 📂 Featured Projects
+##  Featured Projects
 
 <p align="center">
 
@@ -146,7 +145,7 @@ Inspired by
 
 ---
 
-## 📖 Project Case Study
+##  Project Case Study
 
 <p align="center">
 
@@ -205,7 +204,7 @@ Projects       Case Studies
 
 ---
 
-# 📂 Project Structure
+#  Project Structure
 
 ```text
 portfolio/
@@ -247,7 +246,7 @@ portfolio/
 
 ---
 
-# 🚀 Local Development
+#  Local Development
 
 Clone the repository
 
@@ -269,7 +268,7 @@ npm run dev
 
 ---
 
-# 🌟 Roadmap
+#  Roadmap
 
 * [x] Terminal Interface
 * [x] Project Case Studies
@@ -282,16 +281,6 @@ npm run dev
 * [ ] GitHub Live Stats
 * [ ] Terminal Auto-complete
 * [ ] Analytics Dashboard
-
----
-
-# 🤝 Connect
-
-<div align="center">
-
-Portfolio • GitHub • LinkedIn • Email
-
-</div>
 
 ---
 
