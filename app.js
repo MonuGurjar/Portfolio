@@ -71,7 +71,7 @@ const termOutput = document.getElementById('terminal-output');
 
 const commands = {
     help: "Available commands: help, whoami, skills, projects, resume, github, contact, architecture, models, clear",
-    whoami: "Monu Gurjar - AI Engineer, System Architect, Python Expert.",
+    whoami: "Monu Gurjar - AI Engineer, API & Backend Developer, Python Devloper.",
     skills: "Python [||||||||||] 75%\nProjects Built 8\nAI & ML [|||||||||-] 90%\nLinux [||||||||||] 90%",
     projects: "Loading projects...\n- MedRussia (Web)\n- Skin-Disease-detector (AI)\n- Camera-For-Linux-In-Rust\n- ENMA-Linux-ai-assistant",
     resume: "Accessing secure filesystem...\n[ERROR] Direct download via terminal disabled. Use GUI contact panel.",
