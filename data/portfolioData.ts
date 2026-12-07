@@ -10,477 +10,553 @@ export const PROFILE_INFO = {
   philosophy: "Building systems, not just apps.",
   tagline: "Building complete products, platforms and developer tools.",
   github: "https://github.com/MonuGurjar",
-  portfolio: "https://monugurjar.vercel.app",
+  portfolio: "https://portfolio.voidcore.me",
   linkedin: "https://linkedin.com/in/m0nugurjar",
   email: "contact@example.com",
 };
 
 export const PROJECTS: Project[] = [
   {
-    id: "void",
-    name: "VOID Ecosystem",
-    title: "VOID — Autonomous Linux AI & Aesthetic Computing",
-    tagline: "Autonomous desktop computing, local natural language system execution, and atmospheric 3D visual environments.",
-    category: "[Autonomous AI / 3D Search / Linux]",
+    id: "corex",
+    name: "CoreX",
+    title: "CoreX — Cross-Platform Real-Time Messaging Ecosystem",
+    tagline:
+      "Modern cross-platform messaging platform blending Telegram's broadcast speed with WhatsApp's status stories, powered by a unified Socket.IO, Drizzle, PostgreSQL, Redis & S3 backend across Web, Android, Linux, and Windows.",
+    category: "[Web / Android / Linux / Windows]",
     status: "ACTIVE",
-    tags: ["Autonomous AI", "Linux sysfs", "Three.js / WebGL", "D-Bus", "Arch / Garuda"],
-    githubUrl: "https://github.com/MonuGurjar/VOID-Linux-ai-assistant",
-    demoUrl: "https://voidcore.me",
-    caseStudyId: "void-assistant",
+    tags: ["Kotlin", "React 18", "GTK3 / WebKitGTK", "Socket.IO", "PostgreSQL", "Redis"],
+    githubUrl: "https://github.com/MonuGurjar/CoreX",
+    demoUrl: "https://core-x-rho.vercel.app",
+    caseStudyId: "corex-web",
     items: [
       {
-        id: "void-assistant",
-        name: "VOID Linux AI Assistant",
-        tabLabel: "void ai assistant",
-        title: "VOID Linux AI Assistant — Autonomous Desktop AI Engine",
-        tagline: "Privacy-first, local-first intelligent assistant bringing natural language command execution, system control, and hardware telemetry to Linux.",
-        category: "[Autonomous AI / Linux Systems]",
+        id: "corex-web",
+        name: "CoreX Web Client",
+        tabLabel: "web",
+        title: "CoreX Web Client — Liquid Glass Real-Time Messaging",
+        tagline:
+          "React 18 + Vite web client featuring circular status story rings, capsule channel tabs, squircle message bubbles, and glowing audio waveform voice-note cards.",
+        category: "[React 18 / Vite / Socket.IO]",
         status: "ACTIVE",
-        tags: ["Local LLMs", "Linux sysfs", "D-Bus IPC", "Arch / Garuda", "Autonomous Agent"],
-        githubUrl: "https://github.com/MonuGurjar/VOID-Linux-ai-assistant",
-        caseStudyId: "void-assistant",
+        tags: ["React 18", "Vite", "WebSockets", "Liquid Glass UI", "TypeScript"],
+        githubUrl: "https://github.com/MonuGurjar/CoreX",
+        demoUrl: "https://core-x-rho.vercel.app",
+        caseStudyId: "corex-web",
       },
       {
-        id: "void-core",
-        name: "VOID",
-        tabLabel: "void",
-        title: "VOID — Ecosystem Core Architecture & Engine",
-        tagline: "The core engineering foundation connecting developer workflows, Linux internals, telemetry daemons, and AI agent coordination.",
-        category: "[Ecosystem Architecture / Systems]",
+        id: "corex-android",
+        name: "CoreX Android Client",
+        tabLabel: "android",
+        title: "CoreX Android — Native Kotlin Messaging Client",
+        tagline:
+          "Native Kotlin Android client synced with CoreX-Server for real-time messaging, broadcast channels, status reels, and media uploads via S3 presigned URLs.",
+        category: "[Kotlin / Android / Real-Time]",
         status: "ACTIVE",
-        tags: ["Systems Architecture", "Linux Internals", "Telemetry Daemons", "IPC Message Bus"],
-        githubUrl: "https://github.com/MonuGurjar/VOID",
-        caseStudyId: "void-core",
+        tags: ["Kotlin", "Android SDK", "Socket.IO", "Firebase", "REST API"],
+        githubUrl: "https://github.com/MonuGurjar/CoreX",
+        caseStudyId: "corex-android",
       },
       {
-        id: "void-search",
-        name: "VOID Search Engine",
-        tabLabel: "void search engine",
-        title: "VOID Search Engine — Atmospheric Minimalist 3D Search",
-        tagline: "A private, minimalist search frontend featuring a living 3D icy landscape, floating celestial sphere, and smooth GPU parallax.",
-        category: "[3D Living Landscape / GPU Parallax]",
+        id: "corex-linux",
+        name: "CoreX Linux Desktop Client",
+        tabLabel: "linux",
+        title: "CoreX Linux — Native C + GTK+ 3.0 & WebKitGTK Client",
+        tagline:
+          "Lightweight native Linux desktop binary compiled in C with GTK+ 3.0 and WebKitGTK 4.1 for hardware-accelerated GNOME/Linux desktop integration.",
+        category: "[C / GTK+ 3.0 / WebKitGTK 4.1]",
         status: "ACTIVE",
-        tags: ["Three.js / WebGL", "GPU Parallax", "Minimalist Search", "3D Landscape"],
-        githubUrl: "https://github.com/MonuGurjar/search-engine",
-        demoUrl: "https://voidcore.me",
-        caseStudyId: "void-search",
+        tags: ["C", "GTK+ 3.0", "WebKitGTK 4.1", "Makefile", "Desktop Entry"],
+        githubUrl: "https://github.com/MonuGurjar/CoreX",
+        caseStudyId: "corex-linux",
+      },
+      {
+        id: "corex-windows",
+        name: "CoreX Windows Client",
+        tabLabel: "windows",
+        title: "CoreX Windows — Desktop Messaging Client",
+        tagline:
+          "Native Windows desktop client connected to the unified CoreX-Server (Express, Socket.IO, Drizzle ORM, PostgreSQL, Redis) for seamless multi-device sync.",
+        category: "[Windows Desktop / Real-Time Sync]",
+        status: "ACTIVE",
+        tags: ["Windows", "CoreX-Server", "Socket.IO", "Drizzle ORM", "S3"],
+        githubUrl: "https://github.com/MonuGurjar/CoreX-Server",
+        caseStudyId: "corex-windows",
       },
     ],
   },
   {
+    id: "void-search",
+    name: "search-engine (VoidCore)",
+    title: "VOID Search — Privacy-First Okapi BM25 Search Engine",
+    tagline:
+      "A minimalist, zero-knowledge search engine powered by React 19, TypeScript, Vite, Tailwind CSS v4, Vercel Serverless Functions, and Aiven OpenSearch with Okapi BM25 ranking.",
+    category: "[OpenSearch / Okapi BM25 / React 19]",
+    status: "ACTIVE",
+    tags: ["React 19", "TypeScript", "Vite", "Tailwind v4", "OpenSearch BM25", "Vercel"],
+    githubUrl: "https://github.com/MonuGurjar/search-engine",
+    demoUrl: "https://voidcore.me",
+    caseStudyId: "void-search",
+  },
+  {
+    id: "crawler",
+    name: "VOID Crawler",
+    title: "VOID Crawler — Indexing Control Console & Gemini AI Enricher",
+    tagline:
+      "Decoupled internal engineering console for VOID Search featuring URL scope presets, deep metadata harvesting, server-side Gemini Flash AI enrichment, and 8-thread worker telemetry.",
+    category: "[React 19 / Gemini AI / Python Workers]",
+    status: "ACTIVE",
+    tags: ["React 19", "TypeScript", "Gemini Flash", "Python", "Supabase", "Vite"],
+    githubUrl: "https://github.com/MonuGurjar/crawler",
+    demoUrl: "https://crawler-blond-rho.vercel.app",
+    caseStudyId: "crawler",
+  },
+  {
     id: "acerx",
     name: "AcerX-Nitro-Sense",
-    title: "AcerX — Linux Hardware Management Suite",
-    tagline: "Open-source NitroSense suite for Linux. Granular fan curves, EC & sysfs power modes, and 80% charge limit.",
-    category: "[Linux sysfs / EC / WMI]",
+    title: "AcerX — Open-Source NitroSense Alternative for Linux",
+    tagline:
+      "Unified hardware management suite for Acer Nitro V 15 & Predator laptops on Linux, uniting Linuwu-Sense kernel driver, a Rust daemon (void-controld), and a Tauri v2 + React 19 UI.",
+    category: "[Rust Daemon / Tauri v2 / Linux sysfs]",
     status: "ACTIVE",
-    tags: ["Linux sysfs", "Embedded Controller", "WMI", "TypeScript"],
+    tags: ["Rust", "Tauri v2", "React 19", "TypeScript", "Linuwu-Sense", "ACPI / WMI"],
     githubUrl: "https://github.com/MonuGurjar/AcerX-Nitro-Sense",
-    demoUrl: "https://github.com/MonuGurjar/AcerX-Nitro-Sense",
     caseStudyId: "acerx",
   },
   {
-    id: "medrussia",
-    name: "MedRussia Ecosystem",
-    title: "MedRussia — Multi-Platform Medical Ecosystem",
-    tagline: "End-to-end multi-client platform spanning responsive Next.js web client, native Kotlin Android app, and centralized data layer.",
-    category: "[Web + Native Mobile + Central DB]",
+    id: "void-assistant",
+    name: "VOID Linux AI Assistant",
+    title: "VOID — Autonomous Local-First Linux AI Assistant",
+    tagline:
+      "Privacy-first, local-first AI companion for Arch & Garuda Linux that translates natural language into autonomous Bash execution, system control, and live hardware telemetry via Ollama / vLLM.",
+    category: "[Local LLMs / Arch & Garuda / Bash]",
     status: "ACTIVE",
-    tags: ["Next.js", "Native Kotlin Android", "PostgreSQL", "REST API", "Central DB"],
+    tags: ["Ollama / vLLM", "TypeScript", "Streaming SSE", "Arch / Garuda", "Bash Execution"],
+    githubUrl: "https://github.com/MonuGurjar/VOID-Linux-ai-assistant",
+    caseStudyId: "void-assistant",
+  },
+  {
+    id: "medrussia",
+    name: "MedRussia",
+    title: "MedRussia — Sovereign Medical Education Abroad Platform",
+    tagline:
+      "End-to-end NMC FMGL-compliant MBBS admissions & university governance platform spanning a React 19 web portal and a native Kotlin Jetpack Compose Android app backed by Supabase.",
+    category: "[Web + Native Kotlin Android + Supabase]",
+    status: "ACTIVE",
+    tags: ["React 19", "Kotlin", "Jetpack Compose", "Supabase", "PostgreSQL", "Gemini AI"],
     githubUrl: "https://github.com/MonuGurjar/MedRussia",
     demoUrl: "https://medrussia.voidcore.me",
     caseStudyId: "medrussia-web",
     items: [
       {
         id: "medrussia-web",
-        name: "MedRussia Web Client",
-        tabLabel: "medrussia-web",
-        title: "MedRussia Web Client — Responsive Healthcare Platform",
-        tagline: "Responsive client platform serving medical students and healthcare resources with curriculum search, admissions, and portals.",
-        category: "[Next.js / TypeScript / Web Client]",
+        name: "MedRussia Web Portal",
+        tabLabel: "web",
+        title: "MedRussia Web — React 19 & Supabase Admissions Portal",
+        tagline:
+          "Responsive web platform built with React 19, Vite, TypeScript, Recharts, and Zod for university dossiers, 6-year multi-currency fee schedules, and NMC compliance tracking.",
+        category: "[React 19 / TypeScript / Supabase]",
         status: "ACTIVE",
-        tags: ["Next.js", "TypeScript", "Tailwind CSS", "Healthcare Portal"],
+        tags: ["React 19", "Vite", "TypeScript", "Recharts", "Zod", "Supabase"],
         githubUrl: "https://github.com/MonuGurjar/MedRussia",
         demoUrl: "https://medrussia.voidcore.me",
         caseStudyId: "medrussia-web",
       },
       {
         id: "medrussia-android",
-        name: "MedRussia Native Android",
-        tabLabel: "medrussia-android",
-        title: "MedRussia Native Android — Kotlin & Offline Sync",
-        tagline: "Native Kotlin mobile client for seamless on-the-go offline/online access with local SQLite cache synchronization.",
-        category: "[Kotlin / Jetpack Compose / Android]",
+        name: "MedRussia Android App",
+        tabLabel: "android",
+        title: "MedRussia Android — Kotlin & Jetpack Compose Client",
+        tagline:
+          "Native Kotlin 2.0+ & Material 3 app featuring 38+ Russian medical university dossiers, 6-year INR/RUB budget calculator, 5-stage KYC tracker, document vault, and Gemini AI counselor.",
+        category: "[Kotlin 2.0 / Jetpack Compose / MVI]",
         status: "ACTIVE",
-        tags: ["Kotlin", "Jetpack Compose", "Android SDK", "Offline Cache"],
+        tags: ["Kotlin", "Jetpack Compose", "Supabase", "Coil", "Gemini AI"],
         githubUrl: "https://github.com/MonuGurjar/med-russia-android",
         caseStudyId: "medrussia-android",
-      },
-      {
-        id: "medrussia-doc",
-        name: "MedRussia Documentation",
-        tabLabel: "medrussia-doc",
-        title: "MedRussia Documentation — Central Data Layer & Architecture",
-        tagline: "System architecture, centralized secure database layer, endpoint definitions, and developer guides for the ecosystem.",
-        category: "[Data Layer / API Specs / Docs]",
-        status: "ACTIVE",
-        tags: ["PostgreSQL", "Database Schemas", "System Architecture", "API Documentation"],
-        githubUrl: "https://github.com/MonuGurjar/MedRussia-Documentation",
-        caseStudyId: "medrussia-doc",
       },
     ],
   },
   {
     id: "placementai",
-    name: "PlacementAI Ecosystem",
-    title: "PlacementAI — AI Career & Placement Ecosystem",
-    tagline: "Gemini 2.5 AI ATS resume scoring (.pdf/.docx), interactive technical mock interviews, web platform & Kotlin Android client.",
-    category: "[Gemini 2.5 / Next.js / Kotlin]",
+    name: "PlacementAI",
+    title: "PlacementAI — Gemini 2.5 AI Career & Placement Ecosystem",
+    tagline:
+      "Full-stack placement preparation ecosystem powered by Gemini 2.5 AI for real-time ATS resume scoring (.pdf/.docx/.txt), company roadmaps, mock interviews, and DSA tracking across Web and Android.",
+    category: "[Gemini 2.5 AI / Next.js 16 / Kotlin]",
     status: "ACTIVE",
-    tags: ["Gemini 2.5 AI", "ATS Parser", "Next.js", "Kotlin Android", "MongoDB"],
+    tags: ["Next.js 16", "React 19", "Gemini 2.5 AI", "Kotlin", "MongoDB", "Room DB"],
     githubUrl: "https://github.com/MonuGurjar/AI-Placement-Preparation-Platform",
-    demoUrl: "https://github.com/MonuGurjar/AI-Placement-Preparation-Platform",
-    caseStudyId: "placementai-platform",
+    demoUrl: "https://ai-placement-preparation-platform-seven.vercel.app",
+    caseStudyId: "placementai-web",
     items: [
       {
-        id: "placementai-platform",
-        name: "PlacementAI Platform",
-        tabLabel: "placement ai",
-        title: "PlacementAI Platform — AI Career & Placement Ecosystem",
-        tagline: "AI-powered career & placement preparation ecosystem featuring real-time ATS resume scoring, technical mock interviews & roadmaps.",
-        category: "[Gemini 2.5 AI / Career Ecosystem]",
-        status: "ACTIVE",
-        tags: ["Gemini 2.5 AI", "ATS Parser", "Full-Stack Ecosystem"],
-        githubUrl: "https://github.com/MonuGurjar/AI-Placement-Preparation-Platform",
-        caseStudyId: "placementai-platform",
-      },
-      {
         id: "placementai-web",
-        name: "PlacementAI Web App",
+        name: "PlacementAI Web Platform",
         tabLabel: "web",
-        title: "PlacementAI Web App — Next.js & Gemini 2.5 ATS Scoring",
-        tagline: "Next.js web portal with drag-and-drop PDF/DOCX ATS scoring, interactive AI mock interviews, and MongoDB persistence.",
-        category: "[Next.js / Gemini 2.5 API / Web]",
+        title: "PlacementAI Web — Next.js 16 & Gemini 2.5 ATS Platform",
+        tagline:
+          "Next.js 16 + React 19 platform with drag-and-drop PDF/DOCX/TXT ATS resume analyzer, company-specific hiring roadmaps, AI mock interview simulator, DSA tracker, and MongoDB persistence.",
+        category: "[Next.js 16 / Gemini 2.5 / MongoDB]",
         status: "ACTIVE",
-        tags: ["Next.js", "React", "Gemini 2.5", "ATS Scoring", "MongoDB"],
+        tags: ["Next.js 16", "React 19", "@google/genai", "MongoDB", "Mongoose"],
         githubUrl: "https://github.com/MonuGurjar/AI-Placement-Preparation-Platform",
+        demoUrl: "https://ai-placement-preparation-platform-seven.vercel.app",
         caseStudyId: "placementai-web",
       },
       {
         id: "placementai-android",
-        name: "PlacementAI Native Android App",
+        name: "PlacementAI Android App",
         tabLabel: "android",
-        title: "PlacementAI Native Android App — Kotlin Mobile Prep",
-        tagline: "Native Kotlin mobile client enabling instant mobile resume upload, real-time ATS scoring, and interview prep on the go.",
-        category: "[Kotlin / Native Android SDK]",
+        title: "PlacementAI Android — Kotlin & Voice AI Interview Client",
+        tagline:
+          "Native Kotlin 2.x + Jetpack Compose Material 3 app with PDF ATS scanner, SpeechRecognizer voice AI mock interview room, offline-first Room DB DSA tracker, and company playbooks.",
+        category: "[Kotlin 2.x / Jetpack Compose / Room DB]",
         status: "ACTIVE",
-        tags: ["Kotlin", "Android SDK", "Mobile ATS", "REST Client"],
+        tags: ["Kotlin", "Jetpack Compose", "Room DB", "Retrofit 2", "SpeechRecognizer"],
         githubUrl: "https://github.com/MonuGurjar/placement-ai-android",
         caseStudyId: "placementai-android",
-      },
-      {
-        id: "placementai-doc",
-        name: "PlacementAI Documentation",
-        tabLabel: "doc",
-        title: "PlacementAI Documentation — System Architecture & Pipelines",
-        tagline: "ATS parsing pipeline specifications, prompt engineering schemas, and multi-client database integration architecture.",
-        category: "[System Architecture / AI Pipeline / Docs]",
-        status: "ACTIVE",
-        tags: ["System Architecture", "Prompt Engineering", "Pipelines", "Documentation"],
-        githubUrl: "https://github.com/MonuGurjar/AI-Placement-Preparation-Platform",
-        caseStudyId: "placementai-doc",
       },
     ],
   },
 ];
 
 export const CASE_STUDIES: Record<string, CaseStudy> = {
-  "void-assistant": {
-    id: "void-assistant",
-    title: "VOID Linux AI Assistant — Autonomous Desktop AI Engine",
-    overview: "Privacy-first, local-first intelligent assistant bringing natural language command execution, system control, and hardware telemetry to Linux.",
-    problem: "System administration and Linux hardware control require memorizing obscure CLI flags; existing cloud assistants send private terminal telemetry off-machine.",
-    architecture: "Local LLM Intent Engine ↔ Linux sysfs / D-Bus / Shell Execution Context ↔ Native System Telemetry.",
-    dataset: "Linux command execution ontologies, system telemetry nodes, custom desktop interaction workflows.",
-    model: "Local LLM & Natural Language Intent Engine.",
-    accuracy: "Sub-millisecond local command translation and execution.",
+  "corex-web": {
+    id: "corex-web",
+    title: "CoreX Web Client — Liquid Glass Real-Time Messaging",
+    overview:
+      "Modern cross-platform messaging web client combining WhatsApp-style circular status story rings with Telegram's capsule channel tabs and squircle message bubbles.",
+    problem:
+      "Messaging apps often fragment user experience across platforms or clutter interfaces with noisy channel chrome instead of clean real-time communication.",
+    architecture:
+      "React 18 + Vite Web Client ↔ Socket.IO & REST API (CoreX-Server) ↔ Drizzle ORM / PostgreSQL + Redis + AWS S3 Presigned Media.",
+    dataset: "Real-time chat messages, broadcast channels, status story reels, and voice-note audio streams.",
+    model: "Unified single-source-of-truth WebSocket & REST state engine.",
+    accuracy: "Sub-50ms real-time message delivery across connected web, mobile, and desktop clients.",
     features: [
-      "Privacy-first, local-first natural language command execution",
-      "Real-time Arch & Garuda Linux system control and hardware telemetry",
-      "Sandboxed execution boundaries with autonomous error recovery",
-      "Deep integration with Linux terminal and hardware subsystems",
+      "WhatsApp-style circular status story rings & Telegram capsule tabs (All Chats, Personal, Channels, Groups)",
+      "22px softly rounded squircle message bubbles with asymmetric corners and glowing audio waveform cards",
+      "Unified CoreX-Server backend with JWT auth, rate limiting, Helmet security, and Redis pub/sub",
+      "Zero-clutter Liquid Glass UI across Web and mobile viewports",
     ],
-    challenges: "Safeguarding the host OS from destructive AI-generated bash commands while delivering instantaneous local response times.",
-    github: "https://github.com/MonuGurjar/VOID-Linux-ai-assistant",
+    challenges:
+      "Keeping message state, read receipts, and media streams synchronized instantaneously across heterogeneous Web, Android, Linux, and Windows clients.",
+    github: "https://github.com/MonuGurjar/CoreX",
+    demo: "https://core-x-rho.vercel.app",
+  },
+  "corex-android": {
+    id: "corex-android",
+    title: "CoreX Android — Native Kotlin Messaging Client",
+    overview:
+      "Native Kotlin Android client for the CoreX messaging ecosystem, delivering real-time chats, broadcast channels, and status stories on mobile.",
+    problem:
+      "Web wrappers on Android suffer from sluggish gesture handling, missed push notifications, and poor background socket resilience.",
+    architecture:
+      "Native Kotlin Android Client ↔ Firebase + CoreX-Server (Express / Socket.IO / PostgreSQL / Redis / S3).",
+    dataset: "Encrypted chat threads, status stories, S3 media attachments, and push notification tokens.",
+    model: "Event-driven Socket.IO mobile client with S3 presigned media uploads.",
+    accuracy: "Seamless real-time sync with CoreX-Server across cellular and Wi-Fi transitions.",
+    features: [
+      "Native Kotlin UI matching CoreX Liquid Glass design language",
+      "Real-time Socket.IO messaging, typing indicators, and broadcast channels",
+      "Direct S3 presigned URL media and voice-note upload pipeline",
+      "Push notifications and OTP verification integration",
+    ],
+    challenges:
+      "Managing WebSocket reconnection lifecycles and background message delivery reliably under Android battery optimization constraints.",
+    github: "https://github.com/MonuGurjar/CoreX",
+  },
+  "corex-linux": {
+    id: "corex-linux",
+    title: "CoreX Linux — Native C + GTK+ 3.0 & WebKitGTK Client",
+    overview:
+      "Lightweight native Linux desktop application written in C using GTK+ 3.0 and WebKitGTK 4.1, compiled into a fast native binary with desktop launcher integration.",
+    problem:
+      "Electron-based messaging apps consume hundreds of megabytes of RAM and feel sluggish on Linux tiling and GNOME desktops.",
+    architecture:
+      "C Native Window Host (GTK+ 3.0 / WebKitGTK 4.1) ↔ Hardware-Accelerated Renderer ↔ CoreX-Server (REST + Socket.IO).",
+    dataset: "Native desktop window state, `.desktop` launcher entry, and live WebSocket streams.",
+    model: "Native C + GTK+ 3.0 / WebKitGTK 4.1 thin shell.",
+    accuracy: "Minimal memory footprint with native hardware acceleration on Linux.",
+    features: [
+      "Written in C with GTK+ 3.0 and WebKitGTK 4.1 for native GNOME/Linux integration",
+      "Simple Makefile build producing standalone native binary",
+      "Hardware-accelerated rendering without heavy Electron runtime overhead",
+      "Includes `.desktop` entry for native application launcher support",
+    ],
+    challenges:
+      "Configuring WebKitGTK 4.1 hardware acceleration and clean native window lifecycle hooks across Linux display servers.",
+    github: "https://github.com/MonuGurjar/CoreX",
+  },
+  "corex-windows": {
+    id: "corex-windows",
+    title: "CoreX Windows — Desktop Client & Unified Server",
+    overview:
+      "Windows desktop client backed by CoreX-Server—the TypeScript, Express, Socket.IO, Drizzle ORM, PostgreSQL, and Redis engine powering all CoreX platforms.",
+    problem:
+      "Cross-platform messaging requires a rock-solid, type-safe backend capable of handling concurrent WebSocket rooms, rate-limiting, and media storage.",
+    architecture:
+      "Windows Desktop Client ↔ CoreX-Server (Express, Socket.IO, Drizzle ORM, PostgreSQL, ioredis, AWS S3).",
+    dataset: "User sessions, JWT tokens, message logs, and S3 media objects.",
+    model: "TypeScript Express + Socket.IO + Drizzle ORM + Redis architecture.",
+    accuracy: "Unified state consistency across Web, Android, Linux, and Windows.",
+    features: [
+      "Single-source-of-truth TypeScript backend (`CoreX-Server`) with Drizzle ORM & PostgreSQL",
+      "Redis (`ioredis`) caching and Socket.IO real-time event broadcasting",
+      "AWS S3 presigned URL media storage and bcrypt/JWT authentication",
+      "Full Windows desktop client integration",
+    ],
+    challenges:
+      "Designing a unified REST + WebSocket contract with strict rate limiting and schema safety for four distinct OS clients.",
+    github: "https://github.com/MonuGurjar/CoreX-Server",
   },
   "void-search": {
     id: "void-search",
-    title: "VOID Search Engine — 3D Living Landscape",
-    overview: "A private, minimalist search frontend featuring a living 3D icy landscape, floating celestial sphere, and smooth GPU parallax.",
-    problem: "Mainstream search engines are cluttered with invasive tracking scripts, ads, and lifeless interfaces devoid of aesthetic immersion.",
-    architecture: "Three.js / WebGL Living Shaders ↔ GPU Parallax Matrix ↔ Privacy-Preserving Search API ↔ Next.js.",
-    dataset: "Custom GLSL procedural terrain shaders, celestial sphere geometry, privacy-filtered search index.",
-    model: "GLSL Shader & GPU Parallax Pipeline.",
-    accuracy: "Fluid 60 FPS real-time WebGL rendering across mobile & desktop.",
+    title: "VOID Search (VoidCore) — Privacy-First Okapi BM25 Search Engine",
+    overview:
+      "A minimalist, zero-knowledge search engine built with React 19, TypeScript, Vite, Tailwind CSS v4, Vercel Serverless Functions, and Aiven OpenSearch.",
+    problem:
+      "Mainstream search engines monetize user telemetry, build persistent advertising dossiers, and route clicks through tracking redirects.",
+    architecture:
+      "React 19 + Vite Frontend ↔ Same-Origin Vercel Serverless Functions (TLS 1.3) ↔ Aiven OpenSearch Cluster (Okapi BM25).",
+    dataset: "Indexed web documents weighted across title, keywords, description, headings, and body content.",
+    model: "Multi-field boosted Okapi BM25 statistical relevance ranking (`title^3.5`, `keywords^2.5`, `description^2.0`, `headings^1.5`, `content^1.0`).",
+    accuracy: "Zero client-side tracking with instant server-side BM25 ranked web & image results.",
     features: [
-      "Atmospheric living 3D icy landscape with real-time lighting",
-      "Floating celestial sphere with smooth GPU parallax tracking",
-      "Zero-tracking, privacy-first search querying experience",
-      "Ultra-clean, minimalist typographic HUD",
+      "Zero-knowledge architecture: all OpenSearch queries execute server-side over TLS 1.3",
+      "Multi-field boosted Okapi BM25 ranking for high-precision technical and web discovery",
+      "Native phrase matching (`\"exact phrase\"`), domain filtering (`site:`), and term exclusions (`-term`)",
+      "Sanitized `<mark>` excerpt highlighting with zero third-party trackers or redirect proxies",
     ],
-    challenges: "Optimizing procedural GLSL shaders and GPU parallax computations to render smoothly across low-power mobile GPUs without battery drain.",
+    challenges:
+      "Tuning multi-field BM25 boost weights and query operator parsing while keeping serverless cold-start latency minimal.",
     github: "https://github.com/MonuGurjar/search-engine",
     demo: "https://voidcore.me",
   },
-  "void-core": {
-    id: "void-core",
-    title: "VOID Core — Ecosystem Architecture",
-    overview: "The core engineering foundation connecting developer workflows, Linux internals, telemetry daemons, and AI agent coordination.",
-    problem: "Connecting diverse developer workflows, Linux subsystems, and local AI agent runtimes requires a robust, unified engineering backbone.",
-    architecture: "Daemon Event Loop ↔ IPC / Sockets ↔ Linux Kernel sysfs / Hardware Telemetry ↔ AI Workflow Dispatcher.",
-    dataset: "Ecosystem configuration schemas, IPC protocol specs, developer workflow graphs.",
-    model: "Event-driven modular architecture.",
-    accuracy: "Zero-overhead background daemon footprint.",
+  crawler: {
+    id: "crawler",
+    title: "VOID Crawler — Indexing Control Console & Gemini AI Enricher",
+    overview:
+      "Internal engineering control dashboard for the VOID Search infrastructure, completely decoupled from the public search interface.",
+    problem:
+      "Building a high-signal search index requires strict domain scoping, deep metadata extraction, and intelligent semantic tagging without exposing internal controls.",
+    architecture:
+      "React 19 + Vite Console ↔ Server-Side Gemini Flash Enrichment ↔ 8-Thread Python Worker Pool ↔ Supabase & OpenSearch Sync.",
+    dataset: "URL scope profiles, Open Graph cards, H1–H3 hierarchies, canonical URLs, and AI-extracted entities.",
+    model: "Google Gemini Flash multi-model rotation + 8-thread Python crawler worker pool.",
+    accuracy: "Automated semantic enrichment with resilient model fallback and live scope validation.",
     features: [
-      "Core engineering foundation for autonomous desktop computing",
-      "Modular plugin & daemon architecture for Linux workflows",
-      "Unified hardware telemetry and IPC message bus",
-      "Developer-first extensibility and system monitoring",
+      "5 built-in URL scope presets (Technical Docs, Research Papers, Deep Web, Quick Seed, Custom) with regex exclusions",
+      "Live URL extraction harvesting canonicals, HTTP status/latency, Open Graph cards, and heading hierarchies",
+      "Server-side Gemini Flash AI enrichment generating summaries, categories, named entities, and ranking weights",
+      "8-thread worker pool telemetry and automated Supabase/OpenSearch storage sync",
     ],
-    challenges: "Designing a lightweight, zero-latency IPC message bus between user space desktop interfaces and background Linux telemetry daemons.",
-    github: "https://github.com/MonuGurjar/VOID",
+    challenges:
+      "Coordinating polite crawl rates, regex boundary enforcement, and resilient Gemini API fallback across concurrent worker threads.",
+    github: "https://github.com/MonuGurjar/crawler",
+    demo: "https://crawler-blond-rho.vercel.app",
   },
   acerx: {
     id: "acerx",
-    title: "AcerX — Linux Hardware Management Suite",
-    overview: "Open-source NitroSense alternative tailored for Acer Nitro V 15 & Predator laptops running Linux, providing low-level hardware telemetry and granular thermal control.",
-    problem: "OEM laptop software (like NitroSense) is strictly proprietary to Windows, leaving Linux users without fan curve control, power profile switching, or battery longevity safeguards.",
-    architecture: "Linux Kernel Driver & sysfs / WMI Interface ↔ Embedded Controller (EC) I/O ↔ TypeScript / High-Performance Desktop UI.",
-    dataset: "Direct hardware registers, ACPI DSDT/SSDT tables, sysfs telemetry nodes.",
-    model: "Direct Kernel sysfs / EC Register Mapping.",
-    accuracy: "Zero-latency direct hardware manipulation.",
+    title: "AcerX — Open-Source NitroSense Alternative for Linux",
+    overview:
+      "Unified hardware management suite tailored for Acer Nitro V 15 (ANV15-51 / ANV15-41) and Predator laptops running Linux, replacing Windows-only NitroSense.",
+    problem:
+      "Proprietary OEM tools like NitroSense and PredatorSense are Windows-only, leaving Linux users without fan curve control, power modes, or battery charge limits.",
+    architecture:
+      "Tauri v2 + React 19 UI (`acer-x`) ↔ Privileged Rust Hardware Daemon (`void-controld`) ↔ Linuwu-Sense ACPI/WMI Kernel Module (`sysfs`).",
+    dataset: "Linux sysfs thermal nodes, fan RPM sensors, ACPI/WMI methods, and battery threshold registers.",
+    model: "Memory-safe Rust daemon (`void-controld`) + Kernel `sysfs` / EC register control.",
+    accuracy: "Zero-latency direct hardware telemetry and thermal profile switching.",
     features: [
-      "Direct kernel sysfs and embedded controller (EC) register control",
-      "Granular custom fan curve profiles & real-time RPM/thermal sensors",
-      "Instant switching between Quiet, Default, Performance, and Turbo modes",
-      "Configurable 80% battery charging threshold to preserve cell health",
-      "Modern, intuitive desktop interface for Linux power users",
+      "Memory-safe privileged Rust hardware daemon (`void-controld`) with systemd service integration",
+      "Cyberpunk Frosted Glassmorphism desktop interface built with Tauri v2 and React 19",
+      "Granular custom fan curve profiles, real-time CPU/GPU thermals, and RPM telemetry",
+      "Power mode switching (Quiet, Default, Performance, Turbo) and 80% battery charge limit",
     ],
-    challenges: "Reverse-engineering proprietary ACPI/WMI methods and writing safe kernel/EC register values without causing ACPI thermal lockups or kernel panics.",
+    challenges:
+      "Interfacing safely with ACPI/WMI kernel modules (`Linuwu-Sense`) from a privileged Rust daemon without risking thermal lockups.",
     github: "https://github.com/MonuGurjar/AcerX-Nitro-Sense",
-    demo: "https://github.com/MonuGurjar/AcerX-Nitro-Sense",
   },
-  medrussia: {
-    id: "medrussia",
-    title: "MedRussia — Multi-Platform Medical Product Ecosystem",
-    overview: "End-to-end multi-client platform serving medical students and healthcare resources across responsive web and native Android clients backed by a central source of truth.",
-    problem: "Medical students studying abroad lack a single synchronized platform for verified educational resources, admissions guidance, and institutional catalogs with offline capability.",
-    architecture: "Web Client (Next.js) + Native Android App (Kotlin) ↔ Central Data Layer & Schemas ↔ PostgreSQL / Microservices.",
-    dataset: "Medical curriculum data, university accreditation databases, student admission pipelines.",
-    model: "Relational data pipelines & search indexing.",
-    accuracy: "99.9% uptime with offline SQLite local caching on mobile.",
+  "void-assistant": {
+    id: "void-assistant",
+    title: "VOID — Autonomous Local-First Linux AI Assistant",
+    overview:
+      "Privacy-first, local-first desktop AI assistant for Arch and Garuda Linux that executes terminal operations autonomously and surfaces live hardware telemetry.",
+    problem:
+      "Cloud AI assistants send private terminal commands and system logs off-machine and lack native integration with Arch/Garuda Linux tooling.",
+    architecture:
+      "Dark Glassmorphism UI (`#070B0E`) ↔ Streaming SSE Engine ↔ Local LLM (Ollama / vLLM) ↔ Autonomous Bash Execution (`terminal_execute`).",
+    dataset: "Arch/Garuda command ontologies (`pacman`, `garuda-update`, `journalctl`, `inxi`), chat history, and live telemetry.",
+    model: "Local LLMs via Ollama / vLLM with `<think>` reasoning accordion and repetition safeguards.",
+    accuracy: "100% local execution with zero cloud telemetry and instant stream abort controls.",
     features: [
-      "Next.js web client with responsive multi-tier navigation",
-      "Native Kotlin Android mobile app with seamless offline/online caching",
-      "Centralized source-of-truth database layer and automated schema migrations",
-      "Comprehensive developer documentation & system architecture blueprints",
+      "100% local & private inference via Ollama / vLLM with zero external telemetry",
+      "Autonomous Bash execution (`terminal_execute`) with native Arch & Garuda resolvers",
+      "Streaming SSE engine with `<think>` accordion parsing, `Esc` abort, and repetition safeguards",
+      "3-column dark glassmorphism UI with persistent chat history and live hardware telemetry",
     ],
-    challenges: "Ensuring continuous state and data synchronization between native Kotlin mobile clients and Next.js web instances while upholding strict data privacy standards.",
-    github: "https://github.com/MonuGurjar/MedRussia",
-    demo: "https://medrussia.voidcore.me",
+    challenges:
+      "Preventing LLM token repetition loops and safeguarding autonomous Bash execution while keeping local streaming responsive.",
+    github: "https://github.com/MonuGurjar/VOID-Linux-ai-assistant",
   },
   "medrussia-web": {
     id: "medrussia-web",
-    title: "MedRussia Web Client — Responsive Healthcare Platform",
-    overview: "Production Next.js client serving healthcare resources, curriculum lookup, and admissions guidance with fast server-side rendering.",
-    problem: "Students and faculty needed high-speed web access across low-bandwidth international network routes.",
-    architecture: "Next.js App Router ↔ TypeScript ↔ Tailwind CSS ↔ REST API ↔ PostgreSQL.",
-    dataset: "Medical school registries, academic curricula, clinical licensing requirements.",
-    model: "Server-side rendering with edge caching.",
-    accuracy: "100% responsive across desktop, tablet, and mobile browsers.",
+    title: "MedRussia Web — Sovereign Medical Education Portal",
+    overview:
+      "End-to-end digital platform helping Indian medical aspirants navigate NMC FMGL-compliant MBBS admissions in Russian Medical Universities.",
+    problem:
+      "Foreign medical education suffers from opaque agent markups, fragmented paperwork, and compliance risks against NMC FMGL Regulations 2021.",
+    architecture:
+      "React 19 + Vite + TypeScript + Recharts + Zod ↔ Supabase (PostgreSQL, Auth, Storage) ↔ Unified Admission Pipeline.",
+    dataset: "38+ NMC-recognized Russian medical university dossiers, 6-year INR/RUB fee schedules, and KYC milestones.",
+    model: "Schema-validated React 19 + Supabase relational data pipeline.",
+    accuracy: "100% NMC FMGL-compliant fee transparency and 5-stage milestone tracking.",
     features: [
-      "High-performance Next.js web application with optimized image and asset delivery",
-      "Dynamic curriculum explorer and university admission pipelines",
-      "Verified medical study material directories with instant search filtering",
-      "Centralized authentication with role-based dashboard access",
+      "Detailed dossiers, tuition, hostel reviews, and NMC accreditation for 38+ Russian universities",
+      "Transparent 6-year multi-currency (INR/RUB) financial planner with Recharts visualizations",
+      "Automated 5-stage admission milestone and tamper-evident document vault",
+      "Strict Zod schema validation and Supabase row-level security",
     ],
-    challenges: "Optimizing bundle size and client-side data fetching for international students accessing the platform on mobile networks.",
+    challenges:
+      "Modeling multi-currency 6-year tuition/living schedules and strict NMC regulatory checklists into a clean, transparent UX.",
     github: "https://github.com/MonuGurjar/MedRussia",
     demo: "https://medrussia.voidcore.me",
   },
   "medrussia-android": {
     id: "medrussia-android",
-    title: "MedRussia Native Android — Kotlin & Offline Sync",
-    overview: "Native Android application built with Kotlin and Jetpack Compose, delivering seamless on-the-go offline and online access to medical resources.",
-    problem: "Medical students in clinical settings often face poor connectivity and need instant offline access to critical handbooks and notes.",
-    architecture: "Native Kotlin ↔ Jetpack Compose ↔ Room SQLite Cache ↔ Retrofit REST Client ↔ Central DB.",
-    dataset: "Cached medical textbooks, clinical references, offline student notes.",
-    model: "Offline-first Room database synchronization pipeline.",
-    accuracy: "Zero-latency offline document browsing with automatic delta syncing.",
+    title: "MedRussia Android — Kotlin & Jetpack Compose Client",
+    overview:
+      "Native Android application built with Kotlin 2.0+ and Jetpack Compose (Material 3) for Indian medical aspirants pursuing MBBS in Russia.",
+    problem:
+      "Students and parents need portable, real-time access to university comparisons, KYC document vaults, and admissions counseling on mobile.",
+    architecture:
+      "Kotlin 2.0+ / Jetpack Compose (Material 3) ↔ MVI / MVVM Clean Architecture (StateFlow) ↔ Supabase (PostgreSQL, Auth, Storage) + Gemini AI.",
+    dataset: "University dossiers, INR/RUB budget calculations, KYC document status, and Gemini counseling prompts.",
+    model: "Clean Architecture MVI/MVVM with Kotlin Coroutines, Coil Compose, and Gemini AI counselor.",
+    accuracy: "Real-time admission milestone tracking synced with Supabase.",
     features: [
-      "Modern Jetpack Compose UI following Material Design guidelines",
-      "Full offline caching with Room SQLite database for clinical reference material",
-      "Background data synchronization worker daemons using Android WorkManager",
-      "Biometric authentication and secure local credential storage",
+      "University Explorer covering 38+ top NMC-recognized Russian medical universities",
+      "Dynamic 6-Year Budget Calculator with live INR/RUB currency conversions",
+      "Real-time Admission & KYC Tracker (Form → Verification → Admission Letter → Invitation → Visa → Departure)",
+      "Secure Document Vault, Supabase Auth, and Gemini AI Admissions Counselor for NEET cutoffs & visas",
     ],
-    challenges: "Handling bidirectional delta syncing between Room DB and PostgreSQL without race conditions when network connectivity is restored.",
+    challenges:
+      "Synchronizing multi-stage KYC document uploads and real-time admission status updates cleanly in Jetpack Compose.",
     github: "https://github.com/MonuGurjar/med-russia-android",
-    demo: "https://github.com/MonuGurjar/med-russia-android",
-  },
-  "medrussia-doc": {
-    id: "medrussia-doc",
-    title: "MedRussia Documentation — Central Data Layer & Architecture",
-    overview: "Ecosystem architectural blueprints, unified database schemas (PostgreSQL), RESTful API specifications, and developer guides.",
-    problem: "Multi-client systems experience schema drift and endpoint inconsistencies without authoritative architecture documentation and centralized migrations.",
-    architecture: "PostgreSQL Database Layer ↔ OpenAPI 3.0 Specifications ↔ Architecture Blueprint Daemons.",
-    dataset: "Relational entity diagrams, migration histories, OpenAPI endpoints, access policies.",
-    model: "Centralized relational data modeling & schema validation.",
-    accuracy: "100% endpoint coverage with strict schema contract enforcement.",
-    features: [
-      "Central source of truth connecting Web, Android, and service workers",
-      "Declarative database schema definitions and automated migration scripts",
-      "Comprehensive REST API documentation with sample request/response payloads",
-      "Security audit guidelines, role permissions, and deployment topology specs",
-    ],
-    challenges: "Designing clean normalized relational schemas that serve both web dashboards and offline mobile SQLite queries efficiently.",
-    github: "https://github.com/MonuGurjar/MedRussia-Documentation",
-  },
-  placementai: {
-    id: "placementai",
-    title: "PlacementAI — AI-Powered Career & Placement Ecosystem",
-    overview: "Comprehensive placement preparation ecosystem leveraging Gemini 2.5 AI for real-time ATS resume scoring, interactive mock interviews, and personalized career roadmaps.",
-    problem: "Job seekers face high ATS rejection rates due to obscure parser criteria and lack accessible real-time technical mock interviews with actionable feedback.",
-    architecture: "Next.js Frontend + Native Kotlin Android App ↔ Gemini 2.5 AI Engine ↔ ATS Document Parsing Pipeline (.pdf / .docx) ↔ MongoDB.",
-    dataset: "10,000+ industry job descriptions, ATS scoring rubrics, technical interview ontologies.",
-    model: "Gemini 2.5 AI with structured prompt engineering & custom document tokenizers.",
-    accuracy: "Deterministic scoring correlation with industry ATS parsers.",
-    features: [
-      "Drag-and-drop real-time ATS resume scoring for PDF and DOCX files",
-      "Dynamic AI-driven technical mock interviews with instantaneous feedback",
-      "Personalized skill gap roadmaps based on targeted job descriptions",
-      "Native Android Kotlin application for mobile scoring and practice on the go",
-      "Secure persistent storage and history tracking with MongoDB",
-    ],
-    challenges: "Building robust multi-format document parsing (.pdf, .docx) that extracts tabular text accurately and engineering strict prompts for deterministic scoring evaluations.",
-    github: "https://github.com/MonuGurjar/AI-Placement-Preparation-Platform",
-    demo: "https://github.com/MonuGurjar/AI-Placement-Preparation-Platform",
-  },
-  "placementai-platform": {
-    id: "placementai-platform",
-    title: "PlacementAI Platform — AI Career & Placement Ecosystem",
-    overview: "Complete career enablement platform orchestrating resume scoring, interactive AI technical mock interviews, and custom roadmaps across Web and Native Android.",
-    problem: "Graduates and engineers lack automated diagnostic tools to evaluate resume formatting against modern ATS filters before submitting applications.",
-    architecture: "Full Ecosystem Architecture: Web + Android ↔ Gemini 2.5 Gateway ↔ Resume Tokenizer ↔ MongoDB.",
-    dataset: "Technical hiring benchmarks, resume rubrics, coding interview question banks.",
-    model: "Multi-client platform architecture with unified Gemini 2.5 backend.",
-    accuracy: "Comprehensive diagnostic reports in under 3 seconds.",
-    features: [
-      "Complete cross-platform placement preparation ecosystem",
-      "Centralized profile and interview history synchronization across web and mobile",
-      "Gemini 2.5 AI fine-tuned evaluation logic for strict technical assessments",
-      "Targeted learning roadmaps and curated question practice environments",
-    ],
-    challenges: "Unifying mobile and desktop assessment state while ensuring real-time response generation with low latency.",
-    github: "https://github.com/MonuGurjar/AI-Placement-Preparation-Platform",
-    demo: "https://github.com/MonuGurjar/AI-Placement-Preparation-Platform",
   },
   "placementai-web": {
     id: "placementai-web",
-    title: "PlacementAI Web App — Next.js & Gemini 2.5 ATS Scoring",
-    overview: "Responsive Next.js web application featuring drag-and-drop resume parsing (.pdf, .docx), real-time ATS match scoring, and conversational AI mock interviews.",
-    problem: "Web-based PDF/DOCX parsing often mangles multi-column resumes, resulting in inaccurate keyword extraction.",
-    architecture: "Next.js App Router ↔ React ↔ Gemini 2.5 API ↔ Document Tokenizer ↔ MongoDB.",
-    dataset: "Standard resume templates, ATS parsing matrices, industry job requirements.",
-    model: "Gemini 2.5 AI with schema-enforced JSON evaluation outputs.",
-    accuracy: "Accurate multi-column resume text extraction and ATS scoring.",
+    title: "PlacementAI Web — Next.js 16 & Gemini 2.5 ATS Platform",
+    overview:
+      "Full-stack placement preparation platform powered by Next.js 16, React 19, Gemini 2.5 AI (`@google/genai`), and MongoDB persistence.",
+    problem:
+      "Students face opaque ATS resume rejections and lack structured, role-specific mock interview feedback before campus placements.",
+    architecture:
+      "Next.js 16 (App Router) + React 19 ↔ Google Gemini 2.5 AI SDK (`@google/genai`) ↔ MongoDB / Mongoose + bcryptjs.",
+    dataset: "Uploaded `.pdf`/`.docx`/`.txt` resumes, company hiring roadmaps, STAR interview rubrics, and DSA problem sets.",
+    model: "Gemini 2.5 AI for ATS scoring, missing keyword extraction, and STAR interview evaluation.",
+    accuracy: "Instant role-specific ATS match scoring, bullet optimizations, and readiness analytics.",
     features: [
-      "Drag-and-drop file upload supporting PDF and DOCX documents",
-      "Visual ATS score breakdown: formatting, keywords, experience, and impact metrics",
-      "Interactive audio/text technical mock interview interface powered by Gemini 2.5",
-      "Personalized improvement suggestions with side-by-side resume diffing",
+      "Drag-and-drop AI Resume & ATS Analyzer (`.pdf`, `.docx`, `.txt`) with keyword gap & bullet optimization",
+      "Company-specific hiring roadmaps (Google, Amazon, Microsoft, Meta, TCS, Uber)",
+      "AI Mock Interview Simulator evaluating technical accuracy, clarity, and STAR framework",
+      "Interactive DSA Preparation Tracker, competitive programming stats, and MongoDB history persistence",
     ],
-    challenges: "Handling diverse document encodings and generating structured JSON evaluations reliably without LLM hallucination.",
+    challenges:
+      "Extracting clean text from varied `.pdf` and `.docx` resume layouts and enforcing structured Gemini 2.5 scoring outputs.",
     github: "https://github.com/MonuGurjar/AI-Placement-Preparation-Platform",
-    demo: "https://github.com/MonuGurjar/AI-Placement-Preparation-Platform",
+    demo: "https://ai-placement-preparation-platform-seven.vercel.app",
   },
   "placementai-android": {
     id: "placementai-android",
-    title: "PlacementAI Native Android App — Kotlin Mobile Prep",
-    overview: "Native Android application built with Kotlin providing students with on-the-go ATS resume uploads, quick scoring audits, and mobile interview practice.",
-    problem: "Students frequently review applications and receive recruiter calls on mobile devices where desktop web tools are cumbersome.",
-    architecture: "Native Kotlin ↔ Android Storage Access Framework ↔ Gemini AI API ↔ Retrofit ↔ Room DB.",
-    dataset: "Mobile-optimized interview cards, offline rubric cache, resume metadata.",
-    model: "Native Android client architecture with cloud AI integration.",
-    accuracy: "Instant mobile document picking and streaming interview feedback.",
+    title: "PlacementAI Android — Kotlin & Voice AI Interview Client",
+    overview:
+      "Official native Android client for PlacementAI built with Kotlin 2.x, Jetpack Compose, Material 3, Room DB, and Android SpeechRecognizer.",
+    problem:
+      "Students preparing for placements need an offline-capable DSA tracker and voice-interactive mock interview practice directly on their phones.",
+    architecture:
+      "Kotlin 2.x / Jetpack Compose (Material 3) ↔ Clean Architecture (MVVM/MVI + StateFlow) ↔ Room DB + Retrofit 2 / OkHttp 4 + Gemini API.",
+    dataset: "Offline DSA problem banks, company playbooks, voice interview transcripts, and PDF resume scans.",
+    model: "Gemini API + Android `SpeechRecognizer` + Offline-first Room DB.",
+    accuracy: "Real-time voice speech-to-text mock interviews and instant offline DSA tracking.",
     features: [
-      "Native Android file picker integration with Storage Access Framework",
-      "Instant mobile ATS scoring cards with color-coded qualification indicators",
-      "Voice-enabled mobile interview simulation mode with speech-to-text integration",
-      "Offline review mode for previously analyzed resumes and interview transcripts",
+      "Native PDF ATS Resume Scanner using Android Document Picker (`GetContent`)",
+      "Voice AI Mock Interview Room with Android `SpeechRecognizer`, live audio waveforms & STAR feedback",
+      "Offline-first DSA Problem Tracker with difficulty filters, company tags & Room DB sync",
+      "Company Playbooks and Readiness Dashboard with probability gauge and daily streaks",
     ],
-    challenges: "Safely processing large PDF/DOCX files on resource-constrained mobile hardware without UI thread jank.",
+    challenges:
+      "Coordinating real-time `SpeechRecognizer` audio streams with responsive Compose waveform animations and offline Room DB caching.",
     github: "https://github.com/MonuGurjar/placement-ai-android",
-    demo: "https://github.com/MonuGurjar/placement-ai-android",
-  },
-  "placementai-doc": {
-    id: "placementai-doc",
-    title: "PlacementAI Documentation — System Architecture & Pipelines",
-    overview: "System design specifications, Gemini 2.5 prompt engineering pipelines, ATS parsing heuristic documentation, and data schemas.",
-    problem: "Complex AI evaluation pipelines require strict schema contracts and reproducibility for consistent scoring across client apps.",
-    architecture: "System Architecture Blueprints ↔ Prompt Versioning ↔ API Contracts ↔ MongoDB Schema Specs.",
-    dataset: "Evaluation rubrics, prompt templates, ATS parsing heuristics, API contracts.",
-    model: "Deterministic AI prompting specification framework.",
-    accuracy: "100% architectural contract consistency across Web and Android clients.",
-    features: [
-      "Detailed end-to-end pipeline blueprints from document upload to AI evaluation",
-      "Versioned prompt engineering templates for Gemini 2.5 scoring and interviews",
-      "MongoDB database collection schemas and indexing strategies",
-      "API contract specifications and integration guides for third-party tools",
-    ],
-    challenges: "Maintaining deterministic scoring behavior across LLM model iterations through rigorous prompt testing suites.",
-    github: "https://github.com/MonuGurjar/AI-Placement-Preparation-Platform",
   },
 };
 
 export const PRODUCTION_ENDPOINTS: ProductionEndpoint[] = [
   {
-    name: "VOID Search Engine",
+    name: "CoreX",
+    domain: "core-x-rho.vercel.app",
+    service: "Cross-Platform Real-Time Messaging",
+    url: "https://core-x-rho.vercel.app",
+    description:
+      "WhatsApp + Telegram hybrid messaging ecosystem across Web, Android, Linux (GTK3/WebKitGTK), and Windows backed by Socket.IO, PostgreSQL, Redis & S3.",
+    stack: ["React 18", "Kotlin", "C / GTK3", "Socket.IO", "PostgreSQL"],
+    status: "ONLINE",
+    statusColor: "text-[#00e639] border-[#00e639]/40 bg-[#00e639]/10",
+  },
+  {
+    name: "VOID Search (VoidCore)",
     domain: "voidcore.me",
-    service: "3D Living Landscape & Parallax Search",
+    service: "Privacy-First Okapi BM25 Search",
     url: "https://voidcore.me",
-    description: "Private search frontend with living 3D procedural WebGL terrain, celestial sphere & GPU parallax.",
-    stack: ["Three.js", "WebGL", "Next.js", "SearXNG API"],
+    description:
+      "Zero-knowledge search engine powered by React 19, Vercel Serverless Functions, and Aiven OpenSearch with multi-field Okapi BM25 ranking.",
+    stack: ["React 19", "TypeScript", "Tailwind v4", "OpenSearch BM25"],
     status: "ONLINE",
     statusColor: "text-[#00e639] border-[#00e639]/40 bg-[#00e639]/10",
   },
   {
-    name: "MedRussia Platform",
+    name: "VOID Crawler",
+    domain: "crawler-blond-rho.vercel.app",
+    service: "Indexing Console & Gemini AI Enricher",
+    url: "https://crawler-blond-rho.vercel.app",
+    description:
+      "Decoupled crawler & indexing console with URL scope presets, deep metadata harvesting, Gemini Flash enrichment, and 8-thread worker telemetry.",
+    stack: ["React 19", "Gemini Flash", "Python", "Supabase"],
+    status: "ONLINE",
+    statusColor: "text-[#00e639] border-[#00e639]/40 bg-[#00e639]/10",
+  },
+  {
+    name: "MedRussia",
     domain: "medrussia.voidcore.me",
-    service: "Medical Student & Admission Portal",
+    service: "MBBS Admissions & Governance Portal",
     url: "https://medrussia.voidcore.me",
-    description: "Multi-client healthcare platform serving medical curriculum lookups, admissions, and offline mobile sync.",
-    stack: ["Next.js", "PostgreSQL", "Kotlin Android Sync", "REST"],
+    description:
+      "NMC FMGL-compliant platform for Indian medical aspirants across React 19 web and native Kotlin Jetpack Compose Android.",
+    stack: ["React 19", "Kotlin", "Jetpack Compose", "Supabase"],
     status: "ONLINE",
     statusColor: "text-[#00e639] border-[#00e639]/40 bg-[#00e639]/10",
   },
   {
-    name: "AcerX-Nitro-Sense",
-    domain: "github.com/AcerX",
-    service: "Linux Kernel sysfs & EC Fan Suite",
-    url: "https://github.com/MonuGurjar/AcerX-Nitro-Sense",
-    description: "Granular fan curve interpolation, 80% battery threshold protection & ACPI EC register control.",
-    stack: ["C / Python", "sysfs", "Embedded Controller", "WMI"],
-    status: "SHIPPED",
+    name: "PlacementAI",
+    domain: "ai-placement-preparation-platform-seven.vercel.app",
+    service: "Gemini 2.5 ATS & Interview Platform",
+    url: "https://ai-placement-preparation-platform-seven.vercel.app",
+    description:
+      "Real-time PDF/DOCX/TXT ATS resume scoring, company roadmaps, and AI mock interviews across Next.js 16 web and Kotlin Android.",
+    stack: ["Next.js 16", "Gemini 2.5 AI", "Kotlin", "MongoDB"],
+    status: "DEPLOYED",
     statusColor: "text-[#7df4ff] border-[#7df4ff]/40 bg-[#7df4ff]/10",
   },
   {
-    name: "PlacementAI Platform",
-    domain: "github.com/PlacementAI",
-    service: "AI ATS Scoring & Mock Interviews",
-    url: "https://github.com/MonuGurjar/AI-Placement-Preparation-Platform",
-    description: "Real-time PDF/DOCX tabular ATS resume scoring with Gemini 2.5 AI and native Android app.",
-    stack: ["Gemini 2.5 AI", "Next.js", "Kotlin Android", "MongoDB"],
-    status: "DEPLOYED",
+    name: "AcerX-Nitro-Sense",
+    domain: "github.com/AcerX-Nitro-Sense",
+    service: "Linux Hardware Management Suite",
+    url: "https://github.com/MonuGurjar/AcerX-Nitro-Sense",
+    description:
+      "Open-source NitroSense alternative for Linux combining Linuwu-Sense kernel module, Rust daemon (void-controld), and Tauri v2 + React 19 UI.",
+    stack: ["Rust", "Tauri v2", "React 19", "Linuwu-Sense"],
+    status: "SHIPPED",
     statusColor: "text-[#7df4ff] border-[#7df4ff]/40 bg-[#7df4ff]/10",
   },
 ];
@@ -489,7 +565,7 @@ export const WORKSTATION_SPECS: WorkstationSpec[] = [
   {
     label: "Host Machine",
     value: "Acer Nitro V 15 (ANV15-51)",
-    detail: "Custom fan & EC thermal curve mapping via sysfs",
+    detail: "Custom fan & EC thermal curve mapping via AcerX & Linuwu-Sense",
     color: "text-[#00e639]",
   },
   {
@@ -506,14 +582,14 @@ export const WORKSTATION_SPECS: WorkstationSpec[] = [
   },
   {
     label: "Core Toolchains",
-    value: "Rust (cargo) • Python (uv) • Kotlin",
-    detail: "Android Studio, Neovim (Lua), GCC, Next.js / TypeScript",
+    value: "Rust (cargo) • Python • Kotlin • C",
+    detail: "Tauri v2, GTK+ 3.0, Android Studio, Next.js 16 / React 19",
     color: "text-[#00e639]",
   },
   {
     label: "Edge Network",
     value: "voidcore.me Domain Mesh",
-    detail: "Cloudflare DNS, SSL/TLS 1.3, Vercel Edge Serverless",
+    detail: "Aiven OpenSearch, Supabase, Vercel Edge Serverless, TLS 1.3",
     color: "text-[#7df4ff]",
   },
 ];
@@ -526,84 +602,101 @@ export const AI_MODELS: AIModelStatus[] = [
     statusColor: "text-primary-fixed-dim border-primary-fixed-dim",
   },
   {
-    name: "VOID AI Engine",
-    specs: "Autonomous Linux Desktop Assistant & System Telemetry",
-    status: "RUNNING",
-    statusColor: "text-secondary-fixed border-secondary-fixed",
-  },
-  {
-    name: "VOID 3D Engine",
-    specs: "Three.js / WebGL Celestial GPU Parallax Landscape",
+    name: "Gemini Flash Enricher",
+    specs: "VOID Crawler Metadata & Entity Extraction",
     status: "ACTIVE",
     statusColor: "text-primary-fixed-dim border-primary-fixed-dim",
   },
   {
-    name: "AcerX EC Daemon",
-    specs: "Linux Kernel sysfs & Embedded Controller Interface",
+    name: "Ollama / vLLM Local",
+    specs: "VOID Linux AI Assistant Autonomous Bash Engine",
+    status: "RUNNING",
+    statusColor: "text-secondary-fixed border-secondary-fixed",
+  },
+  {
+    name: "OpenSearch BM25",
+    specs: "VoidCore Multi-Field Statistical Search Ranker",
+    status: "ACTIVE",
+    statusColor: "text-primary-fixed-dim border-primary-fixed-dim",
+  },
+  {
+    name: "void-controld (Rust)",
+    specs: "AcerX Privileged Linux Hardware Daemon",
     status: "LOADED",
     statusColor: "text-secondary-fixed border-secondary-fixed",
   },
 ];
 
 export const COMMANDS: Record<string, string> = {
-  help: "Available commands: help, whoami, profile, skills, projects, stack, uptime, architecture, models, github, contact, clear",
-  whoami: "Unknown Kernel (Monu Gurjar) - Software Engineer | Autonomous AI & Systems Architect | Linux & Hardware Systems Builder.\nTagline: Building complete products, platforms and developer tools. Systems, not just apps.",
+  help: "Available commands: help, whoami, profile, skills, projects, endpoints, stack, uptime, architecture, models, github, contact, clear",
+  whoami:
+    "Unknown Kernel (Monu Gurjar) - Software Engineer | Autonomous AI & Systems Architect | Linux & Hardware Systems Builder.\nTagline: Building complete products, platforms and developer tools. Systems, not just apps.",
   profile: `NAME        : Unknown Kernel (Monu Gurjar)
 ROLE        : Software Engineer
 FOCUS       : Autonomous AI • Cross-Platform Ecosystems • Linux Systems
 ENVIRONMENT : Linux (Arch / Garuda / Custom Kernel Tooling)
-BUILDING    : VOID AI • VOID Search • VOID Core • AcerX • MedRussia • PlacementAI
+BUILDING    : CoreX • VoidCore Search • VOID Crawler • AcerX • VOID Assistant • MedRussia • PlacementAI
 APPROACH    : Build → Break → Understand Internals → Optimize → Ship`,
   skills: `LANGUAGES   : Python, Rust, C, Kotlin, TypeScript, JavaScript, Bash
-SYSTEMS     : Linux Kernel (sysfs, V4L2, EC/WMI), Arch/Garuda, Docker, Git
-AI & ML     : PyTorch, Gemini 2.5 AI, Local LLMs, RAG, Intent Parsing
-FULL-STACK  : Next.js, React, Tailwind CSS, Native Android (Kotlin), Node.js, MongoDB, PostgreSQL`,
+SYSTEMS     : Linux Kernel (sysfs, Linuwu-Sense, EC/WMI), GTK+ 3.0, Tauri v2, Arch/Garuda
+AI & ML     : Gemini 2.5 AI, Gemini Flash, Ollama / vLLM, Okapi BM25, PyTorch
+FULL-STACK  : Next.js 16, React 19, Tailwind CSS, Native Android (Kotlin/Compose), Socket.IO, PostgreSQL, MongoDB`,
   projects: `Loading ecosystems from ./projects...
-🌌 VOID Ecosystem:
-  ├─ void ai assistant  : Privacy-first Autonomous Linux Desktop Assistant
-  ├─ void               : Ecosystem Core Architecture & IPC Daemon Bus
-  └─ void search engine : Minimalist Private Search with 3D Icy Landscape [https://voidcore.me]
-💻 AcerX-Nitro-Sense    : Linux Hardware Management & NitroSense Alternative (sysfs/EC/WMI)
-🏥 MedRussia Ecosystem:
-  ├─ medrussia-web      : Responsive Next.js Web Healthcare Platform [https://medrussia.voidcore.me]
-  ├─ medrussia-android  : Native Kotlin Mobile Client with Offline Cache
-  └─ medrussia-doc      : Architecture, Central Data Layer & REST API Documentation
-🚀 PlacementAI Platform:
-  ├─ placement ai       : AI Career & Placement Ecosystem Engine
-  ├─ web                : Next.js ATS Parser & Gemini 2.5 Mock Interview Portal
-  ├─ android            : Native Kotlin Mobile Placement Preparation Client
-  └─ doc                : ATS Pipeline Specifications & Architecture Docs`,
+💬 CoreX (Web, Android, Linux, Windows):
+  ├─ web       : React 18 + Vite Liquid Glass Messaging [https://core-x-rho.vercel.app]
+  ├─ android   : Native Kotlin Messaging Client
+  ├─ linux     : Native C + GTK+ 3.0 & WebKitGTK 4.1 Desktop Binary
+  └─ windows   : Windows Desktop Client + CoreX-Server (Socket.IO / Drizzle / PostgreSQL / Redis)
+🔍 search-engine (VoidCore):
+  └─ VoidCore  : Privacy-first React 19 + Aiven OpenSearch Okapi BM25 Search [https://voidcore.me]
+🕷️ VOID Crawler:
+  └─ crawler   : Indexing Console, Gemini Flash Enricher & 8-Thread Worker Pool [https://crawler-blond-rho.vercel.app]
+💻 AcerX-Nitro-Sense:
+  └─ acerx     : Open-source NitroSense for Linux (Tauri v2 + Rust daemon + Linuwu-Sense)
+🤖 VOID Linux AI Assistant:
+  └─ void-ai   : Local-first Ollama/vLLM Autonomous Bash Assistant for Arch & Garuda
+🏥 MedRussia (Web, Android):
+  ├─ web       : React 19 + Supabase MBBS Admissions Portal [https://medrussia.voidcore.me]
+  └─ android   : Native Kotlin 2.0 + Jetpack Compose App
+🚀 PlacementAI (Web, Android):
+  ├─ web       : Next.js 16 + Gemini 2.5 ATS & Mock Interview Platform
+  └─ android   : Native Kotlin 2.x + SpeechRecognizer Voice AI Interview App`,
   endpoints: `Verified Live Production Endpoints:
-- https://voidcore.me          [ONLINE] : VOID 3D Search Engine (Three.js WebGL & SearXNG)
-- https://medrussia.voidcore.me [ONLINE] : MedRussia Healthcare Ecosystem (Next.js & PostgreSQL)
-- https://github.com/MonuGurjar/AcerX-Nitro-Sense : Linux Kernel EC Hardware Suite
-- https://github.com/MonuGurjar/AI-Placement-Preparation-Platform : Gemini 2.5 ATS Platform`,
+- https://core-x-rho.vercel.app                                 [ONLINE]  : CoreX Messaging Platform
+- https://voidcore.me                                           [ONLINE]  : VOID Search Engine (OpenSearch BM25)
+- https://crawler-blond-rho.vercel.app                          [ONLINE]  : VOID Crawler & Indexing Console
+- https://medrussia.voidcore.me                                 [ONLINE]  : MedRussia Admissions Portal
+- https://ai-placement-preparation-platform-seven.vercel.app    [DEPLOYED]: PlacementAI Web Platform
+- https://github.com/MonuGurjar/AcerX-Nitro-Sense               [SHIPPED] : AcerX Linux Hardware Suite
+- https://github.com/MonuGurjar/VOID-Linux-ai-assistant         [SHIPPED] : VOID Linux AI Assistant`,
   stack: `╔══════════════════════════════════════════════════════════════╗
 ║                        TECH STACK                            ║
 ╠══════════════════════════════════════════════════════════════╣
-║  🐧 Linux / Sysfs / V4L2   ██████══════════════════  [92%]   ║
-║  🦀 Rust + Systems         ████████████████████      [85%]   ║
-║  🐍 Python (PyTorch / AI)  ████████████████████████  [95%]   ║
+║  🐧 Linux / Sysfs / GTK3   ██████══════════════════  [92%]   ║
+║  🦀 Rust + Tauri v2        ████████████████████      [85%]   ║
+║  🐍 Python (AI / Workers)  ████████████████████████  [95%]   ║
 ║  🟦 TypeScript / Next.js   ████████████████████████  [90%]   ║
-║  🟪 Kotlin (Android)       ████████████████████      [85%]   ║
-║  🔵 C (Systems / Kernel)   ██████████████            [70%]   ║
+║  🟪 Kotlin (Compose)       ████████████████████      [88%]   ║
+║  🔵 C (Systems / GTK3)     ██████████████            [75%]   ║
 ║  🐚 Bash / Shell Scripting █████████████████         [88%]   ║
 ╚══════════════════════════════════════════════════════════════╝`,
   uptime: `SYSTEM STATUS: BUILDING & SHIPPING
 ────────────────────────────────────────────
-  AUTONOMOUS AI              [██████████████████░]  ACTIVE
-  LINUX & HARDWARE SYSTEMS   [██████████████████░]  ACTIVE
-  RUST & SYSTEMS DEV         [████████████████░░░]  ACTIVE
-  ANDROID NATIVE (KOTLIN)    [████████████████░░░]  ACTIVE
-  FULL-STACK PLATFORMS       [██████████████████░]  ACTIVE`,
+  CROSS-PLATFORM (COREX)     [██████████████████░]  ACTIVE
+  SEARCH & CRAWLER (VOID)    [██████████████████░]  ACTIVE
+  LINUX & HARDWARE (ACERX)   [██████████████████░]  ACTIVE
+  ANDROID NATIVE (KOTLIN)    [██████████████████░]  ACTIVE
+  AI PLATFORMS (GEMINI/LLM)  [██████████████████░]  ACTIVE`,
   resume: "Accessing secure filesystem...\n[STATUS] Direct download via terminal disabled. Connect via Contact Channel.",
   github: "Redirecting to https://github.com/MonuGurjar...",
   contact: "GitHub: https://github.com/MonuGurjar\nChannel: contact@example.com",
-  architecture: "Multi-Platform: Next.js Web / Kotlin Android -> FastAPI / Node -> Gemini 2.5 / Local LLM -> Linux sysfs / EC -> PostgreSQL / MongoDB",
-  models: `Active AI Pipelines:
-- Gemini 2.5 AI : ATS scoring, resume feedback & mock interviews (RUNNING)
-- VOID AI Engine: Autonomous Linux desktop assistant & telemetry (ACTIVE)
-- VOID 3D Canvas: WebGL GPU parallax living shaders (RUNNING)`,
+  architecture:
+    "Multi-Platform: React 19 / Next.js 16 / Kotlin Compose / C GTK3 -> Express / Socket.IO / Vercel Edge -> Gemini 2.5 & Local LLMs / OpenSearch BM25 / Rust Daemons -> PostgreSQL / MongoDB / Redis / S3",
+  models: `Active AI & Search Pipelines:
+- Gemini 2.5 AI         : PlacementAI ATS scoring & mock interviews (ACTIVE)
+- Gemini Flash Enricher : VOID Crawler metadata & entity extraction (ACTIVE)
+- Ollama / vLLM Local   : VOID Linux AI Assistant autonomous execution (RUNNING)
+- OpenSearch Okapi BM25 : VoidCore privacy-first statistical ranking (ACTIVE)`,
   clear: "CLEAR",
 
   // Easter Eggs
@@ -612,19 +705,19 @@ FULL-STACK  : Next.js, React, Tailwind CSS, Native Android (Kotlin), Node.js, Mo
 ROLE        : Software Engineer
 FOCUS       : Autonomous AI • Cross-Platform Ecosystems • Linux Systems
 ENVIRONMENT : Linux (Arch / Garuda / Custom Kernel Tooling)
-BUILDING    : VOID AI • VOID Search • VOID Core • AcerX • MedRussia • PlacementAI
+BUILDING    : CoreX • VoidCore Search • VOID Crawler • AcerX • VOID Assistant • MedRussia • PlacementAI
 APPROACH    : Build → Break → Understand Internals → Optimize → Ship`,
   "hack nasa": "Access denied. Target unreachable from user space.",
   coffee: "☕ Dispensing virtual caffeine... Kernel operational.",
 };
 
 export const LOG_MESSAGES = [
-  "VOID: Autonomous Linux engine daemon active.",
-  "VOID Search: 3D celestial GPU parallax canvas loaded.",
-  "VOID Core: Event bus and telemetry synchronization operational.",
-  "AcerX: Polling sysfs/wmi embedded controller telemetry...",
-  "MedRussia: Synchronizing Web & Native Kotlin Android data layers...",
-  "PlacementAI: Gemini 2.5 ATS scoring engine initialized.",
-  "Kernel: Probing /sys/devices and EC registers...",
+  "CoreX: Socket.IO & Redis synced across Web, Android, Linux & Windows.",
+  "VoidCore: Aiven OpenSearch Okapi BM25 query latency 18ms.",
+  "VOID Crawler: 8-thread worker pool & Gemini Flash enricher active.",
+  "AcerX: void-controld Rust daemon polling Linuwu-Sense sysfs...",
+  "VOID Assistant: Local Ollama/vLLM SSE stream engine ready.",
+  "MedRussia: React 19 web & Kotlin Compose Android synced via Supabase.",
+  "PlacementAI: Gemini 2.5 ATS analyzer & SpeechRecognizer room online.",
   "Telemetry: Real-time fan curve and thermal states optimal.",
 ];

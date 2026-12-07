@@ -16,9 +16,10 @@ export default function BootSequence() {
       "Initializing UNKNOWN_KERNEL_OS...",
       "Checking Linux Kernel & sysfs interfaces... OK",
       "Loading GitHub repository daemon (MonuGurjar)... OK",
-      "Initializing VOID Autonomous AI Engine... OK",
-      "Mounting AcerX hardware controllers (EC / WMI)... OK",
-      "Verifying V4L2 device nodes & Rust pipelines... OK",
+      "Initializing CoreX multi-platform messaging mesh... OK",
+      "Connecting VoidCore OpenSearch BM25 & Crawler... OK",
+      "Mounting AcerX Rust daemon (void-controld) & sysfs... OK",
+      "Starting VOID Local Linux AI Assistant... OK",
       "Synchronizing MedRussia & PlacementAI clusters... OK",
       "Systems Operational. Welcome to Unknown Kernel.",
     ];

@@ -5,9 +5,9 @@ import { LOG_MESSAGES } from "@/data/portfolioData";
 
 export default function LiveLogsDaemon() {
   const [logs, setLogs] = useState<Array<{ time: string; msg: string }>>([
-    { time: "00:00:01", msg: "Kernel system daemon initialized." },
-    { time: "00:00:02", msg: "VOID autonomous engine online." },
-    { time: "00:00:03", msg: "AcerX sysfs & EC driver poll active." },
+    { time: "00:00:01", msg: "CoreX Socket.IO & Redis cluster online." },
+    { time: "00:00:02", msg: "VoidCore OpenSearch BM25 & Crawler active." },
+    { time: "00:00:03", msg: "AcerX void-controld Rust daemon polling sysfs." },
   ]);
   const containerRef = useRef<HTMLDivElement>(null);
 

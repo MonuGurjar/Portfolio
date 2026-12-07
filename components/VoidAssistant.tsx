@@ -125,27 +125,27 @@ export default function VoidAssistant() {
             <div className="flex flex-wrap gap-1.5 mt-2 pt-2 border-t border-[#3b4b37]/30">
               <button
                 className="border border-[#3b4b37] text-[10px] px-2 py-1 hover:bg-[#353534] hover:text-[#00e639] text-[#b9ccb2] transition-colors rounded-xs text-left"
-                onClick={() => handleSend("Tell me about VOID Linux Assistant")}
+                onClick={() => handleSend("Tell me about CoreX across Web, Android, Linux, and Windows")}
               >
-                Tell me about VOID
+                Tell me about CoreX
               </button>
               <button
                 className="border border-[#3b4b37] text-[10px] px-2 py-1 hover:bg-[#353534] hover:text-[#00e639] text-[#b9ccb2] transition-colors rounded-xs text-left"
-                onClick={() => handleSend("How does AcerX control laptop hardware?")}
+                onClick={() => handleSend("How does AcerX-Nitro-Sense work on Linux?")}
               >
                 How does AcerX work?
               </button>
               <button
                 className="border border-[#3b4b37] text-[10px] px-2 py-1 hover:bg-[#353534] hover:text-[#00e639] text-[#b9ccb2] transition-colors rounded-xs text-left"
-                onClick={() => handleSend("Explain PlacementAI and Gemini 2.5")}
+                onClick={() => handleSend("Explain VoidCore Search and VOID Crawler")}
               >
-                Explain PlacementAI
+                VoidCore &amp; Crawler
               </button>
               <button
                 className="border border-[#3b4b37] text-[10px] px-2 py-1 hover:bg-[#353534] hover:text-[#00e639] text-[#b9ccb2] transition-colors rounded-xs text-left"
-                onClick={() => handleSend("Tell me about VOID 3D Search Engine")}
+                onClick={() => handleSend("Tell me about MedRussia and PlacementAI")}
               >
-                VOID 3D Search Engine
+                MedRussia &amp; PlacementAI
               </button>
             </div>
           </div>
