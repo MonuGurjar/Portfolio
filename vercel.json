@@ -1,5 +1,3 @@
 {
-  "framework": null,
-  "buildCommand": null,
-  "devCommand": null
+  "framework": "nextjs"
 }

@@ -1,23 +1,25 @@
-# 🚀 Monu Gurjar Portfolio
+# 🚀 Unknown Kernel (Monu Gurjar) Portfolio
 
 <div align="center">
 
-### Software Engineer • AI Systems • Linux • Backend Engineering
+### Software Engineer • Autonomous AI & Systems Architect • Linux & Hardware Systems Builder
 
-A terminal-inspired developer portfolio showcasing projects, case studies, system architecture, and engineering journey.
+A terminal-inspired developer portfolio showcasing production systems, deep-dive case studies, multi-platform architectures, and engineering journey.
 
 <p>
 
-![Next.js](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge\&logo=next.js)
-![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge\&logo=typescript)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge\&logo=tailwindcss)
-![Framer Motion](https://img.shields.io/badge/Framer-Motion-black?style=for-the-badge)
-![Vercel](https://img.shields.io/badge/Vercel-Deployed-black?style=for-the-badge\&logo=vercel)
+![Linux](https://img.shields.io/badge/Linux-Arch%20%7C%20Garuda-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-Slint%20%2B%20V4L2-black?style=for-the-badge&logo=rust)
+![Python](https://img.shields.io/badge/Python-PyTorch-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-Native%20Android-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript)
+![Vercel](https://img.shields.io/badge/Vercel-Deployed-black?style=for-the-badge&logo=vercel)
 
 </p>
 
-[ Live Demo](https://monugurjar.vercel.app) •
-[ LinkedIn](https://linkedin.com/in/m0nugurjar)
+[Live Portfolio](https://monugurjar.vercel.app) •
+[GitHub](https://github.com/MonuGurjar) •
+[LinkedIn](https://linkedin.com/in/m0nugurjar)
 
 </div>
 
@@ -25,17 +27,15 @@ A terminal-inspired developer portfolio showcasing projects, case studies, syste
 
 # 🖼 Portfolio Preview
 
-
-
 <p align="center">
 
-<img src="./docs/banner.png" width="100%" alt="Portfolio Banner">
+<img src="./public/docs/banner.png" width="100%" alt="Portfolio Banner">
 
 </p>
 
 ---
 
-#  Overview
+# ⚙️ Overview
 
 This portfolio was designed to be more than a personal website.
 
@@ -43,52 +43,59 @@ Inspired by Linux terminals and developer tooling, it presents projects through 
 
 Every featured project explains the engineering decisions, architecture, technologies, and challenges behind the implementation.
 
+> **Approach**: Build → Break → Understand Internals → Optimize → Ship.  
+> **Philosophy**: Building systems, not just apps.
+
 ---
 
-#  Features
+# 🚀 Features
 
-##  Interactive Terminal
+## 💻 Interactive Terminal
 
-Simulated shell experience supporting commands like
+Simulated shell experience supporting commands like:
 
 ```bash
 help
-
 whoami
-
+profile
 projects
-
 skills
-
-resume
-
+stack
+uptime
+architecture
+models
+github
+portfolio
 contact
-
 clear
 ```
 
 ---
 
-##  Project Case Studies
+## 🔬 Project Case Studies
 
-Each project contains
+Each project contains:
 
 * Overview
 * Problem Statement
 * Features
-* Architecture
-* Tech Stack
-* Challenges
+* Architecture & Interfaces
+* Model / Dataset / Benchmarks
+* Challenges Solved
 * Lessons Learned
 
 ---
 
-##  Featured Projects
+## 📦 Featured Production Systems
 
-* MedRussia
-* ENMA Linux AI Assistant
-* Camera For Linux In Rust
-* Skin Disease Detector
+* **🌌 VOID**: Autonomous Linux AI Desktop Engine & 3D Celestial Search Experience
+* **💻 AcerX**: Open-Source Linux Hardware Management Suite & NitroSense Alternative (sysfs/EC/WMI)
+* **🏥 MedRussia**: Multi-Platform Medical Ecosystem (Web Platform + Native Kotlin Android + DB)
+* **🚀 PlacementAI**: AI-Powered ATS Resume Scorer & Interactive Mock Interview Platform (Gemini 2.5)
+* **🦀 Hyper Camera**: High-Performance Native Linux Webcam App in Rust + Slint + GStreamer + V4L2
+* **🧠 Skin Disease AI Detector**: Clinical-Grade Vision Lesion Classifier (PyTorch EfficientNetV2 + Flask)
+* **💊 AIVOA QMS**: Pharmaceutical Complaint Quality Management System (React / Redux / AI Triage)
+* **🏆 Tournament System**: High-Concurrency Tournament Registration & Dynamic Leaderboard Engine
 
 ---
 
@@ -119,7 +126,7 @@ Inspired by
 
 <p align="center">
 
-<img src="./docs/home.png" width="100%" alt="Home">
+<img src="./public/docs/home.png" width="100%" alt="Home">
 
 </p>
 
@@ -129,7 +136,7 @@ Inspired by
 
 <p align="center">
 
-<img src="./docs/arch.png" width="100%" alt="About">
+<img src="./public/docs/arch.png" width="100%" alt="About">
 
 </p>
 
@@ -139,7 +146,7 @@ Inspired by
 
 <p align="center">
 
-<img src="./docs/projects.png" width="100%" alt="Projects">
+<img src="./public/docs/projects.png" width="100%" alt="Projects">
 
 </p>
 
@@ -149,7 +156,7 @@ Inspired by
 
 <p align="center">
 
-<img src="./docs/case-study.png" width="100%" alt="Case Study">
+<img src="./public/docs/case-study.png" width="100%" alt="Case Study">
 
 </p>
 
