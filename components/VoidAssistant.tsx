@@ -81,7 +81,7 @@ export default function VoidAssistant() {
     <div id="void-assistant" className="fixed bottom-4 right-4 z-50 flex flex-col items-end">
       {/* Chat Box */}
       {isOpen && (
-        <div className="window-container w-[calc(100vw-2rem)] sm:w-88 h-[65vh] sm:h-[420px] mb-2 flex flex-col bg-[#0e0e0e]/95 backdrop-blur-md shadow-[0_0_30px_rgba(0,230,57,0.2)]">
+        <div className="window-container w-[calc(100vw-2rem)] sm:w-88 h-[65vh] sm:h-[420px] mb-2 flex flex-col bg-[#0e0e0e]/95 backdrop-blur-md shadow-[0_0_30px_rgba(0,230,57,0.2)] motion-popover">
           <div className="flex justify-between items-center border-b border-[#3b4b37] px-3 py-2 bg-[#1c1b1b]/90">
             <div className="flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-[#00e639] animate-pulse"></span>
@@ -102,7 +102,7 @@ export default function VoidAssistant() {
             {messages.map((m, idx) => (
               <div
                 key={idx}
-                className={`leading-relaxed whitespace-pre-wrap ${
+                className={`leading-relaxed whitespace-pre-wrap motion-fade-up ${
                   m.sender === "user"
                     ? "text-[#e5e2e1] bg-[#1c1b1b]/80 p-2.5 rounded-xs border-l-2 border-[#7df4ff]"
                     : "text-[#7df4ff] bg-[#201f1f]/50 p-2.5 rounded-xs border-l-2 border-[#00e639]"

@@ -38,7 +38,7 @@ function EcosystemCard({
   };
 
   return (
-    <div className="border border-[#3b4b37] p-5 flex flex-col justify-between bg-[#1c1b1b]/35 transition-all hover:border-[#00e639] hover:shadow-[0_0_15px_rgba(0,230,57,0.12)] group relative overflow-hidden rounded-xs min-h-[340px]">
+    <div className="border border-[#3b4b37] p-5 flex flex-col justify-between bg-[#1c1b1b]/35 motion-card hover:border-[#00e639] hover:shadow-[0_0_15px_rgba(0,230,57,0.12)] group relative overflow-hidden rounded-xs min-h-[340px]">
       {/* Top Header */}
       <div>
         <div className="flex justify-between items-center z-10 relative gap-2 border-b border-[#3b4b37]/50 pb-2.5">
@@ -77,7 +77,7 @@ function EcosystemCard({
                 <button
                   key={item.id}
                   onClick={(e) => handleSelectTab(e, idx)}
-                  className={`font-mono text-[11px] px-2.5 py-1 uppercase rounded-xs transition-all cursor-pointer ${
+                  className={`font-mono text-[11px] px-2.5 py-1 uppercase rounded-xs motion-press cursor-pointer ${
                     currentIndex === idx
                       ? "bg-[#00e639]/15 text-[#00e639] border border-[#00e639] font-bold shadow-[0_0_8px_rgba(0,230,57,0.2)]"
                       : "text-[#84967e] hover:text-[#e5e2e1] border border-[#3b4b37]/70 hover:border-[#84967e]"
@@ -93,14 +93,14 @@ function EcosystemCard({
               <button
                 onClick={handlePrev}
                 aria-label="Previous module"
-                className="w-6 h-6 flex items-center justify-center font-mono text-xs border border-[#3b4b37] text-[#b9ccb2] hover:text-[#00e639] hover:border-[#00e639] transition-colors cursor-pointer rounded-xs"
+                className="w-6 h-6 flex items-center justify-center font-mono text-xs border border-[#3b4b37] text-[#b9ccb2] hover:text-[#00e639] hover:border-[#00e639] motion-press cursor-pointer rounded-xs"
               >
                 &lt;
               </button>
               <button
                 onClick={handleNext}
                 aria-label="Next module"
-                className="w-6 h-6 flex items-center justify-center font-mono text-xs border border-[#3b4b37] text-[#b9ccb2] hover:text-[#00e639] hover:border-[#00e639] transition-colors cursor-pointer rounded-xs"
+                className="w-6 h-6 flex items-center justify-center font-mono text-xs border border-[#3b4b37] text-[#b9ccb2] hover:text-[#00e639] hover:border-[#00e639] motion-press cursor-pointer rounded-xs"
               >
                 &gt;
               </button>
@@ -109,7 +109,7 @@ function EcosystemCard({
         )}
 
         {/* Slide Content */}
-        <div className="mt-4 transition-all duration-300">
+        <div key={currentItem.id} className="mt-4 motion-module-swap">
           <h5 className="font-mono text-base md:text-lg text-[#7df4ff] font-bold group-hover:glitch flex items-center gap-2">
             <span>&gt; {currentItem.name}</span>
           </h5>

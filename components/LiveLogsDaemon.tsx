@@ -50,7 +50,7 @@ export default function LiveLogsDaemon() {
         className="p-4 font-mono text-xs text-[#b9ccb2] flex-grow overflow-y-auto terminal-scroll flex flex-col gap-1 select-text"
       >
         {logs.map((log, idx) => (
-          <div key={idx} className="leading-relaxed">
+          <div key={`${log.time}-${idx}`} className="leading-relaxed motion-fade-up">
             <span className="text-[#3b4b37]">[{log.time}]</span>{" "}
             <span className="text-[#e5e2e1]">{log.msg}</span>
           </div>

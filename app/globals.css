@@ -58,6 +58,11 @@
   --font-body-lg: "Geist", sans-serif;
 }
 
+:root {
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+}
+
 body {
   background-color: #0D0D0D;
   background-image: linear-gradient(rgba(0, 230, 57, 0.05) 1px, transparent 1px);
@@ -129,13 +134,15 @@ body {
 }
 
 .flow-node {
-  transition: all 0.2s ease;
+  transition: transform 180ms var(--ease-out), border-color 180ms ease, box-shadow 180ms ease;
 }
-.flow-node:hover {
-  border-color: #00e639;
-  box-shadow: 0 0 15px rgba(0, 230, 57, 0.4);
-  transform: scale(1.05);
-  z-index: 10;
+@media (hover: hover) and (pointer: fine) {
+  .flow-node:hover {
+    border-color: #00e639;
+    box-shadow: 0 0 15px rgba(0, 230, 57, 0.4);
+    transform: scale(1.05);
+    z-index: 10;
+  }
 }
 
 .flow-arrow {
@@ -177,6 +184,142 @@ body {
 
 .overlay-blur {
   backdrop-filter: blur(10px);
+}
+
+/* ==========================================================================
+   Motion & Transitions (GPU-composited transform & opacity)
+   ========================================================================== */
+
+@keyframes motion-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes motion-modal-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes motion-backdrop-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes motion-popover-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes motion-module-swap {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes motion-opacity-only {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.motion-fade-up {
+  animation: motion-fade-up 280ms var(--ease-out) both;
+}
+
+.motion-modal-backdrop {
+  animation: motion-backdrop-in 180ms var(--ease-out) both;
+}
+
+.motion-modal-panel {
+  animation: motion-modal-in 220ms var(--ease-out) both;
+}
+
+.motion-popover {
+  transform-origin: bottom right;
+  animation: motion-popover-in 200ms var(--ease-out) both;
+}
+
+.motion-module-swap {
+  animation: motion-module-swap 180ms var(--ease-out) both;
+}
+
+.motion-press {
+  transition: transform 120ms var(--ease-out), background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+
+.motion-press:active {
+  transform: scale(0.97);
+}
+
+.motion-card {
+  transition: transform 180ms var(--ease-out), border-color 180ms ease, box-shadow 180ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .motion-card:hover {
+    transform: translateY(-2px);
+  }
+}
+
+.reveal-block {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 320ms var(--ease-out), transform 320ms var(--ease-out);
+}
+
+.reveal-block.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .motion-fade-up,
+  .motion-modal-panel,
+  .motion-popover,
+  .motion-module-swap {
+    animation-name: motion-opacity-only;
+  }
+
+  .motion-press:active,
+  .motion-card:hover,
+  .flow-node:hover {
+    transform: none;
+  }
+
+  .reveal-block {
+    transform: none;
+    transition: opacity 200ms ease-out;
+  }
 }
 
 /* ==========================================================================

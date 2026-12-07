@@ -23,11 +23,11 @@ export default function CaseStudyModal({ study, onClose }: CaseStudyModalProps) 
 
   return (
     <div
-      className="fixed inset-0 bg-[#0D0D0D]/90 z-[200] flex justify-center items-center p-4 overlay-blur transition-opacity duration-300 animate-fadeIn"
+      className="fixed inset-0 bg-[#0D0D0D]/90 z-[200] flex justify-center items-center p-4 overlay-blur motion-modal-backdrop"
       onClick={onClose}
     >
       <div
-        className="window-container w-full max-w-4xl max-h-[90vh] flex flex-col shadow-[0_0_50px_rgba(0,230,57,0.2)]"
+        className="window-container w-full max-w-4xl max-h-[90vh] flex flex-col shadow-[0_0_50px_rgba(0,230,57,0.2)] motion-modal-panel"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}

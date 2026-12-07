@@ -18,6 +18,7 @@ import CaseStudyModal from "@/components/CaseStudyModal";
 import CommandPalette from "@/components/CommandPalette";
 import VoidAssistant from "@/components/VoidAssistant";
 import BootSequence from "@/components/BootSequence";
+import Reveal from "@/components/Reveal";
 import { CASE_STUDIES } from "@/data/portfolioData";
 import { CaseStudy } from "@/types";
 
@@ -62,34 +63,54 @@ export default function Home() {
         <Hero />
 
         {/* 2. Interactive Terminal */}
-        <InteractiveTerminal onOpenCaseStudy={handleOpenCaseStudy} />
+        <Reveal>
+          <InteractiveTerminal onOpenCaseStudy={handleOpenCaseStudy} />
+        </Reveal>
 
         {/* 3. System Status & AI Models Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <SystemStatus />
-          <AiModelsState />
+          <Reveal>
+            <SystemStatus />
+          </Reveal>
+          <Reveal delay={60}>
+            <AiModelsState />
+          </Reveal>
         </div>
 
         {/* 4. GitHub Daemon */}
-        <GithubDaemon />
+        <Reveal>
+          <GithubDaemon />
+        </Reveal>
 
         {/* 5. System Architecture Map */}
-        <ArchitectureMap />
+        <Reveal>
+          <ArchitectureMap />
+        </Reveal>
 
         {/* 6. Expertise Stats & Workflow Daemon */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <ExpertiseStats />
-          <WorkflowDaemon />
+          <Reveal>
+            <ExpertiseStats />
+          </Reveal>
+          <Reveal delay={60}>
+            <WorkflowDaemon />
+          </Reveal>
         </div>
 
         {/* 7. Live Logs Daemon */}
-        <LiveLogsDaemon />
+        <Reveal>
+          <LiveLogsDaemon />
+        </Reveal>
 
         {/* 8. Featured Projects */}
-        <ProjectRepository onOpenCaseStudy={handleOpenCaseStudy} />
+        <Reveal>
+          <ProjectRepository onOpenCaseStudy={handleOpenCaseStudy} />
+        </Reveal>
 
         {/* 9. Contact Panel */}
-        <ContactPanel />
+        <Reveal>
+          <ContactPanel />
+        </Reveal>
       </main>
 
       <Footer onOpenCommandPalette={() => setIsCommandPaletteOpen(true)} />

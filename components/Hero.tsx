@@ -41,21 +41,27 @@ export default function Hero() {
         </div>
 
         <div className="flex flex-col justify-center gap-2 flex-grow z-10">
-          <h1 className="font-mono text-2xl sm:text-3xl md:text-5xl font-bold text-[#00e639] blinking-cursor glitch">
+          <h1 className="font-mono text-2xl sm:text-3xl md:text-5xl font-bold text-[#00e639] blinking-cursor glitch motion-fade-up">
             SYSTEM@UNKNOWN_KERNEL:~$ SOFTWARE_ENGINEER
           </h1>
 
-          <div className="font-mono text-sm text-[#b9ccb2] flex flex-col gap-1 mt-2">
+          <div
+            className="font-mono text-sm text-[#b9ccb2] flex flex-col gap-1 mt-2 motion-fade-up"
+            style={{ animationDelay: "50ms" }}
+          >
             <span className="text-[#7df4ff]">&gt; Autonomous AI • Cross-Platform Ecosystems • Linux Systems</span>
             <span>&gt; Linux &amp; Hardware Builder (Kernel sysfs • V4L2 • EC / WMI)</span>
             <span>&gt; Multi-Client Architect (Next.js • Native Kotlin Android • Rust)</span>
             <span className="text-[#84967e]">&gt; Philosophy: Build → Break → Understand Internals → Optimize → Ship</span>
           </div>
 
-          <div className="mt-4 grid grid-cols-2 sm:flex sm:flex-wrap gap-2 w-full">
+          <div
+            className="mt-4 grid grid-cols-2 sm:flex sm:flex-wrap gap-2 w-full motion-fade-up"
+            style={{ animationDelay: "100ms" }}
+          >
             <a
               href="#contact-panel"
-              className="bg-[#00e639] text-[#131313] font-mono text-sm px-4 py-2 hover:bg-[#ebffe2] transition-colors glitch font-bold uppercase text-center"
+              className="bg-[#00e639] text-[#131313] font-mono text-sm px-4 py-2 hover:bg-[#ebffe2] motion-press glitch font-bold uppercase text-center"
             >
               [ Contact ]
             </a>
@@ -63,13 +69,13 @@ export default function Hero() {
               href={PROFILE_INFO.github}
               target="_blank"
               rel="noopener noreferrer"
-              className="border border-[#00e639] text-[#00e639] font-mono text-sm px-4 py-2 hover:bg-[#00e639]/10 transition-colors uppercase text-center"
+              className="border border-[#00e639] text-[#00e639] font-mono text-sm px-4 py-2 hover:bg-[#00e639]/10 motion-press uppercase text-center"
             >
               GitHub
             </a>
             <a
               href="#projects-panel"
-              className="border border-[#7df4ff] text-[#7df4ff] font-mono text-sm px-4 py-2 hover:bg-[#7df4ff]/10 transition-colors uppercase text-center"
+              className="border border-[#7df4ff] text-[#7df4ff] font-mono text-sm px-4 py-2 hover:bg-[#7df4ff]/10 motion-press uppercase text-center"
             >
               [ Projects ]
             </a>
@@ -77,7 +83,7 @@ export default function Hero() {
               href={PROFILE_INFO.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="border border-[#3b4b37] text-[#b9ccb2] font-mono text-sm px-4 py-2 hover:bg-[#353534] transition-colors uppercase text-center"
+              className="border border-[#3b4b37] text-[#b9ccb2] font-mono text-sm px-4 py-2 hover:bg-[#353534] motion-press uppercase text-center"
             >
               LinkedIn
             </a>
