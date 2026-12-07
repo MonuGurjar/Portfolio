@@ -86,30 +86,47 @@ export const PROJECTS: Project[] = [
     ],
   },
   {
-    id: "void-search",
-    name: "search-engine (VoidCore)",
-    title: "VOID Search — Privacy-First Okapi BM25 Search Engine",
+    id: "voidcore",
+    name: "VoidCore",
+    title: "VoidCore — Privacy-First Search Engine & Indexing Crawler",
     tagline:
-      "A minimalist, zero-knowledge search engine powered by React 19, TypeScript, Vite, Tailwind CSS v4, Vercel Serverless Functions, and Aiven OpenSearch with Okapi BM25 ranking.",
-    category: "[OpenSearch / Okapi BM25 / React 19]",
+      "Zero-knowledge search infrastructure combining a React 19 + Aiven OpenSearch Okapi BM25 search engine with a decoupled Gemini Flash indexing crawler console.",
+    category: "[OpenSearch BM25 / Gemini Flash / React 19]",
     status: "ACTIVE",
-    tags: ["React 19", "TypeScript", "Vite", "Tailwind v4", "OpenSearch BM25", "Vercel"],
+    tags: ["React 19", "TypeScript", "OpenSearch BM25", "Gemini Flash", "Python", "Supabase"],
     githubUrl: "https://github.com/MonuGurjar/search-engine",
     demoUrl: "https://voidcore.me",
     caseStudyId: "void-search",
-  },
-  {
-    id: "crawler",
-    name: "VOID Crawler",
-    title: "VOID Crawler — Indexing Control Console & Gemini AI Enricher",
-    tagline:
-      "Decoupled internal engineering console for VOID Search featuring URL scope presets, deep metadata harvesting, server-side Gemini Flash AI enrichment, and 8-thread worker telemetry.",
-    category: "[React 19 / Gemini AI / Python Workers]",
-    status: "ACTIVE",
-    tags: ["React 19", "TypeScript", "Gemini Flash", "Python", "Supabase", "Vite"],
-    githubUrl: "https://github.com/MonuGurjar/crawler",
-    demoUrl: "https://crawler-blond-rho.vercel.app",
-    caseStudyId: "crawler",
+    items: [
+      {
+        id: "void-search",
+        name: "VOID Search (VoidCore)",
+        tabLabel: "search-engine",
+        title: "VOID Search — Privacy-First Okapi BM25 Search Engine",
+        tagline:
+          "A minimalist, zero-knowledge search engine powered by React 19, TypeScript, Vite, Tailwind CSS v4, Vercel Serverless Functions, and Aiven OpenSearch with Okapi BM25 ranking.",
+        category: "[OpenSearch / Okapi BM25 / React 19]",
+        status: "ACTIVE",
+        tags: ["React 19", "TypeScript", "Vite", "Tailwind v4", "OpenSearch BM25", "Vercel"],
+        githubUrl: "https://github.com/MonuGurjar/search-engine",
+        demoUrl: "https://voidcore.me",
+        caseStudyId: "void-search",
+      },
+      {
+        id: "crawler",
+        name: "VOID Crawler",
+        tabLabel: "crawler",
+        title: "VOID Crawler — Indexing Control Console & Gemini AI Enricher",
+        tagline:
+          "Decoupled internal engineering console for VOID Search featuring URL scope presets, deep metadata harvesting, server-side Gemini Flash AI enrichment, and 8-thread worker telemetry.",
+        category: "[React 19 / Gemini AI / Python Workers]",
+        status: "ACTIVE",
+        tags: ["React 19", "TypeScript", "Gemini Flash", "Python", "Supabase", "Vite"],
+        githubUrl: "https://github.com/MonuGurjar/crawler",
+        demoUrl: "https://crawler-blond-rho.vercel.app",
+        caseStudyId: "crawler",
+      },
+    ],
   },
   {
     id: "acerx",
@@ -649,10 +666,9 @@ FULL-STACK  : Next.js 16, React 19, Tailwind CSS, Native Android (Kotlin/Compose
   ├─ android   : Native Kotlin Messaging Client [APK: https://t.me/CoreX_By_VoidCore]
   ├─ linux     : Native C + GTK+ 3.0 & WebKitGTK 4.1 Desktop Binary
   └─ windows   : Windows Desktop Client + CoreX-Server (Socket.IO / Drizzle / PostgreSQL / Redis)
-🔍 search-engine (VoidCore):
-  └─ VoidCore  : Privacy-first React 19 + Aiven OpenSearch Okapi BM25 Search [https://voidcore.me]
-🕷️ VOID Crawler:
-  └─ crawler   : Indexing Console, Gemini Flash Enricher & 8-Thread Worker Pool [https://crawler-blond-rho.vercel.app]
+🔍 VoidCore (Search Engine & Crawler):
+  ├─ search-engine : Privacy-first React 19 + Aiven OpenSearch Okapi BM25 Search [https://voidcore.me]
+  └─ crawler       : Indexing Console, Gemini Flash Enricher & 8-Thread Worker Pool [https://crawler-blond-rho.vercel.app]
 💻 AcerX-Nitro-Sense:
   └─ acerx     : Open-source NitroSense for Linux (Tauri v2 + Rust daemon + Linuwu-Sense)
 🤖 VOID Linux AI Assistant:

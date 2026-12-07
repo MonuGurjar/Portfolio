@@ -10,6 +10,7 @@ export default function RecruiterPage() {
   const [selectedStudy, setSelectedStudy] = useState<CaseStudy | null>(null);
   const [activeModuleIndex, setActiveModuleIndex] = useState<Record<string, number>>({
     corex: 0,
+    voidcore: 0,
     medrussia: 0,
     placementai: 0,
   });
@@ -184,7 +185,7 @@ export default function RecruiterPage() {
                 </div>
                 <div className="py-2 flex justify-between">
                   <span className="text-[#78716c]">Production Systems:</span>
-                  <span className="font-semibold text-right">7 Flagship Ecosystems</span>
+                  <span className="font-semibold text-right">6 Flagship Ecosystems</span>
                 </div>
                 <div className="py-2 flex justify-between">
                   <span className="text-[#78716c]">Integrated Modules:</span>
@@ -230,7 +231,7 @@ export default function RecruiterPage() {
         {/* Executive Metric Ledger */}
         <section className="border-y-2 border-[#1c1917] py-6 grid grid-cols-2 md:grid-cols-4 gap-6 bg-[#f5f2eb]">
           <div className="border-r border-[#d6d3cd] pr-4 last:border-r-0">
-            <span className="font-mono text-3xl sm:text-4xl font-bold text-[#1c1917] block">7</span>
+            <span className="font-mono text-3xl sm:text-4xl font-bold text-[#1c1917] block">6</span>
             <span className="font-mono text-[11px] uppercase tracking-wider text-[#78716c] block mt-1">
               Flagship Ecosystems
             </span>
