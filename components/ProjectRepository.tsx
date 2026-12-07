@@ -160,7 +160,7 @@ function EcosystemCard({
               onClick={(e) => e.stopPropagation()}
               className="font-mono text-[11px] text-[#7df4ff] hover:text-[#00e639] border border-[#3b4b37] px-2 py-1 hover:border-[#7df4ff] transition-colors rounded-xs flex items-center gap-1"
             >
-              <span>Live Demo</span>
+              <span>{currentItem.tabLabel === "android" || currentItem.demoUrl.includes("t.me/") ? "APK" : "Live Demo"}</span>
               <span className="text-[9px]">↗</span>
             </a>
           )}

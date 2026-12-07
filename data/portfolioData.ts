@@ -26,7 +26,7 @@ export const PROJECTS: Project[] = [
     status: "ACTIVE",
     tags: ["Kotlin", "React 18", "GTK3 / WebKitGTK", "Socket.IO", "PostgreSQL", "Redis"],
     githubUrl: "https://github.com/MonuGurjar/CoreX",
-    demoUrl: "https://core-x-rho.vercel.app",
+    demoUrl: "https://corex.voidcore.me",
     caseStudyId: "corex-web",
     items: [
       {
@@ -40,7 +40,7 @@ export const PROJECTS: Project[] = [
         status: "ACTIVE",
         tags: ["React 18", "Vite", "WebSockets", "Liquid Glass UI", "TypeScript"],
         githubUrl: "https://github.com/MonuGurjar/CoreX",
-        demoUrl: "https://core-x-rho.vercel.app",
+        demoUrl: "https://corex.voidcore.me",
         caseStudyId: "corex-web",
       },
       {
@@ -54,6 +54,7 @@ export const PROJECTS: Project[] = [
         status: "ACTIVE",
         tags: ["Kotlin", "Android SDK", "Socket.IO", "Firebase", "REST API"],
         githubUrl: "https://github.com/MonuGurjar/CoreX",
+        demoUrl: "https://t.me/CoreX_By_VoidCore",
         caseStudyId: "corex-android",
       },
       {
@@ -186,7 +187,7 @@ export const PROJECTS: Project[] = [
     status: "ACTIVE",
     tags: ["Next.js 16", "React 19", "Gemini 2.5 AI", "Kotlin", "MongoDB", "Room DB"],
     githubUrl: "https://github.com/MonuGurjar/AI-Placement-Preparation-Platform",
-    demoUrl: "https://ai-placement-preparation-platform-seven.vercel.app",
+    demoUrl: "https://placement.voidcore.me",
     caseStudyId: "placementai-web",
     items: [
       {
@@ -200,7 +201,7 @@ export const PROJECTS: Project[] = [
         status: "ACTIVE",
         tags: ["Next.js 16", "React 19", "@google/genai", "MongoDB", "Mongoose"],
         githubUrl: "https://github.com/MonuGurjar/AI-Placement-Preparation-Platform",
-        demoUrl: "https://ai-placement-preparation-platform-seven.vercel.app",
+        demoUrl: "https://placement.voidcore.me",
         caseStudyId: "placementai-web",
       },
       {
@@ -242,7 +243,7 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
     challenges:
       "Keeping message state, read receipts, and media streams synchronized instantaneously across heterogeneous Web, Android, Linux, and Windows clients.",
     github: "https://github.com/MonuGurjar/CoreX",
-    demo: "https://core-x-rho.vercel.app",
+    demo: "https://corex.voidcore.me",
   },
   "corex-android": {
     id: "corex-android",
@@ -265,6 +266,7 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
     challenges:
       "Managing WebSocket reconnection lifecycles and background message delivery reliably under Android battery optimization constraints.",
     github: "https://github.com/MonuGurjar/CoreX",
+    demo: "https://t.me/CoreX_By_VoidCore",
   },
   "corex-linux": {
     id: "corex-linux",
@@ -466,7 +468,7 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
     challenges:
       "Extracting clean text from varied `.pdf` and `.docx` resume layouts and enforcing structured Gemini 2.5 scoring outputs.",
     github: "https://github.com/MonuGurjar/AI-Placement-Preparation-Platform",
-    demo: "https://ai-placement-preparation-platform-seven.vercel.app",
+    demo: "https://placement.voidcore.me",
   },
   "placementai-android": {
     id: "placementai-android",
@@ -495,9 +497,9 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
 export const PRODUCTION_ENDPOINTS: ProductionEndpoint[] = [
   {
     name: "CoreX",
-    domain: "core-x-rho.vercel.app",
+    domain: "corex.voidcore.me",
     service: "Cross-Platform Real-Time Messaging",
-    url: "https://core-x-rho.vercel.app",
+    url: "https://corex.voidcore.me",
     description:
       "WhatsApp + Telegram hybrid messaging ecosystem across Web, Android, Linux (GTK3/WebKitGTK), and Windows backed by Socket.IO, PostgreSQL, Redis & S3.",
     stack: ["React 18", "Kotlin", "C / GTK3", "Socket.IO", "PostgreSQL"],
@@ -539,9 +541,9 @@ export const PRODUCTION_ENDPOINTS: ProductionEndpoint[] = [
   },
   {
     name: "PlacementAI",
-    domain: "ai-placement-preparation-platform-seven.vercel.app",
+    domain: "placement.voidcore.me",
     service: "Gemini 2.5 ATS & Interview Platform",
-    url: "https://ai-placement-preparation-platform-seven.vercel.app",
+    url: "https://placement.voidcore.me",
     description:
       "Real-time PDF/DOCX/TXT ATS resume scoring, company roadmaps, and AI mock interviews across Next.js 16 web and Kotlin Android.",
     stack: ["Next.js 16", "Gemini 2.5 AI", "Kotlin", "MongoDB"],
@@ -643,8 +645,8 @@ AI & ML     : Gemini 2.5 AI, Gemini Flash, Ollama / vLLM, Okapi BM25, PyTorch
 FULL-STACK  : Next.js 16, React 19, Tailwind CSS, Native Android (Kotlin/Compose), Socket.IO, PostgreSQL, MongoDB`,
   projects: `Loading ecosystems from ./projects...
 💬 CoreX (Web, Android, Linux, Windows):
-  ├─ web       : React 18 + Vite Liquid Glass Messaging [https://core-x-rho.vercel.app]
-  ├─ android   : Native Kotlin Messaging Client
+  ├─ web       : React 18 + Vite Liquid Glass Messaging [https://corex.voidcore.me]
+  ├─ android   : Native Kotlin Messaging Client [APK: https://t.me/CoreX_By_VoidCore]
   ├─ linux     : Native C + GTK+ 3.0 & WebKitGTK 4.1 Desktop Binary
   └─ windows   : Windows Desktop Client + CoreX-Server (Socket.IO / Drizzle / PostgreSQL / Redis)
 🔍 search-engine (VoidCore):
@@ -662,11 +664,15 @@ FULL-STACK  : Next.js 16, React 19, Tailwind CSS, Native Android (Kotlin/Compose
   ├─ web       : Next.js 16 + Gemini 2.5 ATS & Mock Interview Platform
   └─ android   : Native Kotlin 2.x + SpeechRecognizer Voice AI Interview App`,
   endpoints: `Verified Live Production Endpoints:
-- https://core-x-rho.vercel.app                                 [ONLINE]  : CoreX Messaging Platform
+- https://corex.voidcore.me                                     [ONLINE]  : CoreX Messaging Platform
 - https://voidcore.me                                           [ONLINE]  : VOID Search Engine (OpenSearch BM25)
 - https://crawler-blond-rho.vercel.app                          [ONLINE]  : VOID Crawler & Indexing Console
 - https://medrussia.voidcore.me                                 [ONLINE]  : MedRussia Admissions Portal
-- https://ai-placement-preparation-platform-seven.vercel.app    [DEPLOYED]: PlacementAI Web Platform
+- https://placement.voidcore.me                                 [ONLINE]  : PlacementAI Web Platform
+- https://portfolio.voidcore.me                                 [ONLINE]  : Unknown Kernel Portfolio
+- https://t.me/CoreX_By_VoidCore                                [APK]     : CoreX Android APK Channel
+- https://github.com/MonuGurjar/med-russia-android              [APK]     : MedRussia Android APK Repo
+- https://github.com/MonuGurjar/placement-ai-android            [APK]     : PlacementAI Android APK Repo
 - https://github.com/MonuGurjar/AcerX-Nitro-Sense               [SHIPPED] : AcerX Linux Hardware Suite
 - https://github.com/MonuGurjar/VOID-Linux-ai-assistant         [SHIPPED] : VOID Linux AI Assistant`,
   stack: `╔══════════════════════════════════════════════════════════════╗

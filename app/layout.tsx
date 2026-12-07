@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://monugurjar.vercel.app"),
+  metadataBase: new URL("https://portfolio.voidcore.me"),
   title: "UNKNOWN KERNEL | SOFTWARE ENGINEER & SYSTEMS ARCHITECT",
   description: "Software Engineer specializing in Autonomous AI, Cross-Platform Ecosystems, Linux Systems (sysfs, V4L2, EC), and Native Systems in Rust & Kotlin.",
   keywords: ["Monu Gurjar", "Unknown Kernel", "Software Engineer", "Autonomous AI", "Linux", "Rust", "Kotlin", "Next.js", "sysfs", "V4L2"],
@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "UNKNOWN KERNEL | SOFTWARE ENGINEER & SYSTEMS ARCHITECT",
     description: "Building complete products, platforms and developer tools. Systems, not just apps.",
-    url: "https://monugurjar.vercel.app",
+    url: "https://portfolio.voidcore.me",
     siteName: "Unknown Kernel Portfolio",
     images: [
       {
